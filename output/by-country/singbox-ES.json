@@ -6,45 +6,24 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "s23.fusetea.ir",
+      "server": "85.155.226.213",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇪🇸 西班牙 (Spain) 02",
-      "server": "8.6.112.0",
-      "server_port": 443,
-      "password": "humanity",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ignitelimit.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/assignment",
-        "headers": {
-          "Host": "www.ignitelimit.com"
-        }
-      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02"
+        "🇪🇸 西班牙 (Spain) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02"
+        "🇪🇸 西班牙 (Spain) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
