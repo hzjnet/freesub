@@ -5,20 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01
-  server: 46.250.246.11
-  port: 8443
+  server: 82.117.225.12
+  port: 443
   udp: true
   type: vless
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  servername: 46-250-246-11.sslip.io
+  servername: kuruish.org
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vpn-live
-    headers:
-      Host: 46-250-246-11.sslip.io
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
