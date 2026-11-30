@@ -5,32 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽)
-  server: 47.254.170.95
+  server: 31.59.179.210
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇰🇷 韩国 (South Korea) 02 (家宽)
-  server: 49.254.204.133
-  port: 1774
+  type: vless
+  uuid: 5f4052c9-180f-49a4-b99b-e8f2715e6fab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gr3.xt-game.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
+  server: 130.94.95.126
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽)
-  - 🇰🇷 韩国 (South Korea) 02 (家宽)
+  - 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽)
-  - 🇰🇷 韩国 (South Korea) 02 (家宽)
+  - 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
 rules:
 - MATCH,PROXIES

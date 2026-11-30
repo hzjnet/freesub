@@ -4,20 +4,45 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽)",
-      "server": "47.254.170.95",
+      "server": "31.59.179.210",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "uuid": "5f4052c9-180f-49a4-b99b-e8f2715e6fab",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gr3.xt-game.top",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 02 (家宽)",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 02 (移动家宽)",
+      "server": "130.94.95.126",
+      "server_port": 443,
+      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
+      "tls": {
+        "enabled": true,
+        "server_name": "navi.bankrate.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
+          "short_id": "2da72ce6"
+        }
+      }
     },
     {
       "type": "selector",
@@ -25,7 +50,7 @@
       "outbounds": [
         "auto",
         "🇩🇪 德国 (Germany) 01 (移动家宽)",
-        "🇰🇷 韩国 (South Korea) 02 (家宽)"
+        "🇮🇩 印尼 (Indonesia) 02 (移动家宽)"
       ]
     },
     {
@@ -33,7 +58,7 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 德国 (Germany) 01 (移动家宽)",
-        "🇰🇷 韩国 (South Korea) 02 (家宽)"
+        "🇮🇩 印尼 (Indonesia) 02 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
