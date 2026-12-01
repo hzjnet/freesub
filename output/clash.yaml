@@ -4,18 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (移动家宽)
-  server: 31.59.179.210
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5f4052c9-180f-49a4-b99b-e8f2715e6fab
-  flow: xtls-rprx-vision
-  tls: true
-  servername: gr3.xt-game.top
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
+- name: 🇮🇩 印尼 (Indonesia) 01 (移动家宽)
   server: 130.94.95.126
   port: 443
   udp: true
@@ -27,154 +16,71 @@ proxies:
     short-id: 2da72ce6
   servername: navi.bankrate.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 03 R52
-  server: 138.197.89.234
-  port: 28960
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: 🇺🇸 美国 (United States) 04 R50
-  server: 198.98.53.130
+- name: 🇺🇸 美国 (United States) 02
+  server: 47.89.230.221
   port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-- name: 🇺🇸 美国 (United States) 05
-  server: 200.102.179.179
-  port: 8388
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸 美国 (United States) 03
+  server: 199.7.140.201
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇨🇦 加拿大 (Canada) 06
-  server: 184.107.106.77
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇺🇸 美国 (United States) 07
+  type: vless
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+  tls: true
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 (United States) 04 R50
   server: 40.160.86.43
   port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: 🇺🇸 美国 (United States) 08 R59
-  server: 84.17.41.2
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇬🇧 英国 (United Kingdom) 09
-  server: 57.129.131.200
-  port: 4443
-  udp: true
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇺🇸 美国 (United States) 10 R73
-  server: 15.204.97.198
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 11 ⚠R
-  server: 172.111.36.147
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 12 R50
-  server: 95.215.201.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 13
-  server: 69.63.204.32
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6059fab8-497d-4153-8c9e-94c80edabfe5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BXsFP7MV8jLUURt2Ul4q3M2RWMWrvrRnmwkfQLRvA1Q
-    short-id: 66cc88
-  servername: speed.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 14 R63
-  server: 66.163.117.245
+- name: 🇺🇸 美国 (United States) 05
+  server: 47.85.52.78
   port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: 🇩🇪 德国 (Germany) 15 R46
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇺🇸 美国 (United States) 16
-  server: 156.229.167.109
-  port: 8443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸 美国 (United States) 06
+  server: 172.235.50.209
+  port: 443
   udp: true
   type: vless
-  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
   tls: true
   reality-opts:
-    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-    short-id: 4ad2e4e660550e43
-  servername: github.githubassets.com
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  servername: itunes.apple.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 17
-  server: 162.35.33.192
-  port: 34473
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇲🇽 墨西哥 (Mexico) 07
+  server: 38.60.224.173
+  port: 32153
   udp: true
-  type: hysteria2
-  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
-  sni: asb.arlozhang.qzz.io
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 18 R66
-  server: 15.204.97.214
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 19
-  server: 138.199.55.243
-  port: 19999
+  type: vmess
+  uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 美国 (United States) 08
+  server: 129.146.73.172
+  port: 50356
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 20
+  cipher: 2022-blake3-chacha20-poly1305
+  password: WfPA+Vaf13eHsft/JjMBj0KEf3y3u5FcTpVUvis4D6g=
+- name: 🇺🇸 美国 (United States) 09
   server: 198.44.36.240
   port: 443
   udp: true
@@ -187,234 +93,20 @@ proxies:
     short-id: 6ba85179e30d4fc2
   servername: www.openssl.org
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 21 ⚠R
-  server: 15.204.97.197
-  port: 23576
+- name: 🇺🇸 美国 (United States) 10
+  server: 18.144.176.31
+  port: 443
   udp: true
   type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  servername: www.amd.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 22
-  server: 205.186.112.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
-    short-id: cce23a6bce3bc925
-  servername: www.amazon.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 23 ⚠R
-  server: 202.50.253.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 24
-  server: 172.236.233.130
-  port: 443
-  udp: true
-  type: vless
-  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
-  tls: true
-  reality-opts:
-    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
-    short-id: '53908445'
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇮🇹 意大利 (Italy) 25
-  server: 202.50.253.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 26 ⚠R
-  server: 15.204.97.216
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 27 R50
-  server: 15.204.97.219
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 28 ⚠R
-  server: 15.204.97.195
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 29
-  server: 172.233.139.212
-  port: 443
-  udp: true
-  type: vless
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  tls: true
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 30
-  server: 172.233.142.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  tls: true
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 31 R70
-  server: 15.204.97.209
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: random
-- name: 🇮🇹 意大利 (Italy) 32
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 33
-  server: 199.7.140.201
-  port: 443
-  udp: true
-  type: vless
-  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
-  tls: true
-  reality-opts:
-    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 34 R46
-  server: 57.129.76.233
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 35
-  server: 48.102.202.183
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
-    short-id: 5167e6149ceb3334
-  servername: lesson178.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 36
-  server: 172.236.241.130
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  tls: true
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 37
-  server: 172.235.53.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: 38ae2bc6-577c-4e0a-b49c-81c44a0b4383
-  tls: true
-  reality-opts:
-    public-key: YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8
-    short-id: 60e39a7e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇫🇷 法国 (France) 38
-  server: v2ray.x0netbot.net
-  port: 20302
-  udp: true
-  type: vless
-  uuid: SoonTeam
-- name: 🇮🇹 意大利 (Italy) 39
-  server: 202.50.253.99
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 40
+- name: 🇺🇸 美国 (United States) 11
   server: 172.235.49.52
   port: 443
   udp: true
@@ -429,148 +121,57 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 41
-  server: 216.172.144.199
-  port: 40643
+- name: 🇺🇸 美国 (United States) 12 R57
+  server: 84.17.41.2
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 美国 (United States) 13 R67
+  server: 38.121.43.102
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 14 R51
+  server: 138.197.89.234
+  port: 28960
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
-- name: 🇮🇹 意大利 (Italy) 42
-  server: 202.50.253.18
-  port: 19999
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸 美国 (United States) 15
+  server: 172.235.53.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38ae2bc6-577c-4e0a-b49c-81c44a0b4383
+  tls: true
+  reality-opts:
+    public-key: YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8
+    short-id: 60e39a7e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇨🇦 加拿大 (Canada) 16
+  server: 184.107.106.77
+  port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 43
-  server: 172.236.227.60
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  tls: true
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 44
-  server: 172.235.51.71
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 45
-  server: 172.233.129.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  tls: true
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇫🇷 法国 (France) 46 R41
-  server: 79.137.99.183
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 47 R60
-  server: 15.204.97.206
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 48 R45
-  server: 207.244.243.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 49 R63
-  server: 136.176.68.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
-    short-id: a6040129ad7f4b74
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 50
-  server: 172.239.67.142
-  port: 443
-  udp: true
-  type: vless
-  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
-  tls: true
-  reality-opts:
-    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
-    short-id: ba356a45
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇩🇪 德国 (Germany) 51
-  server: 191.44.118.152
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-    short-id: b07db271aacb7c23
-  servername: node-de.webstealing.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 52
+  password: itzvpn@321
+- name: 🇺🇸 美国 (United States) 17
   server: 172.235.40.143
   port: 443
   udp: true
@@ -587,46 +188,744 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇨🇭 瑞士 (Switzerland) 53
-  server: 45.143.200.238
+- name: 🇺🇸 美国 (United States) 18
+  server: 172.236.227.60
   port: 443
   udp: true
   type: vless
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
+  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
+  tls: true
+  reality-opts:
+    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
+    short-id: 664c1530
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 美国 (United States) 19
+  server: 172.233.129.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 20 R50
+  server: 95.215.201.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 (United States) 21
+  server: 172.236.241.130
+  port: 443
+  udp: true
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  tls: true
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 22
+  server: 172.239.67.142
+  port: 443
+  udp: true
+  type: vless
+  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
+  tls: true
+  reality-opts:
+    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
+    short-id: ba356a45
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 美国 (United States) 23
+  server: 200.102.179.179
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 美国 (United States) 24
+  server: 172.233.129.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d602a84-d258-4953-8ef7-d64afff2e879
+  tls: true
+  reality-opts:
+    public-key: 5UVOUoMBYxyWuF-FCbXoEt8LHFkj7iZqZOABlvyvXV8
+    short-id: 955c702b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 25
+  server: 172.236.239.126
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
+  tls: true
+  reality-opts:
+    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
+    short-id: 357a37e1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 26
+  server: 172.235.51.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 27 R68
+  server: 15.204.97.209
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  servername: izhevsk.autorazbor.org
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 54
-  server: 31.77.13.166
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  servername: fuck.rkn
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 28
+  server: 172.236.231.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
+  tls: true
+  reality-opts:
+    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
+    short-id: 8353867a
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 29
+  server: 205.186.112.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
+    short-id: cce23a6bce3bc925
+  servername: www.amazon.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 30
+  server: 172.235.36.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: a15c47e7-0d24-4e82-a759-891d0e951a01
+  tls: true
+  reality-opts:
+    public-key: lhkyTN5zj2bK7HhMVfer5RoDz0K67YK8VyiiK8TvkEE
+    short-id: afc7874d
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇨🇦 加拿大 (Canada) 31
+  server: 184.107.106.78
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 美国 (United States) 32 ⚠R
+  server: 15.204.97.195
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 33 R45
+  server: 207.244.243.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 34
+  server: 172.233.139.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
+  tls: true
+  reality-opts:
+    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
+    short-id: 4d3f31a1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 35
+  server: 172.233.139.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
+  tls: true
+  reality-opts:
+    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
+    short-id: 7a87386b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 美国 (United States) 36
+  server: 172.233.142.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
+  tls: true
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 37 ⚠R
+  server: 15.204.97.216
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 38 ⚠R
+  server: 15.204.97.197
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  servername: fuck.rkn
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 39
+  server: 172.236.233.130
+  port: 443
+  udp: true
+  type: vless
+  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
+  tls: true
+  reality-opts:
+    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
+    short-id: '53908445'
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 美国 (United States) 40 R56
+  server: 15.204.97.206
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 41
+  server: 172.64.88.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    headers:
+      Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇲🇽 墨西哥 (Mexico) 42
+  server: 40.233.14.223
+  port: 61263
+  udp: true
+  type: vless
+  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 43 R73
+  server: 15.204.97.198
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  servername: fuck.rkn
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 44 R66
+  server: 15.204.97.214
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 45
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇺🇸 美国 (United States) 46
+  server: 172.235.32.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 47 R67
+  server: 15.204.97.219
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 48
+  server: 8.216.9.15
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇺🇸 美国 (United States) 49 ⚠R
+  server: 172.111.36.147
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇹 奥地利 (Austria) 50 R67
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇬🇧 英国 (United Kingdom) 51 R63
+  server: 66.163.117.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇫🇷 法国 (France) 52 R41
+  server: 79.137.99.183
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 53
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 54
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇫🇷 法国 (France) 55
+  server: v2ray.x0netbot.net
+  port: 20302
+  udp: true
+  type: vless
+  uuid: SoonTeam
+- name: 🇯🇵 日本 (Japan) 56
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 57
+  server: 47.74.24.29
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇮🇹 意大利 (Italy) 58
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 59
+  server: 202.50.253.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 (United States) 60
+  server: asb.arlozhang.qzz.io
+  port: 34473
+  udp: true
+  type: hysteria2
+  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  sni: asb.arlozhang.qzz.io
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 61
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 62
+  server: 8.216.7.248
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇳🇱 荷兰 (Netherlands) 63
+  server: 79.182.70.187
   port: 443
   udp: true
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: A5D9W1U_YVaCPc6cA_geNgLmUDZfhUqGdDlfUd3qQww
-    short-id: d9bf3ab5fe0e4360
-  servername: lesson199.schoolpizorbz.xyz
-  client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 55
-  server: 201.58.176.19
+    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
+    short-id: 2fb4dfb30416d611
+  servername: f5c43cg.nl2.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 76abc13840ec
+- name: 🇮🇹 意大利 (Italy) 64 ⚠R
+  server: 202.50.253.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 (United States) 65
+  server: 166.1.18.220
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: cg1c16.waimaojd.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c16.waimaojd.com
+- name: 🇮🇹 意大利 (Italy) 66
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 67
+  server: 104.27.109.16
+  port: 443
+  udp: true
+  type: vless
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
+  tls: true
+  servername: jLDmwA9CfRug7b03Cr1vs.paGes.DEV
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/43gYvFJEPmUtPFSZ?ed=2560
+    headers:
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
+- name: 🇩🇪 德国 (Germany) 68 R46
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇫🇷 法国 (France) 69 R41
+  server: 85.155.226.232
+  port: 30
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+- name: 🇯🇵 日本 (Japan) 70
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇮🇹 意大利 (Italy) 71 R50
+  server: 202.50.253.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 72
+  server: 8.216.3.160
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇩🇪 德国 (Germany) 73 ⚠R
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇳🇱 荷兰 (Netherlands) 74
+  server: 195.206.235.36
   port: 443
   udp: true
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  reality-opts:
+    public-key: LMiO1b7zVtDlfq-UTMF5kH-t7ZSpSXFZtfHyzpuaakw
+    short-id: 95ce98cc858148a4
+  servername: daa46eg.nl1.h1clayd.click
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 380e705f175f
+- name: 🇩🇪 德国 (Germany) 75
+  server: 85.155.226.232
+  port: 32
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+- name: 🇯🇵 日本 (Japan) 76
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇯🇵 日本 (Japan) 77
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 56
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: random
+- name: 🇫🇷 法国 (France) 78
+  server: 129.151.226.28
+  port: 61060
+  udp: true
+  type: vless
+  uuid: 3bf51e55-7260-47b3-9536-964a92012e03
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 79
+  server: 85.155.226.232
+  port: 33
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+- name: 🇩🇪 德国 (Germany) 80 R70
+  server: 216.106.187.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 81 R47
+  server: 193.124.94.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils
+    short-id: 4e9b7a1c5f3d2e68
+  servername: promo-digital.wb.ru
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 82 R56
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JGDTowVz1zQjcA3II5u6mA
+- name: 🇺🇸 美国 (United States) 83
+  server: 172.236.238.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
+  tls: true
+  reality-opts:
+    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
+    short-id: 2419337b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇩🇪 德国 (Germany) 84
   server: 152.53.182.222
   port: 8443
   udp: true
@@ -639,120 +938,40 @@ proxies:
     short-id: 10e6b484e4ec
   servername: www.github.com
   client-fingerprint: edge
-- name: 🇳🇱 荷兰 (Netherlands) 57
-  server: 62.212.79.76
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d3895603-3164-4003-b85c-70f171ab30b5
-  sni: 62-212-79-76.sslip.io
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 58 ⚠R
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 59
-  server: 8.216.9.15
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 60
-  server: 47.245.54.15
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 61
-  server: 47.74.9.21
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 62
-  server: 8.209.249.190
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇩🇪 德国 (Germany) 63
-  server: 177.3.221.248
+- name: 🇳🇱 荷兰 (Netherlands) 85
+  server: 31.77.13.2
   port: 443
   udp: true
   type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
+    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
+    short-id: afd0d3b703f1ed70
+  servername: lesson67.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 64 R52
-  server: 188.166.81.135
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 65
-  server: 91.107.185.86
-  port: 16893
-  udp: true
-  type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  tls: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 66
-  server: 8.216.9.151
-  port: 5555
+- name: 🇸🇬 新加坡 (Singapore) 86 R51
+  server: 68.183.227.45
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇺🇸 美国 (United States) 67
-  server: 18.144.176.31
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇳🇱 荷兰 (Netherlands) 87
+  server: 48.102.202.183
   port: 443
   udp: true
   type: vless
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  servername: www.amd.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 68
-  server: 8.211.174.60
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇺🇸 美国 (United States) 69
-  server: 18.171.166.6
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇳🇱 荷兰 (Netherlands) 70
+    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
+    short-id: 5167e6149ceb3334
+  servername: lesson178.schoolpizorbz.xyz
+  client-fingerprint: qq
+- name: 🇳🇱 荷兰 (Netherlands) 88
   server: 31.77.9.66
   port: 443
   udp: true
@@ -765,279 +984,53 @@ proxies:
     short-id: db0ba51484982eb2
   servername: lesson36.schoolpizorbz.xyz
   client-fingerprint: qq
-- name: 🇧🇷 巴西 (Brazil) 71
-  server: 172.233.27.145
-  port: 64552
+- name: 🇩🇪 德国 (Germany) 89
+  server: leviko-de6079.shopingggg.ir
+  port: 443
   udp: true
   type: vless
-  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 90
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 72 ⚠R
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇫🇷 法国 (France) 73 R41
-  server: 46.105.222.155
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 74
-  server: 8.209.198.176
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇩🇪 德国 (Germany) 75
-  server: 195.206.235.72
+- name: 🇬🇧 英国 (United Kingdom) 91 R63
+  server: 136.176.68.34
   port: 443
   udp: true
   type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 76
-  server: latvia-1.shared-download.vip
-  port: 443
-  udp: true
-  type: vless
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
-  servername: latvia-1.shared-download.vip
+    public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
+    short-id: a6040129ad7f4b74
+  servername: www.apple.com
   client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 77
-  server: 31.77.13.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
-    short-id: afd0d3b703f1ed70
-  servername: lesson67.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 78
-  server: 83.143.112.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇮🇪 爱尔兰 (Ireland) 79
-  server: 83.141.74.58
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
-    short-id: c4e18b88
-  servername: addons.mozilla.org
-  client-fingerprint: edge
-- name: 🇳🇱 荷兰 (Netherlands) 80
-  server: 164.37.224.238
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 81
-  server: 201.58.190.223
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
-    short-id: 2e3656d5425ca623
-  servername: lesson7.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 82
-  server: 48.102.130.17
-  port: 443
-  udp: true
-  type: hysteria2
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  sni: de2.substituteme.space
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 83
-  server: 82.118.16.189
-  port: 443
-  udp: true
-  type: vless
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 84 R70
-  server: 216.106.187.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 85 R41
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 86
-  server: eu02.123450908.xyz
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇳🇱 荷兰 (Netherlands) 87
-  server: 130.12.242.106
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  servername: deepl.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 88
-  server: 48.102.201.124
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  servername: lesson11.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇬🇧 英国 (United Kingdom) 89
-  server: 213.176.92.168
-  port: 14430
-  udp: true
-  type: vless
-  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 213.176.92.168
-- name: 🇳🇱 荷兰 (Netherlands) 90
-  server: 144.31.174.2
-  port: 2083
-  udp: true
-  type: vless
-  uuid: b731fc0d-e9b4-4c37-afb5-6e8d26279216
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇫🇷 法国 (France) 91 R41
-  server: 46.105.222.157
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 92 R53
-  server: 172.105.39.124
-  port: 7002
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-- name: 🇳🇱 荷兰 (Netherlands) 93 R63
-  server: 167.17.70.66
-  port: 443
-  udp: true
-  type: vless
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  tls: true
-  servername: fr-free.fastestrelay.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /700gvl
-    headers:
-      Host: fr-free.fastestrelay.com
-- name: 🇸🇬 新加坡 (Singapore) 94 R47
+- name: 🇸🇬 新加坡 (Singapore) 92 R47
   server: 149.88.106.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 95
+- name: 🇯🇵 日本 (Japan) 93
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -1048,381 +1041,61 @@ proxies:
   network: ws
   ws-opts:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇸🇪 瑞典 (Sweden) 96
-  server: leviko-se4581.shopingggg.ir
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇬 新加坡 (Singapore) 97 R47
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 (United States) 98
-  server: 50.7.38.243
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 99
-  server: 31.76.21.252
+- name: 🇫🇮 芬兰 (Finland) 94 R47
+  server: 185.70.223.43
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇷 法国 (France) 100 R41
-  server: 46.105.222.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 101 R41
-  server: 162.19.82.57
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 102
-  server: 153.52.144.31
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 00e78e31-8898-4bb9-a772-98338e9721c5
-  sni: netherlands.b240i4.apruxdomain.site
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 103
-  server: 158.101.151.157
+    public-key: n6uqg76Ky-Vl-HUDF_iwZTaK3L_iQ_YoFP92U8PPYS0
+    short-id: 6d2a8e5f1b9c3704
+  servername: conf.emaar.ru
+  client-fingerprint: ios
+- name: 🇨🇭 瑞士 (Switzerland) 95 R56
+  server: 45.90.59.15
   port: 443
   udp: true
   type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 104 R52
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇯🇵 日本 (Japan) 105
-  server: 168.110.63.247
-  port: 8081
-  udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇫🇷 法国 (France) 106 R41
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 107
-  server: 217.179.5.36
-  port: 9443
-  udp: true
-  type: vless
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
-  flow: xtls-rprx-vision
-  tls: true
-  servername: demsn.welnax.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 108
-  server: 8.209.80.17
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇸🇬 新加坡 (Singapore) 109 R52
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇫🇮 芬兰 (Finland) 110
-  server: lesson13.schoolpizorbz.xyz
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: 19253fae84102271
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 96
+  server: 194.87.45.35
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  uuid: 7937f0f7-a291-4947-82fc-8b2a8e279667
   tls: true
   reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-  servername: lesson13.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇷 法国 (France) 111 R41
-  server: 79.137.99.183
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 112
-  server: 152.53.173.152
-  port: 443
-  udp: true
-  type: vless
-  uuid: 179b1898-1662-4085-907c-8717de536f2b
-  tls: true
-  servername: xray-vless-179b-farham4377.xhostd.app
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-vless-179b-farham4377.xhostd.app
-- name: 🇳🇱 荷兰 (Netherlands) 113
-  server: daa46eg.nl1.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  reality-opts:
-    public-key: LMiO1b7zVtDlfq-UTMF5kH-t7ZSpSXFZtfHyzpuaakw
-    short-id: 95ce98cc858148a4
-  servername: daa46eg.nl1.h1clayd.click
+    public-key: ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY
+    short-id: 4861a62f39181e33
+  servername: 4ad17eg.es17.h1clayd.shop
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 380e705f175f
-- name: 🇹🇭 泰国 (Thailand) 114
-  server: 45.144.164.241
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: zb8h0wioqz3in16h
-- name: 🇯🇵 日本 (Japan) 115 R56
-  server: 139.162.91.228
+    grpc-service-name: 7232d6f110bc
+- name: 🇳🇱 荷兰 (Netherlands) 97
+  server: 31.77.13.166
   port: 443
   udp: true
   type: vless
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  tls: true
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 116
-  server: 148.135.86.162
-  port: 10000
-  udp: true
-  type: vless
-  uuid: 327b1113-049e-4256-8d72-8815643dbb65
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
-    short-id: a1b2c3d4
-  servername: addons.mozilla.org
+    public-key: A5D9W1U_YVaCPc6cA_geNgLmUDZfhUqGdDlfUd3qQww
+    short-id: d9bf3ab5fe0e4360
+  servername: lesson199.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 117
-  server: 172.237.14.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  tls: true
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 118
-  server: guanwang.awsno.com
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- name: 🇯🇵 日本 (Japan) 119 R53
-  server: 172.105.203.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  tls: true
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 美国 (United States) 120
-  server: 142.171.48.179
-  port: 28167
-  udp: true
-  type: vmess
-  uuid: c495c82b-dca0-42df-a91b-a53db34185b8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gw.alicdn.com
-- name: 🇺🇸 美国 (United States) 121 ⚠R
-  server: 172.111.36.126
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 122
-  server: 210.0.244.192
-  port: 443
-  udp: true
-  type: vless
-  uuid: ee221c1d-fd62-4b91-992e-3ea851436eb7
-  tls: true
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 123 R56
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇹🇼 中国台湾 (Taiwan) 124
-  server: 85.237.207.221
-  port: 443
-  udp: true
-  type: vless
-  uuid: b59bcb5b-5150-4c6b-9227-681886197014
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs
-    short-id: fd2fa5e06670120b
-  servername: dl.google.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 125
-  server: 172.237.27.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  tls: true
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 126 R56
-  server: 139.162.91.200
-  port: 443
-  udp: true
-  type: vless
-  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
-  tls: true
-  reality-opts:
-    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
-    short-id: 7bae4b22
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 127
+- name: 🇯🇵 日本 (Japan) 98
   server: 172.237.14.142
   port: 443
   udp: true
@@ -1439,85 +1112,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 128 R67
-  server: 85.234.83.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 129 R56
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇮🇳 印度 (India) 130
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇯🇵 日本 (Japan) 131 R56
-  server: 139.162.101.74
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  tls: true
-  reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: 7e1e09f4
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 132 R56
-  server: 128.1.186.132
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇯🇵 日本 (Japan) 133 R53
-  server: 172.104.105.212
-  port: 443
-  udp: true
-  type: vless
-  uuid: e8212bb6-b962-4c68-83e6-c2dbc81829a0
-  tls: true
-  reality-opts:
-    public-key: kiBL725AePA3-FPNDKwUgMrolmGl_P8YBRAwFj-_yzM
-    short-id: cdfc4883
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 134 R53
+- name: 🇯🇵 日本 (Japan) 99 R53
   server: 172.105.216.21
   port: 443
   udp: true
@@ -1532,147 +1127,53 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 135
-  server: 47.91.15.111
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇸🇬 新加坡 (Singapore) 136 R52
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇰🇷 韩国 (South Korea) 137
-  server: 43.155.208.90
+- name: 🇩🇪 德国 (Germany) 100
+  server: 48.103.231.2
   port: 443
   udp: true
   type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 138
-  server: 141.193.213.21
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
-  tls: true
-  servername: free-server.techsonic.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /free-server.techsonic.dev
-    headers:
-      Host: free-server.techsonic.dev
-- name: 🇸🇬 新加坡 (Singapore) 139
-  server: 47.84.226.221
-  port: 443
-  udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 140
-  server: 116.213.43.43
-  port: 11102
-  udp: true
-  type: vless
-  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
-    short-id: ed571d022f7bc3bf
-  servername: www.apple.com
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+  servername: ee1-r.bankai.party
   client-fingerprint: firefox
-- name: 🇧🇷 巴西 (Brazil) 141
-  server: 150.230.229.100
-  port: 20000
+- name: 🇺🇸 美国 (United States) 101
+  server: 201.58.190.223
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
+    short-id: 2e3656d5425ca623
+  servername: lesson7.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 102
+  server: 138.124.98.244
+  port: 8446
+  udp: true
+  type: vless
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+  tls: true
+  servername: arma2ra.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: arma2ra-grpc
+- name: 🇩🇪 德国 (Germany) 103
+  server: 135.126.21.107
+  port: 443
   udp: true
   type: hysteria2
-  password: CyG0RFxMjzs41uQD4OLuHQ==
-  sni: hy2-br2.whuiy.xyz
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
-- name: 🇯🇵 日本 (Japan) 142 R56
-  server: 139.162.91.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  tls: true
-  reality-opts:
-    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
-    short-id: e5b03494
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 143 R56
-  server: 139.162.91.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  tls: true
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 144
-  server: 8.222.172.146
-  port: 54327
-  udp: true
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /pages
-- name: 🇯🇵 日本 (Japan) 145 R53
-  server: 172.105.212.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
-  tls: true
-  reality-opts:
-    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
-    short-id: '17676229'
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 146
+- name: 🇯🇵 日本 (Japan) 104
   server: 172.238.18.103
   port: 443
   udp: true
@@ -1689,21 +1190,226 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇭🇰 中国香港 (Hong Kong) 147
-  server: 116.213.43.43
-  port: 11106
+- name: 🇨🇿 捷克 (Czech) 105
+  server: 130.78.25.129
+  port: 34812
   udp: true
   type: vless
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  uuid: 366d045b-511c-416f-8083-f469fcd58d1a
+  tls: true
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  servername: cz2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
+- name: 🇯🇵 日本 (Japan) 106 R56
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇩 印尼 (Indonesia) 107
+  server: 8.215.73.57
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇸🇬 新加坡 (Singapore) 108 R47
+  server: 149.88.106.73
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 109 R56
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇫🇮 芬兰 (Finland) 110
+  server: 83.143.112.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇦🇺 澳大利亚 (Australia) 148
-  server: 82.117.225.12
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 111 R56
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 112
+  server: 172.237.27.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: f17019c8-b994-4913-b6f6-a443786349c9
+  tls: true
+  reality-opts:
+    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
+    short-id: 27bb3638
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇹 意大利 (Italy) 113
+  server: 82.118.16.189
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+    short-id: 1e9a49dd374c1191
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 114 R56
+  server: 139.162.91.224
+  port: 443
+  udp: true
+  type: vless
+  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
+  tls: true
+  reality-opts:
+    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
+    short-id: e5b03494
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇳🇱 荷兰 (Netherlands) 115
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: ios
+- name: 🇫🇮 芬兰 (Finland) 116
+  server: 201.58.176.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 117 R53
+  server: 172.104.105.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: e8212bb6-b962-4c68-83e6-c2dbc81829a0
+  tls: true
+  reality-opts:
+    public-key: kiBL725AePA3-FPNDKwUgMrolmGl_P8YBRAwFj-_yzM
+    short-id: cdfc4883
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇫🇷 法国 (France) 118 R41
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 119
+  server: 82.118.16.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
+    short-id: cd6065902eea7a02
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 120
+  server: 212.87.222.53
+  port: 443
+  udp: true
+  type: vless
+  uuid: 21b483a0-7463-48a5-b586-b45c75746bfe
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk
+    short-id: c47890ee1df3f1a8
+  servername: 2988fct.fi19.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 121 R67
+  server: 85.234.83.253
   port: 443
   udp: true
   type: vless
@@ -1711,21 +1417,311 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 149
-  server: 191.217.215.228
-  port: 2096
+- name: 🇫🇷 法国 (France) 122 R41
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 123 R56
+  server: 139.162.101.74
+  port: 443
   udp: true
   type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
   tls: true
-  servername: st3b6e5.rumedia-cdn.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
+    short-id: 7e1e09f4
+  servername: itunes.apple.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdn/v3/live
+    path: /ws
     headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 150 R50
+      Host: itunes.apple.com
+- name: 🇬🇧 英国 (United Kingdom) 124
+  server: 193.188.21.253
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 193.188.21.253
+- name: 🇫🇮 芬兰 (Finland) 125
+  server: 48.102.201.124
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
+  servername: lesson11.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 126
+  server: 31.76.21.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  servername: lesson5.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 127
+  server: 104.21.63.142
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇯🇵 日本 (Japan) 128 R53
+  server: 172.105.203.15
+  port: 443
+  udp: true
+  type: vless
+  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
+  tls: true
+  reality-opts:
+    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
+    short-id: 0784b134
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 129 R53
+  server: 172.105.212.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
+  tls: true
+  reality-opts:
+    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
+    short-id: '17676229'
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 130
+  server: 150.241.75.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  servername: latvia-1.shared-download.vip
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 131 R41
+  server: 91.134.35.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 132
+  server: 142.171.48.179
+  port: 28167
+  udp: true
+  type: vmess
+  uuid: 9806e5b1-a316-445e-bd3e-c5f96bd88d62
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: gw.alicdn.com
+- name: 🇯🇵 日本 (Japan) 133
+  server: 172.237.14.205
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
+  tls: true
+  reality-opts:
+    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
+    short-id: da26e5a2
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇫🇮 芬兰 (Finland) 134
+  server: fi3.nucu4ka.space
+  port: 4443
+  udp: true
+  type: vless
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  servername: bobaibiba.site
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 135
+  server: 48.102.138.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
+    short-id: 68bf8009e520f8da
+  servername: lesson13.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 136
+  server: 8.215.78.38
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇯🇵 日本 (Japan) 137 R56
+  server: 139.162.91.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
+  tls: true
+  reality-opts:
+    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
+    short-id: 7bae4b22
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇳🇱 荷兰 (Netherlands) 138
+  server: 50.7.122.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: df58251a-2c27-417d-9727-b7bf63ce50c4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rrwutrnn.ygqldoczpowt.bid
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 139 R41
+  server: 79.137.99.183
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 140 R56
+  server: 139.162.91.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
+  tls: true
+  reality-opts:
+    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
+    short-id: dee2fdee
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇨🇦 加拿大 (Canada) 141 R54
+  server: 85.155.226.232
+  port: 31
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+- name: 🇫🇷 法国 (France) 142 R41
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 143
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇬 新加坡 (Singapore) 144 R54
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇨🇿 捷克 (Czech) 145
+  server: 144.31.174.2
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇺🇸 美国 (United States) 146
   server: 83.243.86.189
   port: 443
   udp: true
@@ -1737,8 +1733,109 @@ proxies:
     short-id: 3d6eb45b18abfd6a
   servername: www.tradingview.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 151
-  server: 185.67.126.88
+- name: 🇺🇸 美国 (United States) 147
+  server: 172.64.145.93
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 🇮🇩 印尼 (Indonesia) 148
+  server: 8.215.79.72
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇯🇵 日本 (Japan) 149
+  server: 8.216.4.158
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇸🇬 新加坡 (Singapore) 150
+  server: 47.84.226.221
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 151 R50
+  server: 149.88.106.72
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 152
+  server: 91.107.185.86
+  port: 16893
+  udp: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  tls: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 153
+  server: ee1-g4i.wcloud.su
+  port: 3257
+  udp: true
+  type: vless
+  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  tls: true
+  servername: ee1-g4i.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇸🇬 新加坡 (Singapore) 154 R54
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 美国 (United States) 155
+  server: 148.135.86.162
+  port: 10000
+  udp: true
+  type: vless
+  uuid: 327b1113-049e-4256-8d72-8815643dbb65
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
+    short-id: a1b2c3d4
+  servername: addons.mozilla.org
+  client-fingerprint: random
+- name: 🇦🇺 澳大利亚 (Australia) 156
+  server: 82.117.225.12
   port: 443
   udp: true
   type: vless
@@ -1747,17 +1844,80 @@ proxies:
   servername: kuruish.org
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 152
-  server: 193.122.106.29
+- name: 🇸🇬 新加坡 (Singapore) 157
+  server: 8.222.172.146
+  port: 54327
+  udp: true
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+- name: 🇧🇷 巴西 (Brazil) 158
+  server: 150.230.229.100
   port: 20000
   udp: true
   type: hysteria2
-  password: C0DD7bgChaltqnh/T2az6ijM
-  sni: hy2-kr.whuiy.xyz
+  password: CyG0RFxMjzs41uQD4OLuHQ==
+  sni: hy2-br2.whuiy.xyz
   skip-cert-verify: false
   obfs: salamander
-  obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇸🇬 新加坡 (Singapore) 153 R53
+  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
+- name: 🇭🇰 中国香港 (Hong Kong) 159
+  server: 116.213.43.43
+  port: 11103
+  udp: true
+  type: vless
+  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
+    short-id: 9564e1a7a1cf8b3a
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 (United States) 160
+  server: promo.betust.net
+  port: 443
+  udp: true
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 161
+  server: 187.127.191.9
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: ftp.debian.org
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ftp.debian.org
+- name: 🇯🇵 日本 (Japan) 162 R56
+  server: 139.162.91.228
+  port: 443
+  udp: true
+  type: vless
+  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
+  tls: true
+  reality-opts:
+    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
+    short-id: d1244137
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇸🇬 新加坡 (Singapore) 163 R53
   server: 172.104.186.205
   port: 443
   udp: true
@@ -1774,31 +1934,63 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 154 R56
-  server: 128.1.186.73
-  port: 8080
+- name: 🇨🇳 CN 164
+  server: 39.108.113.127
+  port: 10086
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 155 R53
-  server: 172.104.186.185
+  type: vmess
+  uuid: 74e07df3-f82a-4791-987f-247c3c395866
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇭🇰 中国香港 (Hong Kong) 165 R43
+  server: 91.199.84.134
   port: 443
   udp: true
   type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 166 R46
+  server: 139.162.20.241
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
   tls: true
   reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
+    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
+    short-id: 640c807d
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 156
+- name: 🇰🇷 韩国 (South Korea) 167
+  server: 193.122.106.29
+  port: 20000
+  udp: true
+  type: hysteria2
+  password: C0DD7bgChaltqnh/T2az6ijM
+  sni: hy2-kr.whuiy.xyz
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: C0DD7bgChaltqnh/T2az6ijM
+- name: 🇫🇷 法国 (France) 168 R41
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 169
   server: 140.245.113.33
   port: 443
   udp: true
@@ -1811,70 +2003,84 @@ proxies:
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
   client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 157
-  server: 43.164.191.170
+- name: 🇮🇳 印度 (India) 170
+  server: 185.67.126.88
   port: 443
   udp: true
   type: vless
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  servername: krd.80782636.xyz
+  servername: kuruish.org
   skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 171 R53
+  server: 172.104.48.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
+  tls: true
+  reality-opts:
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: 9360f0d0
+  servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /ws
     headers:
-      Host: krd.80782636.xyz
-- name: 🇩🇪 德国 (Germany) 158
-  server: ifi1.modemjibi.com
-  port: 993
+      Host: itunes.apple.com
+- name: 🇻🇳 越南 (Vietnam) 172
+  server: kir3.crackerbinam.org
+  port: 56026
   udp: true
   type: vless
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
   tls: true
-  servername: ifi1.modemjibi.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 159
-  server: 5.180.27.81
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n51.neproxy.net
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 160 R67
-  server: 84.32.96.148
+  reality-opts:
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+    short-id: 99676967e6867063
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 173
+  server: 178.215.238.59
   port: 443
   udp: true
   type: vless
-  uuid: 8958684b-2bb7-4693-82ba-80024d14d369
+  uuid: 6bc40431-5981-465d-8015-18b047d56330
+  tls: true
+  servername: cuck.corpse-birthday.site
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: gdd41472cf2b8
+- name: 🇺🇸 美国 (United States) 174
+  server: 166.0.25.92
+  port: 443
+  udp: true
+  type: vless
+  uuid: ea240abb-cbff-4250-a7e2-81fead273be4
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2B1gQCEKdSO_ZJy8gAGPrLTEyaSd8kEClT3HHtSzKQc
-    short-id: 295480171a03a764
-  servername: w-mebel.pro
+    public-key: sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs
+    short-id: f616956add605348
+  servername: www.amazon.com
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 161
-  server: f5c43cg.nl2.h1clayd.click
+- name: 🇳🇱 荷兰 (Netherlands) 175
+  server: 195.206.235.188
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
-    short-id: 2fb4dfb30416d611
-  servername: f5c43cg.nl2.h1clayd.click
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: 8d0d0679f42ffd98
+  servername: 8a2e72t.nl20.h1clayd.shop
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 76abc13840ec
-- name: 🇸🇬 新加坡 (Singapore) 162 R53
+- name: 🇸🇬 新加坡 (Singapore) 176 R53
   server: 172.104.48.194
   port: 443
   udp: true
@@ -1891,47 +2097,34 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇮🇪 爱尔兰 (Ireland) 163
-  server: 83.141.91.114
-  port: 443
+- name: 🇮🇳 印度 (India) 177
+  server: 13.140.56.100
+  port: 14430
   udp: true
   type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
-    short-id: 1ef51449
-  servername: addons.mozilla.org
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 164
-  server: support.zoom.us
-  port: 80
-  udp: true
-  type: vless
-  uuid: 5b551a75-d320-4233-88f8-c46dc496eecc
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: highspeed.sahanwickramasinghe.com
-- name: 🇫🇷 法国 (France) 165 R41
-  server: 108.158.198.2
-  port: 443
+      Host: 13.140.56.100
+- name: 🇯🇵 日本 (Japan) 178
+  server: 142.91.101.39
+  port: 627
   udp: true
   type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  uuid: 569b5df8-ffab-4e9f-b999-21479d7a62a6
   tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
+  servername: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /
+    path: /@Marisa_kristi
     headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇸🇬 新加坡 (Singapore) 166
-  server: sg.075661.xyz
+      Host: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 179
+  server: 146.235.18.14
   port: 47776
   udp: true
   type: vless
@@ -1942,16 +2135,55 @@ proxies:
     public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
     short-id: d819a4be9016
   servername: yahoo.com
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 167
-  server: 94.249.225.71
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 180
+  server: 142.91.101.39
+  port: 627
+  udp: true
+  type: vless
+  uuid: e27ffb19-314e-449b-ac9b-44b28cf50ef5
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 181
+  server: 194.58.44.106
   port: 443
   udp: true
-  type: hysteria2
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  sni: nl2.nuvoryxdata.com
+  type: vmess
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: cg1c13.waimaojd.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 168
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c13.waimaojd.com
+- name: 🇮🇱 以色列 (Israel) 182
+  server: cf.877774.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: sap-il.086571.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: sap-il.086571.xyz
+- name: 🇺🇸 美国 (United States) 183
   server: 179.254.94.184
   port: 443
   udp: true
@@ -1964,7 +2196,151 @@ proxies:
     short-id: e6052385636f0700
   servername: www.bing.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 169
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 184
+  server: 45.8.98.88
+  port: 443
+  udp: true
+  type: vless
+  uuid: 403eb770-0355-4406-be4a-4f73ffc83b71
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc
+    short-id: e76f536369f582ce
+  servername: stats.vk-portal.net
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 (United States) 185
+  server: 166.1.18.196
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: cg1c15.waimaojd.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c15.waimaojd.com
+- name: 🇯🇵 日本 (Japan) 186
+  server: 142.91.101.39
+  port: 627
+  udp: true
+  type: vless
+  uuid: 50f7f0fe-32be-4d5a-9432-095160ff7775
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 187
+  server: 130.12.242.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  servername: deepl.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 188
+  server: 142.91.101.39
+  port: 627
+  udp: true
+  type: vless
+  uuid: 3f87daa8-3af8-40a0-b655-127911e008dc
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: 🇩🇪 德国 (Germany) 189 R46
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: 🇳🇱 荷兰 (Netherlands) 190
+  server: 77.221.157.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+    short-id: 6d289ff0f47c0aac
+  servername: 961ec0g.nl13.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7d5abcd7d8a1
+- name: 🇸🇬 新加坡 (Singapore) 191
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇩🇪 德国 (Germany) 192
+  server: 89.167.2.185
+  port: 993
+  udp: true
+  type: vless
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  tls: true
+  servername: ifi1.modemjibi.com.
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇺🇸 美国 (United States) 193
+  server: 162.35.173.194
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+  servername: e293c7t.us3.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 194
   server: sg-vm.5577472.xyz
   port: 443
   udp: true
@@ -1980,14 +2356,88 @@ proxies:
     path: /vmess-argo
     headers:
       Host: sg-vm.5577472.xyz
-- name: 🇰🇷 韩国 (South Korea) 170
-  server: 49.254.204.133
-  port: 1774
+- name: 🇩🇪 德国 (Germany) 195
+  server: 153.56.229.218
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇭🇰 中国香港 (Hong Kong) 171
+  type: vless
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  tls: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 196
+  server: 141.193.213.21
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
+  tls: true
+  servername: free-server.techsonic.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /free-server.techsonic.dev
+    headers:
+      Host: free-server.techsonic.dev
+- name: 🇳🇱 荷兰 (Netherlands) 197
+  server: 441c20g.nl1.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  reality-opts:
+    public-key: SOWQnw-UaGg86zUrGKELE79UFXSK6qxmcxFErj8hkQ0
+    short-id: 6820d3c7aaf0135e
+  servername: 441c20g.nl1.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: eef0c7c6a152
+- name: 🇪🇪 爱沙尼亚 (Estonia) 198
+  server: 0ae841g.ee3.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+  tls: true
+  reality-opts:
+    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
+    short-id: 387cae96238a0ff2
+  servername: 0ae841g.ee3.h1clayd.click
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c202f45df63d
+- name: 🇹🇼 中国台湾 (Taiwan) 199
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇳🇱 荷兰 (Netherlands) 200
+  server: e6d5a0g.nl1.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  reality-opts:
+    public-key: rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI
+    short-id: 3b000ab2b01eaa42
+  servername: e6d5a0g.nl1.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 2b7274e5a1b6
+- name: 🇭🇰 中国香港 (Hong Kong) 201
   server: quick.634570.xyz
   port: 34567
   udp: true
@@ -1995,401 +2445,434 @@ proxies:
   password: alvin9999.com
   sni: quick.634570.xyz
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 172
-  server: ac08d6g.nl9.h1clayd.click
+- name: 🇳🇱 荷兰 (Netherlands) 202
+  server: 9d8461g.nl18.h1clayd.click
   port: 443
   udp: true
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   tls: true
   reality-opts:
-    public-key: kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ
-    short-id: 203d76e52ac3e4d8
-  servername: ac08d6g.nl9.h1clayd.click
+    public-key: XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4
+    short-id: 12fc100d0217c44e
+  servername: 9d8461g.nl18.h1clayd.click
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 08d7df2d29ab
-- name: 🇺🇸 美国 (United States) 173
-  server: 48.102.229.114
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
-  sni: der.substituteme.space
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 174
-  server: ws.dhafhdtjdti.site
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
-  tls: true
-  servername: ws.dhafhdtjdti.site
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ws.dhafhdtjdti.site
+    grpc-service-name: 7dbc047fd74c
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (移动家宽)
-  - 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
-  - 🇺🇸 美国 (United States) 03 R52
+  - 🇮🇩 印尼 (Indonesia) 01 (移动家宽)
+  - 🇺🇸 美国 (United States) 02
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04 R50
   - 🇺🇸 美国 (United States) 05
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇺🇸 美国 (United States) 07
-  - 🇺🇸 美国 (United States) 08 R59
-  - 🇬🇧 英国 (United Kingdom) 09
-  - 🇺🇸 美国 (United States) 10 R73
-  - 🇺🇸 美国 (United States) 11 ⚠R
-  - 🇺🇸 美国 (United States) 12 R50
-  - 🇺🇸 美国 (United States) 13
-  - 🇬🇧 英国 (United Kingdom) 14 R63
-  - 🇩🇪 德国 (Germany) 15 R46
-  - 🇺🇸 美国 (United States) 16
+  - 🇺🇸 美国 (United States) 06
+  - 🇲🇽 墨西哥 (Mexico) 07
+  - 🇺🇸 美国 (United States) 08
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 11
+  - 🇺🇸 美国 (United States) 12 R57
+  - 🇺🇸 美国 (United States) 13 R67
+  - 🇺🇸 美国 (United States) 14 R51
+  - 🇺🇸 美国 (United States) 15
+  - 🇨🇦 加拿大 (Canada) 16
   - 🇺🇸 美国 (United States) 17
-  - 🇺🇸 美国 (United States) 18 R66
-  - 🇸🇪 瑞典 (Sweden) 19
-  - 🇺🇸 美国 (United States) 20
-  - 🇺🇸 美国 (United States) 21 ⚠R
+  - 🇺🇸 美国 (United States) 18
+  - 🇺🇸 美国 (United States) 19
+  - 🇺🇸 美国 (United States) 20 R50
+  - 🇺🇸 美国 (United States) 21
   - 🇺🇸 美国 (United States) 22
-  - 🇮🇹 意大利 (Italy) 23 ⚠R
+  - 🇺🇸 美国 (United States) 23
   - 🇺🇸 美国 (United States) 24
-  - 🇮🇹 意大利 (Italy) 25
-  - 🇺🇸 美国 (United States) 26 ⚠R
-  - 🇺🇸 美国 (United States) 27 R50
-  - 🇺🇸 美国 (United States) 28 ⚠R
+  - 🇺🇸 美国 (United States) 25
+  - 🇺🇸 美国 (United States) 26
+  - 🇺🇸 美国 (United States) 27 R68
+  - 🇺🇸 美国 (United States) 28
   - 🇺🇸 美国 (United States) 29
   - 🇺🇸 美国 (United States) 30
-  - 🇺🇸 美国 (United States) 31 R70
-  - 🇮🇹 意大利 (Italy) 32
-  - 🇺🇸 美国 (United States) 33
-  - 🇫🇷 法国 (France) 34 R46
-  - 🇳🇱 荷兰 (Netherlands) 35
+  - 🇨🇦 加拿大 (Canada) 31
+  - 🇺🇸 美国 (United States) 32 ⚠R
+  - 🇺🇸 美国 (United States) 33 R45
+  - 🇺🇸 美国 (United States) 34
+  - 🇺🇸 美国 (United States) 35
   - 🇺🇸 美国 (United States) 36
-  - 🇺🇸 美国 (United States) 37
-  - 🇫🇷 法国 (France) 38
-  - 🇮🇹 意大利 (Italy) 39
-  - 🇺🇸 美国 (United States) 40
-  - 🇺🇸 美国 (United States) 41
-  - 🇮🇹 意大利 (Italy) 42
-  - 🇺🇸 美国 (United States) 43
-  - 🇺🇸 美国 (United States) 44
-  - 🇺🇸 美国 (United States) 45
-  - 🇫🇷 法国 (France) 46 R41
-  - 🇺🇸 美国 (United States) 47 R60
-  - 🇺🇸 美国 (United States) 48 R45
-  - 🇬🇧 英国 (United Kingdom) 49 R63
-  - 🇺🇸 美国 (United States) 50
-  - 🇩🇪 德国 (Germany) 51
-  - 🇺🇸 美国 (United States) 52
-  - 🇨🇭 瑞士 (Switzerland) 53
-  - 🇳🇱 荷兰 (Netherlands) 54
-  - 🇫🇮 芬兰 (Finland) 55
-  - 🇩🇪 德国 (Germany) 56
-  - 🇳🇱 荷兰 (Netherlands) 57
-  - 🇫🇷 法国 (France) 58 ⚠R
-  - 🇯🇵 日本 (Japan) 59
-  - 🇯🇵 日本 (Japan) 60
+  - 🇺🇸 美国 (United States) 37 ⚠R
+  - 🇺🇸 美国 (United States) 38 ⚠R
+  - 🇺🇸 美国 (United States) 39
+  - 🇺🇸 美国 (United States) 40 R56
+  - 🇩🇪 德国 (Germany) 41
+  - 🇲🇽 墨西哥 (Mexico) 42
+  - 🇺🇸 美国 (United States) 43 R73
+  - 🇺🇸 美国 (United States) 44 R66
+  - 🇬🇧 英国 (United Kingdom) 45
+  - 🇺🇸 美国 (United States) 46
+  - 🇺🇸 美国 (United States) 47 R67
+  - 🇯🇵 日本 (Japan) 48
+  - 🇺🇸 美国 (United States) 49 ⚠R
+  - 🇦🇹 奥地利 (Austria) 50 R67
+  - 🇬🇧 英国 (United Kingdom) 51 R63
+  - 🇫🇷 法国 (France) 52 R41
+  - 🇸🇪 瑞典 (Sweden) 53
+  - 🇯🇵 日本 (Japan) 54
+  - 🇫🇷 法国 (France) 55
+  - 🇯🇵 日本 (Japan) 56
+  - 🇯🇵 日本 (Japan) 57
+  - 🇮🇹 意大利 (Italy) 58
+  - 🇮🇹 意大利 (Italy) 59
+  - 🇺🇸 美国 (United States) 60
   - 🇯🇵 日本 (Japan) 61
   - 🇯🇵 日本 (Japan) 62
-  - 🇩🇪 德国 (Germany) 63
-  - 🇳🇱 荷兰 (Netherlands) 64 R52
-  - 🇩🇪 德国 (Germany) 65
-  - 🇯🇵 日本 (Japan) 66
-  - 🇺🇸 美国 (United States) 67
-  - 🇯🇵 日本 (Japan) 68
-  - 🇺🇸 美国 (United States) 69
-  - 🇳🇱 荷兰 (Netherlands) 70
-  - 🇧🇷 巴西 (Brazil) 71
-  - 🇩🇪 德国 (Germany) 72 ⚠R
-  - 🇫🇷 法国 (France) 73 R41
-  - 🇯🇵 日本 (Japan) 74
+  - 🇳🇱 荷兰 (Netherlands) 63
+  - 🇮🇹 意大利 (Italy) 64 ⚠R
+  - 🇺🇸 美国 (United States) 65
+  - 🇮🇹 意大利 (Italy) 66
+  - 🇩🇪 德国 (Germany) 67
+  - 🇩🇪 德国 (Germany) 68 R46
+  - 🇫🇷 法国 (France) 69 R41
+  - 🇯🇵 日本 (Japan) 70
+  - 🇮🇹 意大利 (Italy) 71 R50
+  - 🇯🇵 日本 (Japan) 72
+  - 🇩🇪 德国 (Germany) 73 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 74
   - 🇩🇪 德国 (Germany) 75
-  - 🇺🇸 美国 (United States) 76
-  - 🇳🇱 荷兰 (Netherlands) 77
-  - 🇫🇮 芬兰 (Finland) 78
-  - 🇮🇪 爱尔兰 (Ireland) 79
-  - 🇳🇱 荷兰 (Netherlands) 80
-  - 🇺🇸 美国 (United States) 81
-  - 🇺🇸 美国 (United States) 82
-  - 🇮🇹 意大利 (Italy) 83
-  - 🇩🇪 德国 (Germany) 84 R70
-  - 🇫🇷 法国 (France) 85 R41
-  - 🇩🇪 德国 (Germany) 86
+  - 🇯🇵 日本 (Japan) 76
+  - 🇯🇵 日本 (Japan) 77
+  - 🇫🇷 法国 (France) 78
+  - 🇫🇮 芬兰 (Finland) 79
+  - 🇩🇪 德国 (Germany) 80 R70
+  - 🇩🇪 德国 (Germany) 81 R47
+  - 🇯🇵 日本 (Japan) 82 R56
+  - 🇺🇸 美国 (United States) 83
+  - 🇩🇪 德国 (Germany) 84
+  - 🇳🇱 荷兰 (Netherlands) 85
+  - 🇸🇬 新加坡 (Singapore) 86 R51
   - 🇳🇱 荷兰 (Netherlands) 87
-  - 🇫🇮 芬兰 (Finland) 88
-  - 🇬🇧 英国 (United Kingdom) 89
-  - 🇳🇱 荷兰 (Netherlands) 90
-  - 🇫🇷 法国 (France) 91 R41
-  - 🇮🇳 印度 (India) 92 R53
-  - 🇳🇱 荷兰 (Netherlands) 93 R63
-  - 🇸🇬 新加坡 (Singapore) 94 R47
-  - 🇯🇵 日本 (Japan) 95
-  - 🇸🇪 瑞典 (Sweden) 96
-  - 🇸🇬 新加坡 (Singapore) 97 R47
-  - 🇺🇸 美国 (United States) 98
-  - 🇫🇮 芬兰 (Finland) 99
-  - 🇫🇷 法国 (France) 100 R41
-  - 🇫🇷 法国 (France) 101 R41
-  - 🇳🇱 荷兰 (Netherlands) 102
-  - 🇯🇵 日本 (Japan) 103
-  - 🇸🇬 新加坡 (Singapore) 104 R52
-  - 🇯🇵 日本 (Japan) 105
-  - 🇫🇷 法国 (France) 106 R41
-  - 🇩🇪 德国 (Germany) 107
-  - 🇩🇪 德国 (Germany) 108
-  - 🇸🇬 新加坡 (Singapore) 109 R52
+  - 🇳🇱 荷兰 (Netherlands) 88
+  - 🇩🇪 德国 (Germany) 89
+  - 🇩🇪 德国 (Germany) 90
+  - 🇬🇧 英国 (United Kingdom) 91 R63
+  - 🇸🇬 新加坡 (Singapore) 92 R47
+  - 🇯🇵 日本 (Japan) 93
+  - 🇫🇮 芬兰 (Finland) 94 R47
+  - 🇨🇭 瑞士 (Switzerland) 95 R56
+  - 🇪🇸 西班牙 (Spain) 96
+  - 🇳🇱 荷兰 (Netherlands) 97
+  - 🇯🇵 日本 (Japan) 98
+  - 🇯🇵 日本 (Japan) 99 R53
+  - 🇩🇪 德国 (Germany) 100
+  - 🇺🇸 美国 (United States) 101
+  - 🇷🇺 俄罗斯 (Russia) 102
+  - 🇩🇪 德国 (Germany) 103
+  - 🇯🇵 日本 (Japan) 104
+  - 🇨🇿 捷克 (Czech) 105
+  - 🇯🇵 日本 (Japan) 106 R56
+  - 🇮🇩 印尼 (Indonesia) 107
+  - 🇸🇬 新加坡 (Singapore) 108 R47
+  - 🇯🇵 日本 (Japan) 109 R56
   - 🇫🇮 芬兰 (Finland) 110
-  - 🇫🇷 法国 (France) 111 R41
-  - 🇦🇹 奥地利 (Austria) 112
-  - 🇳🇱 荷兰 (Netherlands) 113
-  - 🇹🇭 泰国 (Thailand) 114
-  - 🇯🇵 日本 (Japan) 115 R56
-  - 🇺🇸 美国 (United States) 116
-  - 🇯🇵 日本 (Japan) 117
-  - 🇺🇸 美国 (United States) 118
-  - 🇯🇵 日本 (Japan) 119 R53
-  - 🇺🇸 美国 (United States) 120
-  - 🇺🇸 美国 (United States) 121 ⚠R
-  - 🇭🇰 中国香港 (Hong Kong) 122
+  - 🇯🇵 日本 (Japan) 111 R56
+  - 🇯🇵 日本 (Japan) 112
+  - 🇮🇹 意大利 (Italy) 113
+  - 🇯🇵 日本 (Japan) 114 R56
+  - 🇳🇱 荷兰 (Netherlands) 115
+  - 🇫🇮 芬兰 (Finland) 116
+  - 🇯🇵 日本 (Japan) 117 R53
+  - 🇫🇷 法国 (France) 118 R41
+  - 🇮🇹 意大利 (Italy) 119
+  - 🇫🇮 芬兰 (Finland) 120
+  - 🇯🇵 日本 (Japan) 121 R67
+  - 🇫🇷 法国 (France) 122 R41
   - 🇯🇵 日本 (Japan) 123 R56
-  - 🇹🇼 中国台湾 (Taiwan) 124
-  - 🇯🇵 日本 (Japan) 125
-  - 🇯🇵 日本 (Japan) 126 R56
-  - 🇯🇵 日本 (Japan) 127
-  - 🇯🇵 日本 (Japan) 128 R67
-  - 🇯🇵 日本 (Japan) 129 R56
-  - 🇮🇳 印度 (India) 130
-  - 🇯🇵 日本 (Japan) 131 R56
-  - 🇸🇬 新加坡 (Singapore) 132 R56
-  - 🇯🇵 日本 (Japan) 133 R53
-  - 🇯🇵 日本 (Japan) 134 R53
-  - 🇯🇵 日本 (Japan) 135
-  - 🇸🇬 新加坡 (Singapore) 136 R52
-  - 🇰🇷 韩国 (South Korea) 137
+  - 🇬🇧 英国 (United Kingdom) 124
+  - 🇫🇮 芬兰 (Finland) 125
+  - 🇫🇮 芬兰 (Finland) 126
+  - 🇩🇪 德国 (Germany) 127
+  - 🇯🇵 日本 (Japan) 128 R53
+  - 🇯🇵 日本 (Japan) 129 R53
+  - 🇺🇸 美国 (United States) 130
+  - 🇫🇷 法国 (France) 131 R41
+  - 🇺🇸 美国 (United States) 132
+  - 🇯🇵 日本 (Japan) 133
+  - 🇫🇮 芬兰 (Finland) 134
+  - 🇫🇮 芬兰 (Finland) 135
+  - 🇮🇩 印尼 (Indonesia) 136
+  - 🇯🇵 日本 (Japan) 137 R56
   - 🇳🇱 荷兰 (Netherlands) 138
-  - 🇸🇬 新加坡 (Singapore) 139
-  - 🇹🇼 中国台湾 (Taiwan) 140
-  - 🇧🇷 巴西 (Brazil) 141
-  - 🇯🇵 日本 (Japan) 142 R56
-  - 🇯🇵 日本 (Japan) 143 R56
-  - 🇸🇬 新加坡 (Singapore) 144
-  - 🇯🇵 日本 (Japan) 145 R53
-  - 🇯🇵 日本 (Japan) 146
-  - 🇭🇰 中国香港 (Hong Kong) 147
-  - 🇦🇺 澳大利亚 (Australia) 148
-  - 🇩🇪 德国 (Germany) 149
-  - 🇩🇪 德国 (Germany) 150 R50
-  - 🇮🇳 印度 (India) 151
-  - 🇰🇷 韩国 (South Korea) 152
-  - 🇸🇬 新加坡 (Singapore) 153 R53
-  - 🇸🇬 新加坡 (Singapore) 154 R56
-  - 🇸🇬 新加坡 (Singapore) 155 R53
-  - 🇸🇬 新加坡 (Singapore) 156
-  - 🇰🇷 韩国 (South Korea) 157
-  - 🇩🇪 德国 (Germany) 158
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 159
-  - 🇳🇱 荷兰 (Netherlands) 160 R67
-  - 🇳🇱 荷兰 (Netherlands) 161
-  - 🇸🇬 新加坡 (Singapore) 162 R53
-  - 🇮🇪 爱尔兰 (Ireland) 163
-  - 🇸🇬 新加坡 (Singapore) 164
-  - 🇫🇷 法国 (France) 165 R41
-  - 🇸🇬 新加坡 (Singapore) 166
-  - 🇪🇪 爱沙尼亚 (Estonia) 167
-  - 🇺🇸 美国 (United States) 168
+  - 🇫🇷 法国 (France) 139 R41
+  - 🇯🇵 日本 (Japan) 140 R56
+  - 🇨🇦 加拿大 (Canada) 141 R54
+  - 🇫🇷 法国 (France) 142 R41
+  - 🇸🇪 瑞典 (Sweden) 143
+  - 🇸🇬 新加坡 (Singapore) 144 R54
+  - 🇨🇿 捷克 (Czech) 145
+  - 🇺🇸 美国 (United States) 146
+  - 🇺🇸 美国 (United States) 147
+  - 🇮🇩 印尼 (Indonesia) 148
+  - 🇯🇵 日本 (Japan) 149
+  - 🇸🇬 新加坡 (Singapore) 150
+  - 🇸🇬 新加坡 (Singapore) 151 R50
+  - 🇩🇪 德国 (Germany) 152
+  - 🇪🇪 爱沙尼亚 (Estonia) 153
+  - 🇸🇬 新加坡 (Singapore) 154 R54
+  - 🇺🇸 美国 (United States) 155
+  - 🇦🇺 澳大利亚 (Australia) 156
+  - 🇸🇬 新加坡 (Singapore) 157
+  - 🇧🇷 巴西 (Brazil) 158
+  - 🇭🇰 中国香港 (Hong Kong) 159
+  - 🇺🇸 美国 (United States) 160
+  - 🇮🇳 印度 (India) 161
+  - 🇯🇵 日本 (Japan) 162 R56
+  - 🇸🇬 新加坡 (Singapore) 163 R53
+  - 🇨🇳 CN 164
+  - 🇭🇰 中国香港 (Hong Kong) 165 R43
+  - 🇸🇬 新加坡 (Singapore) 166 R46
+  - 🇰🇷 韩国 (South Korea) 167
+  - 🇫🇷 法国 (France) 168 R41
   - 🇸🇬 新加坡 (Singapore) 169
-  - 🇰🇷 韩国 (South Korea) 170
-  - 🇭🇰 中国香港 (Hong Kong) 171
-  - 🇳🇱 荷兰 (Netherlands) 172
-  - 🇺🇸 美国 (United States) 173
-  - 🇸🇪 瑞典 (Sweden) 174
+  - 🇮🇳 印度 (India) 170
+  - 🇸🇬 新加坡 (Singapore) 171 R53
+  - 🇻🇳 越南 (Vietnam) 172
+  - 🇫🇮 芬兰 (Finland) 173
+  - 🇺🇸 美国 (United States) 174
+  - 🇳🇱 荷兰 (Netherlands) 175
+  - 🇸🇬 新加坡 (Singapore) 176 R53
+  - 🇮🇳 印度 (India) 177
+  - 🇯🇵 日本 (Japan) 178
+  - 🇸🇬 新加坡 (Singapore) 179
+  - 🇯🇵 日本 (Japan) 180
+  - 🇳🇱 荷兰 (Netherlands) 181
+  - 🇮🇱 以色列 (Israel) 182
+  - 🇺🇸 美国 (United States) 183
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 184
+  - 🇺🇸 美国 (United States) 185
+  - 🇯🇵 日本 (Japan) 186
+  - 🇳🇱 荷兰 (Netherlands) 187
+  - 🇯🇵 日本 (Japan) 188
+  - 🇩🇪 德国 (Germany) 189 R46
+  - 🇳🇱 荷兰 (Netherlands) 190
+  - 🇸🇬 新加坡 (Singapore) 191
+  - 🇩🇪 德国 (Germany) 192
+  - 🇺🇸 美国 (United States) 193
+  - 🇸🇬 新加坡 (Singapore) 194
+  - 🇩🇪 德国 (Germany) 195
+  - 🇳🇱 荷兰 (Netherlands) 196
+  - 🇳🇱 荷兰 (Netherlands) 197
+  - 🇪🇪 爱沙尼亚 (Estonia) 198
+  - 🇹🇼 中国台湾 (Taiwan) 199
+  - 🇳🇱 荷兰 (Netherlands) 200
+  - 🇭🇰 中国香港 (Hong Kong) 201
+  - 🇳🇱 荷兰 (Netherlands) 202
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (移动家宽)
-  - 🇮🇩 印尼 (Indonesia) 02 (移动家宽)
-  - 🇺🇸 美国 (United States) 03 R52
+  - 🇮🇩 印尼 (Indonesia) 01 (移动家宽)
+  - 🇺🇸 美国 (United States) 02
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04 R50
   - 🇺🇸 美国 (United States) 05
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇺🇸 美国 (United States) 07
-  - 🇺🇸 美国 (United States) 08 R59
-  - 🇬🇧 英国 (United Kingdom) 09
-  - 🇺🇸 美国 (United States) 10 R73
-  - 🇺🇸 美国 (United States) 11 ⚠R
-  - 🇺🇸 美国 (United States) 12 R50
-  - 🇺🇸 美国 (United States) 13
-  - 🇬🇧 英国 (United Kingdom) 14 R63
-  - 🇩🇪 德国 (Germany) 15 R46
-  - 🇺🇸 美国 (United States) 16
+  - 🇺🇸 美国 (United States) 06
+  - 🇲🇽 墨西哥 (Mexico) 07
+  - 🇺🇸 美国 (United States) 08
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 11
+  - 🇺🇸 美国 (United States) 12 R57
+  - 🇺🇸 美国 (United States) 13 R67
+  - 🇺🇸 美国 (United States) 14 R51
+  - 🇺🇸 美国 (United States) 15
+  - 🇨🇦 加拿大 (Canada) 16
   - 🇺🇸 美国 (United States) 17
-  - 🇺🇸 美国 (United States) 18 R66
-  - 🇸🇪 瑞典 (Sweden) 19
-  - 🇺🇸 美国 (United States) 20
-  - 🇺🇸 美国 (United States) 21 ⚠R
+  - 🇺🇸 美国 (United States) 18
+  - 🇺🇸 美国 (United States) 19
+  - 🇺🇸 美国 (United States) 20 R50
+  - 🇺🇸 美国 (United States) 21
   - 🇺🇸 美国 (United States) 22
-  - 🇮🇹 意大利 (Italy) 23 ⚠R
+  - 🇺🇸 美国 (United States) 23
   - 🇺🇸 美国 (United States) 24
-  - 🇮🇹 意大利 (Italy) 25
-  - 🇺🇸 美国 (United States) 26 ⚠R
-  - 🇺🇸 美国 (United States) 27 R50
-  - 🇺🇸 美国 (United States) 28 ⚠R
+  - 🇺🇸 美国 (United States) 25
+  - 🇺🇸 美国 (United States) 26
+  - 🇺🇸 美国 (United States) 27 R68
+  - 🇺🇸 美国 (United States) 28
   - 🇺🇸 美国 (United States) 29
   - 🇺🇸 美国 (United States) 30
-  - 🇺🇸 美国 (United States) 31 R70
-  - 🇮🇹 意大利 (Italy) 32
-  - 🇺🇸 美国 (United States) 33
-  - 🇫🇷 法国 (France) 34 R46
-  - 🇳🇱 荷兰 (Netherlands) 35
+  - 🇨🇦 加拿大 (Canada) 31
+  - 🇺🇸 美国 (United States) 32 ⚠R
+  - 🇺🇸 美国 (United States) 33 R45
+  - 🇺🇸 美国 (United States) 34
+  - 🇺🇸 美国 (United States) 35
   - 🇺🇸 美国 (United States) 36
-  - 🇺🇸 美国 (United States) 37
-  - 🇫🇷 法国 (France) 38
-  - 🇮🇹 意大利 (Italy) 39
-  - 🇺🇸 美国 (United States) 40
-  - 🇺🇸 美国 (United States) 41
-  - 🇮🇹 意大利 (Italy) 42
-  - 🇺🇸 美国 (United States) 43
-  - 🇺🇸 美国 (United States) 44
-  - 🇺🇸 美国 (United States) 45
-  - 🇫🇷 法国 (France) 46 R41
-  - 🇺🇸 美国 (United States) 47 R60
-  - 🇺🇸 美国 (United States) 48 R45
-  - 🇬🇧 英国 (United Kingdom) 49 R63
-  - 🇺🇸 美国 (United States) 50
-  - 🇩🇪 德国 (Germany) 51
-  - 🇺🇸 美国 (United States) 52
-  - 🇨🇭 瑞士 (Switzerland) 53
-  - 🇳🇱 荷兰 (Netherlands) 54
-  - 🇫🇮 芬兰 (Finland) 55
-  - 🇩🇪 德国 (Germany) 56
-  - 🇳🇱 荷兰 (Netherlands) 57
-  - 🇫🇷 法国 (France) 58 ⚠R
-  - 🇯🇵 日本 (Japan) 59
-  - 🇯🇵 日本 (Japan) 60
+  - 🇺🇸 美国 (United States) 37 ⚠R
+  - 🇺🇸 美国 (United States) 38 ⚠R
+  - 🇺🇸 美国 (United States) 39
+  - 🇺🇸 美国 (United States) 40 R56
+  - 🇩🇪 德国 (Germany) 41
+  - 🇲🇽 墨西哥 (Mexico) 42
+  - 🇺🇸 美国 (United States) 43 R73
+  - 🇺🇸 美国 (United States) 44 R66
+  - 🇬🇧 英国 (United Kingdom) 45
+  - 🇺🇸 美国 (United States) 46
+  - 🇺🇸 美国 (United States) 47 R67
+  - 🇯🇵 日本 (Japan) 48
+  - 🇺🇸 美国 (United States) 49 ⚠R
+  - 🇦🇹 奥地利 (Austria) 50 R67
+  - 🇬🇧 英国 (United Kingdom) 51 R63
+  - 🇫🇷 法国 (France) 52 R41
+  - 🇸🇪 瑞典 (Sweden) 53
+  - 🇯🇵 日本 (Japan) 54
+  - 🇫🇷 法国 (France) 55
+  - 🇯🇵 日本 (Japan) 56
+  - 🇯🇵 日本 (Japan) 57
+  - 🇮🇹 意大利 (Italy) 58
+  - 🇮🇹 意大利 (Italy) 59
+  - 🇺🇸 美国 (United States) 60
   - 🇯🇵 日本 (Japan) 61
   - 🇯🇵 日本 (Japan) 62
-  - 🇩🇪 德国 (Germany) 63
-  - 🇳🇱 荷兰 (Netherlands) 64 R52
-  - 🇩🇪 德国 (Germany) 65
-  - 🇯🇵 日本 (Japan) 66
-  - 🇺🇸 美国 (United States) 67
-  - 🇯🇵 日本 (Japan) 68
-  - 🇺🇸 美国 (United States) 69
-  - 🇳🇱 荷兰 (Netherlands) 70
-  - 🇧🇷 巴西 (Brazil) 71
-  - 🇩🇪 德国 (Germany) 72 ⚠R
-  - 🇫🇷 法国 (France) 73 R41
-  - 🇯🇵 日本 (Japan) 74
+  - 🇳🇱 荷兰 (Netherlands) 63
+  - 🇮🇹 意大利 (Italy) 64 ⚠R
+  - 🇺🇸 美国 (United States) 65
+  - 🇮🇹 意大利 (Italy) 66
+  - 🇩🇪 德国 (Germany) 67
+  - 🇩🇪 德国 (Germany) 68 R46
+  - 🇫🇷 法国 (France) 69 R41
+  - 🇯🇵 日本 (Japan) 70
+  - 🇮🇹 意大利 (Italy) 71 R50
+  - 🇯🇵 日本 (Japan) 72
+  - 🇩🇪 德国 (Germany) 73 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 74
   - 🇩🇪 德国 (Germany) 75
-  - 🇺🇸 美国 (United States) 76
-  - 🇳🇱 荷兰 (Netherlands) 77
-  - 🇫🇮 芬兰 (Finland) 78
-  - 🇮🇪 爱尔兰 (Ireland) 79
-  - 🇳🇱 荷兰 (Netherlands) 80
-  - 🇺🇸 美国 (United States) 81
-  - 🇺🇸 美国 (United States) 82
-  - 🇮🇹 意大利 (Italy) 83
-  - 🇩🇪 德国 (Germany) 84 R70
-  - 🇫🇷 法国 (France) 85 R41
-  - 🇩🇪 德国 (Germany) 86
+  - 🇯🇵 日本 (Japan) 76
+  - 🇯🇵 日本 (Japan) 77
+  - 🇫🇷 法国 (France) 78
+  - 🇫🇮 芬兰 (Finland) 79
+  - 🇩🇪 德国 (Germany) 80 R70
+  - 🇩🇪 德国 (Germany) 81 R47
+  - 🇯🇵 日本 (Japan) 82 R56
+  - 🇺🇸 美国 (United States) 83
+  - 🇩🇪 德国 (Germany) 84
+  - 🇳🇱 荷兰 (Netherlands) 85
+  - 🇸🇬 新加坡 (Singapore) 86 R51
   - 🇳🇱 荷兰 (Netherlands) 87
-  - 🇫🇮 芬兰 (Finland) 88
-  - 🇬🇧 英国 (United Kingdom) 89
-  - 🇳🇱 荷兰 (Netherlands) 90
-  - 🇫🇷 法国 (France) 91 R41
-  - 🇮🇳 印度 (India) 92 R53
-  - 🇳🇱 荷兰 (Netherlands) 93 R63
-  - 🇸🇬 新加坡 (Singapore) 94 R47
-  - 🇯🇵 日本 (Japan) 95
-  - 🇸🇪 瑞典 (Sweden) 96
-  - 🇸🇬 新加坡 (Singapore) 97 R47
-  - 🇺🇸 美国 (United States) 98
-  - 🇫🇮 芬兰 (Finland) 99
-  - 🇫🇷 法国 (France) 100 R41
-  - 🇫🇷 法国 (France) 101 R41
-  - 🇳🇱 荷兰 (Netherlands) 102
-  - 🇯🇵 日本 (Japan) 103
-  - 🇸🇬 新加坡 (Singapore) 104 R52
-  - 🇯🇵 日本 (Japan) 105
-  - 🇫🇷 法国 (France) 106 R41
-  - 🇩🇪 德国 (Germany) 107
-  - 🇩🇪 德国 (Germany) 108
-  - 🇸🇬 新加坡 (Singapore) 109 R52
+  - 🇳🇱 荷兰 (Netherlands) 88
+  - 🇩🇪 德国 (Germany) 89
+  - 🇩🇪 德国 (Germany) 90
+  - 🇬🇧 英国 (United Kingdom) 91 R63
+  - 🇸🇬 新加坡 (Singapore) 92 R47
+  - 🇯🇵 日本 (Japan) 93
+  - 🇫🇮 芬兰 (Finland) 94 R47
+  - 🇨🇭 瑞士 (Switzerland) 95 R56
+  - 🇪🇸 西班牙 (Spain) 96
+  - 🇳🇱 荷兰 (Netherlands) 97
+  - 🇯🇵 日本 (Japan) 98
+  - 🇯🇵 日本 (Japan) 99 R53
+  - 🇩🇪 德国 (Germany) 100
+  - 🇺🇸 美国 (United States) 101
+  - 🇷🇺 俄罗斯 (Russia) 102
+  - 🇩🇪 德国 (Germany) 103
+  - 🇯🇵 日本 (Japan) 104
+  - 🇨🇿 捷克 (Czech) 105
+  - 🇯🇵 日本 (Japan) 106 R56
+  - 🇮🇩 印尼 (Indonesia) 107
+  - 🇸🇬 新加坡 (Singapore) 108 R47
+  - 🇯🇵 日本 (Japan) 109 R56
   - 🇫🇮 芬兰 (Finland) 110
-  - 🇫🇷 法国 (France) 111 R41
-  - 🇦🇹 奥地利 (Austria) 112
-  - 🇳🇱 荷兰 (Netherlands) 113
-  - 🇹🇭 泰国 (Thailand) 114
-  - 🇯🇵 日本 (Japan) 115 R56
-  - 🇺🇸 美国 (United States) 116
-  - 🇯🇵 日本 (Japan) 117
-  - 🇺🇸 美国 (United States) 118
-  - 🇯🇵 日本 (Japan) 119 R53
-  - 🇺🇸 美国 (United States) 120
-  - 🇺🇸 美国 (United States) 121 ⚠R
-  - 🇭🇰 中国香港 (Hong Kong) 122
+  - 🇯🇵 日本 (Japan) 111 R56
+  - 🇯🇵 日本 (Japan) 112
+  - 🇮🇹 意大利 (Italy) 113
+  - 🇯🇵 日本 (Japan) 114 R56
+  - 🇳🇱 荷兰 (Netherlands) 115
+  - 🇫🇮 芬兰 (Finland) 116
+  - 🇯🇵 日本 (Japan) 117 R53
+  - 🇫🇷 法国 (France) 118 R41
+  - 🇮🇹 意大利 (Italy) 119
+  - 🇫🇮 芬兰 (Finland) 120
+  - 🇯🇵 日本 (Japan) 121 R67
+  - 🇫🇷 法国 (France) 122 R41
   - 🇯🇵 日本 (Japan) 123 R56
-  - 🇹🇼 中国台湾 (Taiwan) 124
-  - 🇯🇵 日本 (Japan) 125
-  - 🇯🇵 日本 (Japan) 126 R56
-  - 🇯🇵 日本 (Japan) 127
-  - 🇯🇵 日本 (Japan) 128 R67
-  - 🇯🇵 日本 (Japan) 129 R56
-  - 🇮🇳 印度 (India) 130
-  - 🇯🇵 日本 (Japan) 131 R56
-  - 🇸🇬 新加坡 (Singapore) 132 R56
-  - 🇯🇵 日本 (Japan) 133 R53
-  - 🇯🇵 日本 (Japan) 134 R53
-  - 🇯🇵 日本 (Japan) 135
-  - 🇸🇬 新加坡 (Singapore) 136 R52
-  - 🇰🇷 韩国 (South Korea) 137
+  - 🇬🇧 英国 (United Kingdom) 124
+  - 🇫🇮 芬兰 (Finland) 125
+  - 🇫🇮 芬兰 (Finland) 126
+  - 🇩🇪 德国 (Germany) 127
+  - 🇯🇵 日本 (Japan) 128 R53
+  - 🇯🇵 日本 (Japan) 129 R53
+  - 🇺🇸 美国 (United States) 130
+  - 🇫🇷 法国 (France) 131 R41
+  - 🇺🇸 美国 (United States) 132
+  - 🇯🇵 日本 (Japan) 133
+  - 🇫🇮 芬兰 (Finland) 134
+  - 🇫🇮 芬兰 (Finland) 135
+  - 🇮🇩 印尼 (Indonesia) 136
+  - 🇯🇵 日本 (Japan) 137 R56
   - 🇳🇱 荷兰 (Netherlands) 138
-  - 🇸🇬 新加坡 (Singapore) 139
-  - 🇹🇼 中国台湾 (Taiwan) 140
-  - 🇧🇷 巴西 (Brazil) 141
-  - 🇯🇵 日本 (Japan) 142 R56
-  - 🇯🇵 日本 (Japan) 143 R56
-  - 🇸🇬 新加坡 (Singapore) 144
-  - 🇯🇵 日本 (Japan) 145 R53
-  - 🇯🇵 日本 (Japan) 146
-  - 🇭🇰 中国香港 (Hong Kong) 147
-  - 🇦🇺 澳大利亚 (Australia) 148
-  - 🇩🇪 德国 (Germany) 149
-  - 🇩🇪 德国 (Germany) 150 R50
-  - 🇮🇳 印度 (India) 151
-  - 🇰🇷 韩国 (South Korea) 152
-  - 🇸🇬 新加坡 (Singapore) 153 R53
-  - 🇸🇬 新加坡 (Singapore) 154 R56
-  - 🇸🇬 新加坡 (Singapore) 155 R53
-  - 🇸🇬 新加坡 (Singapore) 156
-  - 🇰🇷 韩国 (South Korea) 157
-  - 🇩🇪 德国 (Germany) 158
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 159
-  - 🇳🇱 荷兰 (Netherlands) 160 R67
-  - 🇳🇱 荷兰 (Netherlands) 161
-  - 🇸🇬 新加坡 (Singapore) 162 R53
-  - 🇮🇪 爱尔兰 (Ireland) 163
-  - 🇸🇬 新加坡 (Singapore) 164
-  - 🇫🇷 法国 (France) 165 R41
-  - 🇸🇬 新加坡 (Singapore) 166
-  - 🇪🇪 爱沙尼亚 (Estonia) 167
-  - 🇺🇸 美国 (United States) 168
+  - 🇫🇷 法国 (France) 139 R41
+  - 🇯🇵 日本 (Japan) 140 R56
+  - 🇨🇦 加拿大 (Canada) 141 R54
+  - 🇫🇷 法国 (France) 142 R41
+  - 🇸🇪 瑞典 (Sweden) 143
+  - 🇸🇬 新加坡 (Singapore) 144 R54
+  - 🇨🇿 捷克 (Czech) 145
+  - 🇺🇸 美国 (United States) 146
+  - 🇺🇸 美国 (United States) 147
+  - 🇮🇩 印尼 (Indonesia) 148
+  - 🇯🇵 日本 (Japan) 149
+  - 🇸🇬 新加坡 (Singapore) 150
+  - 🇸🇬 新加坡 (Singapore) 151 R50
+  - 🇩🇪 德国 (Germany) 152
+  - 🇪🇪 爱沙尼亚 (Estonia) 153
+  - 🇸🇬 新加坡 (Singapore) 154 R54
+  - 🇺🇸 美国 (United States) 155
+  - 🇦🇺 澳大利亚 (Australia) 156
+  - 🇸🇬 新加坡 (Singapore) 157
+  - 🇧🇷 巴西 (Brazil) 158
+  - 🇭🇰 中国香港 (Hong Kong) 159
+  - 🇺🇸 美国 (United States) 160
+  - 🇮🇳 印度 (India) 161
+  - 🇯🇵 日本 (Japan) 162 R56
+  - 🇸🇬 新加坡 (Singapore) 163 R53
+  - 🇨🇳 CN 164
+  - 🇭🇰 中国香港 (Hong Kong) 165 R43
+  - 🇸🇬 新加坡 (Singapore) 166 R46
+  - 🇰🇷 韩国 (South Korea) 167
+  - 🇫🇷 法国 (France) 168 R41
   - 🇸🇬 新加坡 (Singapore) 169
-  - 🇰🇷 韩国 (South Korea) 170
-  - 🇭🇰 中国香港 (Hong Kong) 171
-  - 🇳🇱 荷兰 (Netherlands) 172
-  - 🇺🇸 美国 (United States) 173
-  - 🇸🇪 瑞典 (Sweden) 174
+  - 🇮🇳 印度 (India) 170
+  - 🇸🇬 新加坡 (Singapore) 171 R53
+  - 🇻🇳 越南 (Vietnam) 172
+  - 🇫🇮 芬兰 (Finland) 173
+  - 🇺🇸 美国 (United States) 174
+  - 🇳🇱 荷兰 (Netherlands) 175
+  - 🇸🇬 新加坡 (Singapore) 176 R53
+  - 🇮🇳 印度 (India) 177
+  - 🇯🇵 日本 (Japan) 178
+  - 🇸🇬 新加坡 (Singapore) 179
+  - 🇯🇵 日本 (Japan) 180
+  - 🇳🇱 荷兰 (Netherlands) 181
+  - 🇮🇱 以色列 (Israel) 182
+  - 🇺🇸 美国 (United States) 183
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 184
+  - 🇺🇸 美国 (United States) 185
+  - 🇯🇵 日本 (Japan) 186
+  - 🇳🇱 荷兰 (Netherlands) 187
+  - 🇯🇵 日本 (Japan) 188
+  - 🇩🇪 德国 (Germany) 189 R46
+  - 🇳🇱 荷兰 (Netherlands) 190
+  - 🇸🇬 新加坡 (Singapore) 191
+  - 🇩🇪 德国 (Germany) 192
+  - 🇺🇸 美国 (United States) 193
+  - 🇸🇬 新加坡 (Singapore) 194
+  - 🇩🇪 德国 (Germany) 195
+  - 🇳🇱 荷兰 (Netherlands) 196
+  - 🇳🇱 荷兰 (Netherlands) 197
+  - 🇪🇪 爱沙尼亚 (Estonia) 198
+  - 🇹🇼 中国台湾 (Taiwan) 199
+  - 🇳🇱 荷兰 (Netherlands) 200
+  - 🇭🇰 中国香港 (Hong Kong) 201
+  - 🇳🇱 荷兰 (Netherlands) 202
 rules:
 - MATCH,PROXIES

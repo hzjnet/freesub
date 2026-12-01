@@ -5,30 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 210.0.244.192
-  port: 443
-  udp: true
-  type: vless
-  uuid: ee221c1d-fd62-4b91-992e-3ea851436eb7
-  tls: true
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 02
   server: 116.213.43.43
-  port: 11106
+  port: 11103
   udp: true
   type: vless
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
+    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
+    short-id: 9564e1a7a1cf8b3a
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R43
+  server: 91.199.84.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 03
   server: quick.634570.xyz
   port: 34567
@@ -43,7 +40,7 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R43
   - 🇭🇰 中国香港 (Hong Kong) 03
 - name: AUTO
   type: url-test
@@ -51,7 +48,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R43
   - 🇭🇰 中国香港 (Hong Kong) 03
 rules:
 - MATCH,PROXIES

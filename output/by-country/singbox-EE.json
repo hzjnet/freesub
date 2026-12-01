@@ -4,15 +4,50 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01",
-      "server": "94.249.225.71",
-      "server_port": 443,
-      "password": "5fae7807-ade8-487e-94b5-7e4030c26b0f",
+      "server": "ee1-g4i.wcloud.su",
+      "server_port": 3257,
+      "uuid": "6f1ac2ee-4382-4869-9049-1a07e3bdc3dd",
       "tls": {
         "enabled": true,
-        "server_name": "nl2.nuvoryxdata.com",
-        "insecure": false
+        "server_name": "ee1-g4i.wcloud.su",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02",
+      "server": "0ae841g.ee3.h1clayd.click",
+      "server_port": 443,
+      "uuid": "89424034-d8de-4173-98b6-ef0a85b8c98f",
+      "tls": {
+        "enabled": true,
+        "server_name": "0ae841g.ee3.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk",
+          "short_id": "387cae96238a0ff2"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "c202f45df63d"
       }
     },
     {
@@ -20,14 +55,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01",
+        "🇪🇪 爱沙尼亚 (Estonia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01",
+        "🇪🇪 爱沙尼亚 (Estonia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

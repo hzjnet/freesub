@@ -5,28 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽)",
-      "server": "31.59.179.210",
-      "server_port": 443,
-      "uuid": "5f4052c9-180f-49a4-b99b-e8f2715e6fab",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gr3.xt-game.top",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 02 (移动家宽)",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 (移动家宽)",
       "server": "130.94.95.126",
       "server_port": 443,
       "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
@@ -49,16 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (移动家宽)",
-        "🇮🇩 印尼 (Indonesia) 02 (移动家宽)"
+        "🇮🇩 印尼 (Indonesia) 01 (移动家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (移动家宽)",
-        "🇮🇩 印尼 (Indonesia) 02 (移动家宽)"
+        "🇮🇩 印尼 (Indonesia) 01 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

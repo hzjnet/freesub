@@ -4,24 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01
-  server: 45.144.164.241
-  port: 1081
+- name: 🇨🇳 CN 01
+  server: 39.108.113.127
+  port: 10086
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: zb8h0wioqz3in16h
+  type: vmess
+  uuid: 74e07df3-f82a-4791-987f-247c3c395866
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01
+  - 🇨🇳 CN 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01
+  - 🇨🇳 CN 01
 rules:
 - MATCH,PROXIES
