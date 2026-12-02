@@ -5,46 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01
-  server: ee1-g4i.wcloud.su
-  port: 3257
+  server: render.com
+  port: 2095
   udp: true
   type: vless
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  tls: true
-  servername: ee1-g4i.wcloud.su
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02
-  server: 0ae841g.ee3.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  tls: true
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.h1clayd.click
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01
-  - 🇪🇪 爱沙尼亚 (Estonia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01
-  - 🇪🇪 爱沙尼亚 (Estonia) 02
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇻🇳 越南 (Vietnam) 01",
-      "server": "kir3.crackerbinam.org",
-      "server_port": 56026,
-      "uuid": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 01",
+      "server": "46.247.41.18",
+      "server_port": 443,
+      "uuid": "81c91c05-179f-4b87-95ca-3306677fb310",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "g-it-3.newdomainreska.beer",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls",
-          "short_id": "99676967e6867063"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "g3x"
       }
     },
     {
@@ -28,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01"
+        "🇱🇻 拉脱维亚 (Latvia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01"
+        "🇱🇻 拉脱维亚 (Latvia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

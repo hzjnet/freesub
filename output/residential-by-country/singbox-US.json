@@ -4,19 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "150.230.229.100",
-      "server_port": 20000,
-      "password": "CyG0RFxMjzs41uQD4OLuHQ==",
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽)",
+      "server": "12.217.32.106",
+      "server_port": 443,
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "hy2-br2.whuiy.xyz",
+        "server_name": "a7x2a06a22.boredgamings.xyz",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "CyG0RFxMjzs41uQD4OLuHQ=="
       }
     },
     {
@@ -24,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 巴西 (Brazil) 01"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 巴西 (Brazil) 01"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
