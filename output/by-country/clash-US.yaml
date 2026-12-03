@@ -4,184 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 R67
-  server: 15.204.97.219
-  port: 23576
+- name: 🇺🇸 美国 (United States) 01 R51
+  server: 138.197.89.234
+  port: 28960
   udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 02 ⚠R
-  server: 15.204.97.216
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 03 ⚠R
-  server: 15.204.97.195
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 04 R73
-  server: 15.204.97.198
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 05 R68
-  server: 15.204.97.209
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 06 R56
-  server: 15.204.97.206
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 07 R66
-  server: 15.204.97.214
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 08 ⚠R
-  server: 15.204.97.197
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 09 R50
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸 美国 (United States) 02 R43
   server: 108.181.9.202
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: G5p6ww4o67HB
-- name: 🇺🇸 美国 (United States) 10
-  server: 172.236.241.130
+- name: 🇺🇸 美国 (United States) 03 R50
+  server: 198.98.53.130
   port: 443
   udp: true
-  type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  tls: true
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 11
-  server: 172.236.231.45
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  tls: true
-  reality-opts:
-    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-    short-id: 8353867a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 12
-  server: 172.236.238.71
-  port: 443
-  udp: true
-  type: vless
-  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
-  tls: true
-  reality-opts:
-    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
-    short-id: 2419337b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 13
-  server: 172.235.51.71
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 14
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇺🇸 美国 (United States) 04
   server: 172.235.50.209
   port: 443
   udp: true
@@ -198,117 +42,21 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 15
-  server: 172.239.67.142
-  port: 443
+- name: 🇺🇸 美国 (United States) 05 ⚠R
+  server: 15.204.97.216
+  port: 23576
   udp: true
   type: vless
-  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
-  tls: true
-  reality-opts:
-    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
-    short-id: ba356a45
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 16
-  server: 172.233.142.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  tls: true
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 17
-  server: 172.236.227.60
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  tls: true
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 18
-  server: 172.235.49.52
-  port: 443
-  udp: true
-  type: vless
-  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
-  tls: true
-  reality-opts:
-    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
-    short-id: 270d474c
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 美国 (United States) 19
-  server: 172.233.139.212
-  port: 443
-  udp: true
-  type: vless
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  tls: true
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 美国 (United States) 20 R51
-  server: 138.197.89.234
-  port: 28960
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: 🇺🇸 美国 (United States) 21 R45
-  server: 207.244.243.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 22
-  server: 64.32.13.230
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
-  sni: 807fc395-tmm5c0-u5ip77-duku.los.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 23
-  server: 162.35.173.194
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 06
+  server: 216.219.92.98
   port: 443
   udp: true
   type: vless
@@ -320,35 +68,7 @@ proxies:
     short-id: 449f801b009f33f4
   servername: e293c7t.us3.h1clayd.click
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 24
-  server: 2.24.124.64
-  port: 443
-  udp: true
-  type: vless
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-    short-id: 9f1fc5a631ef3126
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 25
-  server: 172.236.239.126
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
-  tls: true
-  reality-opts:
-    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
-    short-id: 357a37e1
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 美国 (United States) 26
+- name: 🇺🇸 美国 (United States) 07
   server: 172.235.32.253
   port: 443
   udp: true
@@ -363,18 +83,59 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 27
-  server: 172.233.139.98
+- name: 🇺🇸 美国 (United States) 08
+  server: ferdolans7.gcorecdn.com
   port: 443
   udp: true
   type: vless
-  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
+  uuid: 1694e3a7-98f2-4ea5-be2c-5a1ba630c3ff
+  tls: true
+  servername: ferdolans7.gcorecdn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ferdolans7
+    headers:
+      Host: ferdolans7.gcorecdn.com
+- name: 🇺🇸 美国 (United States) 09
+  server: 172.236.241.130
+  port: 443
+  udp: true
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
   tls: true
   reality-opts:
-    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
-    short-id: 4d3f31a1
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 美国 (United States) 10 R67
+  server: 15.204.97.219
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 11
+  server: 172.235.51.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -382,8 +143,50 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 28
-  server: 172.64.145.93
+- name: 🇺🇸 美国 (United States) 12
+  server: 172.233.129.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 13
+  server: 83.243.86.189
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  tls: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 14
+  server: 150.241.75.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  servername: latvia-1.shared-download.vip
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 15
+  server: 104.18.42.163
   port: 443
   udp: true
   type: vmess
@@ -398,117 +201,60 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🇺🇸 美国 (United States) 29
-  server: 50.7.41.56
+- name: 🇺🇸 美国 (United States) 16 R46
+  server: 207.244.243.12
   port: 443
   udp: true
   type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: data1.inboxlv.app
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 30
-  server: 150.241.75.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
-  servername: latvia-1.shared-download.vip
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 31
-  server: 020684g.us3.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  tls: true
-  reality-opts:
-    public-key: CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o
-    short-id: 49fc8f7b5d9f71ad
-  servername: 020684g.us3.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7d66dffa43a4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 R67
-  - 🇺🇸 美国 (United States) 02 ⚠R
-  - 🇺🇸 美国 (United States) 03 ⚠R
-  - 🇺🇸 美国 (United States) 04 R73
-  - 🇺🇸 美国 (United States) 05 R68
-  - 🇺🇸 美国 (United States) 06 R56
-  - 🇺🇸 美国 (United States) 07 R66
-  - 🇺🇸 美国 (United States) 08 ⚠R
-  - 🇺🇸 美国 (United States) 09 R50
-  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 01 R51
+  - 🇺🇸 美国 (United States) 02 R43
+  - 🇺🇸 美国 (United States) 03 R50
+  - 🇺🇸 美国 (United States) 04
+  - 🇺🇸 美国 (United States) 05 ⚠R
+  - 🇺🇸 美国 (United States) 06
+  - 🇺🇸 美国 (United States) 07
+  - 🇺🇸 美国 (United States) 08
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10 R67
   - 🇺🇸 美国 (United States) 11
   - 🇺🇸 美国 (United States) 12
   - 🇺🇸 美国 (United States) 13
   - 🇺🇸 美国 (United States) 14
   - 🇺🇸 美国 (United States) 15
-  - 🇺🇸 美国 (United States) 16
-  - 🇺🇸 美国 (United States) 17
-  - 🇺🇸 美国 (United States) 18
-  - 🇺🇸 美国 (United States) 19
-  - 🇺🇸 美国 (United States) 20 R51
-  - 🇺🇸 美国 (United States) 21 R45
-  - 🇺🇸 美国 (United States) 22
-  - 🇺🇸 美国 (United States) 23
-  - 🇺🇸 美国 (United States) 24
-  - 🇺🇸 美国 (United States) 25
-  - 🇺🇸 美国 (United States) 26
-  - 🇺🇸 美国 (United States) 27
-  - 🇺🇸 美国 (United States) 28
-  - 🇺🇸 美国 (United States) 29
-  - 🇺🇸 美国 (United States) 30
-  - 🇺🇸 美国 (United States) 31
+  - 🇺🇸 美国 (United States) 16 R46
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 R67
-  - 🇺🇸 美国 (United States) 02 ⚠R
-  - 🇺🇸 美国 (United States) 03 ⚠R
-  - 🇺🇸 美国 (United States) 04 R73
-  - 🇺🇸 美国 (United States) 05 R68
-  - 🇺🇸 美国 (United States) 06 R56
-  - 🇺🇸 美国 (United States) 07 R66
-  - 🇺🇸 美国 (United States) 08 ⚠R
-  - 🇺🇸 美国 (United States) 09 R50
-  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 01 R51
+  - 🇺🇸 美国 (United States) 02 R43
+  - 🇺🇸 美国 (United States) 03 R50
+  - 🇺🇸 美国 (United States) 04
+  - 🇺🇸 美国 (United States) 05 ⚠R
+  - 🇺🇸 美国 (United States) 06
+  - 🇺🇸 美国 (United States) 07
+  - 🇺🇸 美国 (United States) 08
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10 R67
   - 🇺🇸 美国 (United States) 11
   - 🇺🇸 美国 (United States) 12
   - 🇺🇸 美国 (United States) 13
   - 🇺🇸 美国 (United States) 14
   - 🇺🇸 美国 (United States) 15
-  - 🇺🇸 美国 (United States) 16
-  - 🇺🇸 美国 (United States) 17
-  - 🇺🇸 美国 (United States) 18
-  - 🇺🇸 美国 (United States) 19
-  - 🇺🇸 美国 (United States) 20 R51
-  - 🇺🇸 美国 (United States) 21 R45
-  - 🇺🇸 美国 (United States) 22
-  - 🇺🇸 美国 (United States) 23
-  - 🇺🇸 美国 (United States) 24
-  - 🇺🇸 美国 (United States) 25
-  - 🇺🇸 美国 (United States) 26
-  - 🇺🇸 美国 (United States) 27
-  - 🇺🇸 美国 (United States) 28
-  - 🇺🇸 美国 (United States) 29
-  - 🇺🇸 美国 (United States) 30
-  - 🇺🇸 美国 (United States) 31
+  - 🇺🇸 美国 (United States) 16 R46
 rules:
 - MATCH,PROXIES

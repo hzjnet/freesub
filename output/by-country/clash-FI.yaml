@@ -18,7 +18,33 @@ proxies:
   servername: bobaibiba.site
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02
-  server: 48.102.201.124
+  server: 31.76.8.195
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
+    short-id: ae3cdc4eca7374a8
+  servername: lesson12.schoolpizorbz.xyz
+  client-fingerprint: safari
+- name: 🇫🇮 芬兰 (Finland) 03
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04
+  server: lesson11.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
@@ -30,14 +56,6 @@ proxies:
     short-id: a16c828fc2b70207
   servername: lesson11.schoolpizorbz.xyz
   client-fingerprint: safari
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: 152.234.218.196
-  port: 443
-  udp: true
-  type: hysteria2
-  password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
-  sni: media.embrofree.org
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +64,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
+  - 🇫🇮 芬兰 (Finland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,5 +73,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
+  - 🇫🇮 芬兰 (Finland) 04
 rules:
 - MATCH,PROXIES

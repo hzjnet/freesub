@@ -5,20 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01
-  server: 194.87.45.100
-  port: 443
-  udp: true
-  type: vless
-  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  servername: documentary-soundtrack-2022.poiskfilma.org
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 02
-  server: 132.243.163.247
+  server: 194.87.45.118
   port: 443
   udp: true
   type: vless
@@ -27,7 +14,7 @@ proxies:
   reality-opts:
     public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
     short-id: 3989d4c92a195470
-  servername: 3146e2t.es10.h1clayd.shop
+  servername: 3146e2t.es15.h1clayd.shop
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -35,13 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01
-  - 🇪🇸 西班牙 (Spain) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇸 西班牙 (Spain) 01
-  - 🇪🇸 西班牙 (Spain) 02
 rules:
 - MATCH,PROXIES

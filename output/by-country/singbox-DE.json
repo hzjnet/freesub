@@ -4,86 +4,36 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01",
-      "server": "fdd919g.de40.h1clayd.shop",
-      "server_port": 443,
-      "uuid": "89424034-d8de-4173-98b6-ef0a85b8c98f",
-      "tls": {
-        "enabled": true,
-        "server_name": "fdd919g.de40.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE",
-          "short_id": "9e2a54a22596a95d"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ef359a01db50"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪 德国 (Germany) 02 ⚠R",
-      "server": "91.107.169.224",
-      "server_port": 80,
-      "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
-      "security": "auto",
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/",
-        "host": "google.whatsapp.snapp.torob.basalam.dns-look.space."
-      }
+      "server": "sanaei.velqarion.ir",
+      "server_port": 8080,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "JPhW/TicJSu7rcJdpSqjum4+cp+8qox28gbdvuNkxLo=:nbm62IVy/6Fc7pLGpENhSxNq8NqpXYNayLbhldZ8qRs="
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 03",
-      "server": "13.143.239.224",
+      "tag": "🇩🇪 德国 (Germany) 02",
+      "server": "153.56.229.218",
       "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "uuid": "ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b",
       "tls": {
         "enabled": true,
-        "server_name": "b555a3t.de17.h1clayd.click",
+        "server_name": "71b840t.de7.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
-          "short_id": "d27691e9594ce748"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 04",
-      "server": "94.156.122.124",
-      "server_port": 8443,
-      "uuid": "a23ac1b5-6644-4140-901f-bb5b2d509578",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I",
-          "short_id": "e9f4f534fd"
+          "public_key": "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE",
+          "short_id": "e572b6579ea525d4"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05 R46",
+      "tag": "🇩🇪 德国 (Germany) 03 R46",
       "server": "57.129.113.16",
       "server_port": 8388,
       "method": "chacha20-ietf-poly1305",
@@ -95,10 +45,8 @@
       "outbounds": [
         "auto",
         "🇩🇪 德国 (Germany) 01",
-        "🇩🇪 德国 (Germany) 02 ⚠R",
-        "🇩🇪 德国 (Germany) 03",
-        "🇩🇪 德国 (Germany) 04",
-        "🇩🇪 德国 (Germany) 05 R46"
+        "🇩🇪 德国 (Germany) 02",
+        "🇩🇪 德国 (Germany) 03 R46"
       ]
     },
     {
@@ -106,10 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 德国 (Germany) 01",
-        "🇩🇪 德国 (Germany) 02 ⚠R",
-        "🇩🇪 德国 (Germany) 03",
-        "🇩🇪 德国 (Germany) 04",
-        "🇩🇪 德国 (Germany) 05 R46"
+        "🇩🇪 德国 (Germany) 02",
+        "🇩🇪 德国 (Germany) 03 R46"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

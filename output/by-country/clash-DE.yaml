@@ -5,55 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: fdd919g.de40.h1clayd.shop
+  server: sanaei.velqarion.ir
+  port: 8080
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: JPhW/TicJSu7rcJdpSqjum4+cp+8qox28gbdvuNkxLo=:nbm62IVy/6Fc7pLGpENhSxNq8NqpXYNayLbhldZ8qRs=
+- name: 🇩🇪 德国 (Germany) 02
+  server: 153.56.229.218
   port: 443
   udp: true
   type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
   tls: true
   reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  servername: fdd919g.de40.h1clayd.shop
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 🇩🇪 德国 (Germany) 02 ⚠R
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 03
-  server: 13.143.239.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-    short-id: d27691e9594ce748
-  servername: b555a3t.de17.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 04
-  server: 94.156.122.124
-  port: 8443
-  udp: true
-  type: vless
-  uuid: a23ac1b5-6644-4140-901f-bb5b2d509578
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I
-    short-id: e9f4f534fd
-  servername: www.google.com
-  client-fingerprint: qq
-- name: 🇩🇪 德国 (Germany) 05 R46
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 03 R46
   server: 57.129.113.16
   port: 8388
   udp: true
@@ -66,19 +36,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 ⚠R
-  - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05 R46
+  - 🇩🇪 德国 (Germany) 02
+  - 🇩🇪 德国 (Germany) 03 R46
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 ⚠R
-  - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05 R46
+  - 🇩🇪 德国 (Germany) 02
+  - 🇩🇪 德国 (Germany) 03 R46
 rules:
 - MATCH,PROXIES
