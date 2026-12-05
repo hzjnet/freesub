@@ -4,27 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇺 澳大利亚 (Australia) 01
-  server: 159.13.55.48
-  port: 20000
+- name: 🇨🇭 瑞士 (Switzerland) 01
+  server: 132.243.167.204
+  port: 443
   udp: true
   type: hysteria2
-  password: b42d90fa667942aebc734d60
-  sni: hy2-au2.whuiy.xyz
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: ch.alderfield.apruxdomain.xyz
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 澳大利亚 (Australia) 01
+  - 🇨🇭 瑞士 (Switzerland) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺 澳大利亚 (Australia) 01
+  - 🇨🇭 瑞士 (Switzerland) 01
 rules:
 - MATCH,PROXIES

@@ -4,32 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽)
-  server: 172.64.88.98
+- name: 🇮🇱 以色列 (Israel) 01
+  server: cf.877774.xyz
   port: 443
   udp: true
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  type: vmess
+  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  servername: sap-il.086571.xyz
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    path: /vmess-argo
     headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
+      Host: sap-il.086571.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽)
+  - 🇮🇱 以色列 (Israel) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽)
+  - 🇮🇱 以色列 (Israel) 01
 rules:
 - MATCH,PROXIES
