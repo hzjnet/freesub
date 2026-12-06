@@ -5,22 +5,17 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "144.31.119.115",
-      "server_port": 4443,
-      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01",
+      "server": "201.8.89.27",
+      "server_port": 2053,
+      "uuid": "b5d4af5d-2a55-4c29-804c-00c92f05a8e2",
       "tls": {
         "enabled": true,
-        "server_name": "bobaibiba.site",
+        "server_name": "dunomu.com",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
-          "short_id": "b6e0c5d0f2d5f45d"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -29,14 +24,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇺🇦 乌克兰 (Ukraine) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇺🇦 乌克兰 (Ukraine) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

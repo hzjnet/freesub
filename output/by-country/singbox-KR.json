@@ -6,52 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 01",
-      "server": "13.124.183.182",
+      "server": "3.36.122.11",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 02",
-      "server": "27.102.129.91",
+      "server": "13.124.183.182",
       "server_port": 443,
-      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "erp.earsheen.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
-          "short_id": "0a8811f9c2090394"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 03",
-      "server": "se1.kr.fastline0927.com",
-      "server_port": 443,
-      "uuid": "4f2a8d29-99ad-4775-a7a5-10f56a70414b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M",
-          "short_id": "eae565feb749662c"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
@@ -59,8 +25,7 @@
       "outbounds": [
         "auto",
         "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03"
+        "🇰🇷 韩国 (South Korea) 02"
       ]
     },
     {
@@ -68,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03"
+        "🇰🇷 韩国 (South Korea) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

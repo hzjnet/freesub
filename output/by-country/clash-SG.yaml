@@ -11,13 +11,13 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 02 R51
-  server: 68.183.227.236
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 02 R57
+  server: 172.237.73.233
+  port: 1080
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: chacha20-ietf-poly1305
+  password: 770ba7f9cee948518cb7d17b687e0542
 - name: 🇸🇬 新加坡 (Singapore) 03 R51
   server: 68.183.235.240
   port: 8080
@@ -26,41 +26,20 @@ proxies:
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 04 R51
-  server: 68.183.227.45
+  server: 68.183.227.4
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R57
-  server: sg.sth-outline.giize.com
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: -W2B5aIckISJpMBMz-NaTw
-- name: 🇸🇬 新加坡 (Singapore) 06 R54
-  server: 128.1.186.73
+- name: 🇸🇬 新加坡 (Singapore) 05 R51
+  server: 68.183.227.236
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 07 R51
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 08 R57
-  server: 172.237.73.233
-  port: 1080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 770ba7f9cee948518cb7d17b687e0542
-- name: 🇸🇬 新加坡 (Singapore) 09
+- name: 🇸🇬 新加坡 (Singapore) 06
   server: 45.32.126.249
   port: 443
   udp: true
@@ -73,25 +52,41 @@ proxies:
     short-id: aac3e885ab704d81
   servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 10 R51
-  server: 68.183.227.4
+- name: 🇸🇬 新加坡 (Singapore) 07 R57
+  server: sg.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -W2B5aIckISJpMBMz-NaTw
+- name: 🇸🇬 新加坡 (Singapore) 08 R51
+  server: 68.183.227.45
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 11
-  server: 188.114.99.137
-  port: 80
+- name: 🇸🇬 新加坡 (Singapore) 09 R54
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 10
+  server: 163.128.98.104
+  port: 443
   udp: true
   type: vless
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 🇸🇬 新加坡 (Singapore) 12
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 11
   server: 144.172.85.49
   port: 443
   udp: true
@@ -104,19 +99,31 @@ proxies:
     short-id: c76239986946076a
   servername: www.detik.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 13
-  server: 140.245.113.33
+- name: 🇸🇬 新加坡 (Singapore) 12
+  server: 92.243.74.21
   port: 443
   udp: true
   type: vless
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  servername: learn.microsoft.com
-  client-fingerprint: chrome
+    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
+  servername: gm2.omgcloud.ru
+  client-fingerprint: edge
+- name: 🇸🇬 新加坡 (Singapore) 13
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: safari
 - name: 🇸🇬 新加坡 (Singapore) 14
   server: 147.93.173.45
   port: 10444
@@ -130,77 +137,52 @@ proxies:
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 15
-  server: 141.193.213.20
-  port: 8443
+- name: 🇸🇬 新加坡 (Singapore) 15 R51
+  server: 128.199.172.224
+  port: 8080
   udp: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 16
-  server: www.zoom.us
-  port: 443
-  udp: true
-  type: vless
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01 R51
-  - 🇸🇬 新加坡 (Singapore) 02 R51
+  - 🇸🇬 新加坡 (Singapore) 02 R57
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
-  - 🇸🇬 新加坡 (Singapore) 05 R57
-  - 🇸🇬 新加坡 (Singapore) 06 R54
-  - 🇸🇬 新加坡 (Singapore) 07 R51
-  - 🇸🇬 新加坡 (Singapore) 08 R57
-  - 🇸🇬 新加坡 (Singapore) 09
-  - 🇸🇬 新加坡 (Singapore) 10 R51
+  - 🇸🇬 新加坡 (Singapore) 05 R51
+  - 🇸🇬 新加坡 (Singapore) 06
+  - 🇸🇬 新加坡 (Singapore) 07 R57
+  - 🇸🇬 新加坡 (Singapore) 08 R51
+  - 🇸🇬 新加坡 (Singapore) 09 R54
+  - 🇸🇬 新加坡 (Singapore) 10
   - 🇸🇬 新加坡 (Singapore) 11
   - 🇸🇬 新加坡 (Singapore) 12
   - 🇸🇬 新加坡 (Singapore) 13
   - 🇸🇬 新加坡 (Singapore) 14
-  - 🇸🇬 新加坡 (Singapore) 15
-  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇸🇬 新加坡 (Singapore) 15 R51
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01 R51
-  - 🇸🇬 新加坡 (Singapore) 02 R51
+  - 🇸🇬 新加坡 (Singapore) 02 R57
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
-  - 🇸🇬 新加坡 (Singapore) 05 R57
-  - 🇸🇬 新加坡 (Singapore) 06 R54
-  - 🇸🇬 新加坡 (Singapore) 07 R51
-  - 🇸🇬 新加坡 (Singapore) 08 R57
-  - 🇸🇬 新加坡 (Singapore) 09
-  - 🇸🇬 新加坡 (Singapore) 10 R51
+  - 🇸🇬 新加坡 (Singapore) 05 R51
+  - 🇸🇬 新加坡 (Singapore) 06
+  - 🇸🇬 新加坡 (Singapore) 07 R57
+  - 🇸🇬 新加坡 (Singapore) 08 R51
+  - 🇸🇬 新加坡 (Singapore) 09 R54
+  - 🇸🇬 新加坡 (Singapore) 10
   - 🇸🇬 新加坡 (Singapore) 11
   - 🇸🇬 新加坡 (Singapore) 12
   - 🇸🇬 新加坡 (Singapore) 13
   - 🇸🇬 新加坡 (Singapore) 14
-  - 🇸🇬 新加坡 (Singapore) 15
-  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇸🇬 新加坡 (Singapore) 15 R51
 rules:
 - MATCH,PROXIES
