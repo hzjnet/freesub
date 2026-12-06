@@ -5,24 +5,31 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "104.194.145.26",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "tag": "🇹🇭 泰国 (Thailand) 01",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "75af387f-99c5-47a8-9f1b-1eb9703a5707",
+      "transport": {
+        "type": "ws",
+        "path": "/pro",
+        "headers": {
+          "Host": "d3ovxdam53bl8f.cloudfront.net"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01"
+        "🇹🇭 泰国 (Thailand) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01"
+        "🇹🇭 泰国 (Thailand) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

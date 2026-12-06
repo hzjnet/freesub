@@ -5,30 +5,32 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 01",
-      "server": "69.10.61.54",
-      "server_port": 18854,
-      "method": "aes-128-gcm",
-      "password": "Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE"
+      "tag": "🇺🇸 美国 (United States) 01 R51",
+      "server": "138.197.89.234",
+      "server_port": 28960,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 02 R58",
-      "server": "5.34.178.120",
+      "tag": "🇺🇸 美国 (United States) 02",
+      "server": "104.24.30.89",
       "server_port": 443,
-      "uuid": "23b848b7-93e5-4d96-b36d-ed704912e5b7",
-      "flow": "xtls-rprx-vision",
+      "uuid": "aebe5a70-0ca3-46ce-8208-8b5bab1346ce",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "rAyAn-007.nAsTaRaN.DpDnS.OrG",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw",
-          "short_id": "e16bbf1a5bee2321"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rayan-007.nastaran.dpdns.org"
         }
       }
     },
@@ -42,7 +44,329 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 04 R46",
+      "tag": "🇺🇸 美国 (United States) 04",
+      "server": "104.18.26.94",
+      "server_port": 443,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 05",
+      "server": "195.211.98.43",
+      "server_port": 443,
+      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
+          "short_id": "9c56fddf237e8eaf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 06",
+      "server": "104.26.4.157",
+      "server_port": 2083,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 07",
+      "server": "172.67.71.122",
+      "server_port": 2087,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 08",
+      "server": "172.67.75.194",
+      "server_port": 8443,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 09",
+      "server": "2.24.124.64",
+      "server_port": 443,
+      "uuid": "719b9354-45e2-4718-8709-d965b64554db",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls",
+          "short_id": "9f1fc5a631ef3126"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 10",
+      "server": "104.16.148.244",
+      "server_port": 2087,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 11",
+      "server": "172.67.67.178",
+      "server_port": 443,
+      "uuid": "aebe5a70-0ca3-46ce-8208-8b5bab1346ce",
+      "tls": {
+        "enabled": true,
+        "server_name": "rAyAn-007.nAsTaRaN.DpDnS.OrG",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rayan-007.nastaran.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 12",
+      "server": "104.26.4.60",
+      "server_port": 2053,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 13",
+      "server": "104.18.27.94",
+      "server_port": 443,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 14",
+      "server": "188.114.97.3",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "newwk1.f1w.de5.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "newwk1.f1w.de5.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 15",
+      "server": "104.26.5.157",
+      "server_port": 2083,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 美国 (United States) 16",
+      "server": "47.85.173.222",
+      "server_port": 8444,
+      "password": "self:x6uDCwbYrdqPUcmotDvuGXOi",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps.wannian.fun",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 17",
+      "server": "172.64.146.66",
+      "server_port": 8443,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 18",
+      "server": "104.24.31.89",
+      "server_port": 443,
+      "uuid": "aebe5a70-0ca3-46ce-8208-8b5bab1346ce",
+      "tls": {
+        "enabled": true,
+        "server_name": "rAyAn-007.nAsTaRaN.DpDnS.OrG",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rayan-007.nastaran.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 19 R46",
       "server": "207.244.243.12",
       "server_port": 443,
       "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
@@ -62,37 +386,39 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 05",
-      "server": "2.24.124.64",
-      "server_port": 443,
-      "uuid": "719b9354-45e2-4718-8709-d965b64554db",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls",
-          "short_id": "9f1fc5a631ef3126"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 06 R43",
+      "tag": "🇺🇸 美国 (United States) 20 R43",
       "server": "108.181.9.202",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "G5p6ww4o67HB"
     },
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 21",
+      "server": "172.66.47.45",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "wk1.f1w.de5.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wk1.f1w.de5.net"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 07",
+      "tag": "🇺🇸 美国 (United States) 22",
       "server": "43.173.67.42",
       "server_port": 47116,
       "uuid": "fc3347e2-007d-4cad-fe28-3d80672c3ccc",
@@ -100,7 +426,53 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 08",
+      "tag": "🇺🇸 美国 (United States) 23 R46",
+      "server": "209.126.77.206",
+      "server_port": 443,
+      "uuid": "04716e85-9051-f320-8d18-a6e4396b80ac",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-fqer2v7f-workspace-v5kuc1.cloady.io",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ffeb22b7540ede98",
+        "headers": {
+          "Host": "xray-fqer2v7f-workspace-v5kuc1.cloady.io"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 24",
+      "server": "47.89.193.25",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 美国 (United States) 25 R57",
+      "server": "172.232.173.175",
+      "server_port": 8881,
+      "uuid": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "pull.free.video.10010.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 26",
       "server": "172.236.241.130",
       "server_port": 443,
       "uuid": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
@@ -126,52 +498,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 09 R57",
-      "server": "172.232.173.175",
-      "server_port": 8881,
-      "uuid": "afb659e0-ffab-471e-b682-696f8c5b3c47",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 10 R67",
-      "server": "15.204.97.219",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuck.rkn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸 美国 (United States) 11",
-      "server": "47.85.173.222",
-      "server_port": 8444,
-      "password": "self:x6uDCwbYrdqPUcmotDvuGXOi",
-      "tls": {
-        "enabled": true,
-        "server_name": "vps.wannian.fun",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 12",
+      "tag": "🇺🇸 美国 (United States) 27",
       "server": "172.235.50.209",
       "server_port": 443,
       "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
@@ -197,31 +525,58 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 28",
+      "server": "184.174.69.147",
+      "server_port": 48048,
+      "method": "chacha20-ietf-poly1305",
+      "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy"
+    },
+    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 13 R46",
-      "server": "209.126.77.206",
+      "tag": "🇺🇸 美国 (United States) 29",
+      "server": "195.123.240.65",
       "server_port": 443,
-      "uuid": "04716e85-9051-f320-8d18-a6e4396b80ac",
+      "uuid": "ce18d0eb-5c71-41f9-96e5-1632e22456e4",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xray-fqer2v7f-workspace-v5kuc1.cloady.io",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ffeb22b7540ede98",
-        "headers": {
-          "Host": "xray-fqer2v7f-workspace-v5kuc1.cloady.io"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE",
+          "short_id": "19296c9f1bf9c7b1"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 14",
+      "tag": "🇺🇸 美国 (United States) 30",
+      "server": "192.255.149.219",
+      "server_port": 443,
+      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
+          "short_id": "96c3071ad2ae0e73"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 31",
       "server": "172.235.51.71",
       "server_port": 443,
       "uuid": "3c17ead6-201a-4fba-8246-6327b911a1be",
@@ -245,43 +600,95 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 15",
-      "server": "192.255.149.219",
+      "tag": "🇺🇸 美国 (United States) 32",
+      "server": "172.235.32.253",
       "server_port": 443,
-      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
-      "flow": "xtls-rprx-vision",
+      "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "itunes.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
-          "short_id": "96c3071ad2ae0e73"
+          "public_key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA",
+          "short_id": "ac184496"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 33",
+      "server": "qskj.176jack.xyz",
+      "server_port": 40410,
+      "uuid": "0ef50eb6-5115-4809-8092-ae42e254aa83",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "explore.amd.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw",
+          "short_id": "d24288ca"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 16",
-      "server": "104.194.132.107",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 17 R51",
-      "server": "138.197.89.234",
-      "server_port": 28960,
-      "method": "chacha20-ietf-poly1305",
-      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+      "tag": "🇺🇸 美国 (United States) 34 R67",
+      "server": "15.204.97.219",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": ""
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 18",
+      "tag": "🇺🇸 美国 (United States) 35",
+      "server": "104.24.154.5",
+      "server_port": 8443,
+      "uuid": "bc591bd5-3fc9-9f3e-b194-939100000004",
+      "tls": {
+        "enabled": true,
+        "server_name": "flow-turbo-727.deloy10120.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "flow-turbo-727.deloy10120.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 36",
       "server": "83.243.86.189",
       "server_port": 443,
       "uuid": "cd78f948-69a7-43e6-b1b3-fa09eba50d5d",
@@ -301,8 +708,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 19",
-      "server": "172.64.145.93",
+      "tag": "🇺🇸 美国 (United States) 37",
+      "server": "172.66.0.1",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
@@ -320,29 +727,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 20 R42",
-      "server": "US122201.ssgreen.org",
-      "server_port": 443,
-      "uuid": "caf59ea6-b5a1-4881-88e7-d268b6762324",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "US122201.ssgreen.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wes",
-        "headers": {
-          "Host": "US122201.ssgreen.org"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 21",
-      "server": "latvia-1.shared-download.vip",
+      "tag": "🇺🇸 美国 (United States) 38",
+      "server": "150.241.75.79",
       "server_port": 443,
       "uuid": "24073efa-b561-4a0f-bc4c-7ef4e73f641c",
       "flow": "xtls-rprx-vision",
@@ -361,58 +748,149 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 39",
+      "server": "103.246.248.3",
+      "server_port": 443,
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl.slopworks.co.uk",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 美国 (United States) 40",
+      "server": "188.114.99.137",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 美国 (United States) 41",
+      "server": "172.66.203.67",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01",
-        "🇺🇸 美国 (United States) 02 R58",
+        "🇺🇸 美国 (United States) 01 R51",
+        "🇺🇸 美国 (United States) 02",
         "🇺🇸 美国 (United States) 03 R50",
-        "🇺🇸 美国 (United States) 04 R46",
+        "🇺🇸 美国 (United States) 04",
         "🇺🇸 美国 (United States) 05",
-        "🇺🇸 美国 (United States) 06 R43",
+        "🇺🇸 美国 (United States) 06",
         "🇺🇸 美国 (United States) 07",
         "🇺🇸 美国 (United States) 08",
-        "🇺🇸 美国 (United States) 09 R57",
-        "🇺🇸 美国 (United States) 10 R67",
+        "🇺🇸 美国 (United States) 09",
+        "🇺🇸 美国 (United States) 10",
         "🇺🇸 美国 (United States) 11",
         "🇺🇸 美国 (United States) 12",
-        "🇺🇸 美国 (United States) 13 R46",
+        "🇺🇸 美国 (United States) 13",
         "🇺🇸 美国 (United States) 14",
         "🇺🇸 美国 (United States) 15",
         "🇺🇸 美国 (United States) 16",
-        "🇺🇸 美国 (United States) 17 R51",
+        "🇺🇸 美国 (United States) 17",
         "🇺🇸 美国 (United States) 18",
-        "🇺🇸 美国 (United States) 19",
-        "🇺🇸 美国 (United States) 20 R42",
-        "🇺🇸 美国 (United States) 21"
+        "🇺🇸 美国 (United States) 19 R46",
+        "🇺🇸 美国 (United States) 20 R43",
+        "🇺🇸 美国 (United States) 21",
+        "🇺🇸 美国 (United States) 22",
+        "🇺🇸 美国 (United States) 23 R46",
+        "🇺🇸 美国 (United States) 24",
+        "🇺🇸 美国 (United States) 25 R57",
+        "🇺🇸 美国 (United States) 26",
+        "🇺🇸 美国 (United States) 27",
+        "🇺🇸 美国 (United States) 28",
+        "🇺🇸 美国 (United States) 29",
+        "🇺🇸 美国 (United States) 30",
+        "🇺🇸 美国 (United States) 31",
+        "🇺🇸 美国 (United States) 32",
+        "🇺🇸 美国 (United States) 33",
+        "🇺🇸 美国 (United States) 34 R67",
+        "🇺🇸 美国 (United States) 35",
+        "🇺🇸 美国 (United States) 36",
+        "🇺🇸 美国 (United States) 37",
+        "🇺🇸 美国 (United States) 38",
+        "🇺🇸 美国 (United States) 39",
+        "🇺🇸 美国 (United States) 40",
+        "🇺🇸 美国 (United States) 41"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01",
-        "🇺🇸 美国 (United States) 02 R58",
+        "🇺🇸 美国 (United States) 01 R51",
+        "🇺🇸 美国 (United States) 02",
         "🇺🇸 美国 (United States) 03 R50",
-        "🇺🇸 美国 (United States) 04 R46",
+        "🇺🇸 美国 (United States) 04",
         "🇺🇸 美国 (United States) 05",
-        "🇺🇸 美国 (United States) 06 R43",
+        "🇺🇸 美国 (United States) 06",
         "🇺🇸 美国 (United States) 07",
         "🇺🇸 美国 (United States) 08",
-        "🇺🇸 美国 (United States) 09 R57",
-        "🇺🇸 美国 (United States) 10 R67",
+        "🇺🇸 美国 (United States) 09",
+        "🇺🇸 美国 (United States) 10",
         "🇺🇸 美国 (United States) 11",
         "🇺🇸 美国 (United States) 12",
-        "🇺🇸 美国 (United States) 13 R46",
+        "🇺🇸 美国 (United States) 13",
         "🇺🇸 美国 (United States) 14",
         "🇺🇸 美国 (United States) 15",
         "🇺🇸 美国 (United States) 16",
-        "🇺🇸 美国 (United States) 17 R51",
+        "🇺🇸 美国 (United States) 17",
         "🇺🇸 美国 (United States) 18",
-        "🇺🇸 美国 (United States) 19",
-        "🇺🇸 美国 (United States) 20 R42",
-        "🇺🇸 美国 (United States) 21"
+        "🇺🇸 美国 (United States) 19 R46",
+        "🇺🇸 美国 (United States) 20 R43",
+        "🇺🇸 美国 (United States) 21",
+        "🇺🇸 美国 (United States) 22",
+        "🇺🇸 美国 (United States) 23 R46",
+        "🇺🇸 美国 (United States) 24",
+        "🇺🇸 美国 (United States) 25 R57",
+        "🇺🇸 美国 (United States) 26",
+        "🇺🇸 美国 (United States) 27",
+        "🇺🇸 美国 (United States) 28",
+        "🇺🇸 美国 (United States) 29",
+        "🇺🇸 美国 (United States) 30",
+        "🇺🇸 美国 (United States) 31",
+        "🇺🇸 美国 (United States) 32",
+        "🇺🇸 美国 (United States) 33",
+        "🇺🇸 美国 (United States) 34 R67",
+        "🇺🇸 美国 (United States) 35",
+        "🇺🇸 美国 (United States) 36",
+        "🇺🇸 美国 (United States) 37",
+        "🇺🇸 美国 (United States) 38",
+        "🇺🇸 美国 (United States) 39",
+        "🇺🇸 美国 (United States) 40",
+        "🇺🇸 美国 (United States) 41"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
