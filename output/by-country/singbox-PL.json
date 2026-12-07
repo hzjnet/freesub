@@ -14,7 +14,7 @@
         "server_name": "b1fca7g.pl11.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -28,44 +28,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "4f008dg.pl9.nodegate.club",
-      "server_port": 443,
-      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
-      "tls": {
-        "enabled": true,
-        "server_name": "4f008dg.pl9.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo",
-          "short_id": "5a315c38f545398e"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "c93d46252fef"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

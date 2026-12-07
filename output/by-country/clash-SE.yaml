@@ -20,7 +20,20 @@ proxies:
   grpc-opts:
     grpc-service-name: 5cf02f416c89
 - name: 🇸🇪 瑞典 (Sweden) 02
-  server: 2.27.23.242
+  server: 45.86.158.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: 227f99523234d6c5
+  servername: aa4de5t.se-p1.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 03
+  server: se-reserv.alderfield.apruxdomain.xyz
   port: 443
   udp: true
   type: hysteria2
@@ -34,6 +47,7 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01
   - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +55,6 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01
   - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 03
 rules:
 - MATCH,PROXIES
