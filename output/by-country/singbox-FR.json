@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 01 R41",
-      "server": "194.122.84.180",
+      "tag": "🇫🇷 法国 (France) 01 R40",
+      "server": "fr3.starmy.store",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
@@ -25,16 +25,17 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 02 R41",
-      "server": "46.105.222.155",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 02 R40",
+      "server": "fr30.enzonic.com",
+      "server_port": 25707,
+      "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "fr30.enzonic.com"
+        }
       }
     },
     {
@@ -51,74 +52,9 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇫🇷 法国 (France) 04 R64",
-      "server": "136.176.67.243",
-      "server_port": 8443,
-      "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
-      "tls": {
-        "enabled": true,
-        "server_name": "fr.pipewer.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 05 R41",
-      "server": "162.19.82.57",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 06",
-      "server": "177.202.118.69",
-      "server_port": 3356,
-      "uuid": "f4068b0c-ce37-4de2-9652-9e6dd86a5d49",
-      "tls": {
-        "enabled": true,
-        "server_name": "fr1-v6k.wcloud.su",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 07 R41",
-      "server": "91.134.35.72",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 08 R41",
-      "server": "9.247.23.243",
+      "tag": "🇫🇷 法国 (France) 04 R41",
+      "server": "9.247.23.153",
       "server_port": 443,
       "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
       "flow": "xtls-rprx-vision",
@@ -137,34 +73,34 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 09",
-      "server": "104.21.74.169",
-      "server_port": 443,
-      "uuid": "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2",
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 05 R41",
+      "server": "46.105.222.153",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "net-v.bitfabric.cam",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/c97ad0fae176",
-        "headers": {
-          "Host": "net-v.bitfabric.cam"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 06 R41",
+      "server": "46.105.222.156",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 10",
+      "tag": "🇫🇷 法国 (France) 07",
       "server": "161.97.160.224",
       "server_port": 443,
       "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
@@ -188,32 +124,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 法国 (France) 01 R41",
-        "🇫🇷 法国 (France) 02 R41",
+        "🇫🇷 法国 (France) 01 R40",
+        "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R41",
-        "🇫🇷 法国 (France) 04 R64",
+        "🇫🇷 法国 (France) 04 R41",
         "🇫🇷 法国 (France) 05 R41",
-        "🇫🇷 法国 (France) 06",
-        "🇫🇷 法国 (France) 07 R41",
-        "🇫🇷 法国 (France) 08 R41",
-        "🇫🇷 法国 (France) 09",
-        "🇫🇷 法国 (France) 10"
+        "🇫🇷 法国 (France) 06 R41",
+        "🇫🇷 法国 (France) 07"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 法国 (France) 01 R41",
-        "🇫🇷 法国 (France) 02 R41",
+        "🇫🇷 法国 (France) 01 R40",
+        "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R41",
-        "🇫🇷 法国 (France) 04 R64",
+        "🇫🇷 法国 (France) 04 R41",
         "🇫🇷 法国 (France) 05 R41",
-        "🇫🇷 法国 (France) 06",
-        "🇫🇷 法国 (France) 07 R41",
-        "🇫🇷 法国 (France) 08 R41",
-        "🇫🇷 法国 (France) 09",
-        "🇫🇷 法国 (France) 10"
+        "🇫🇷 法国 (France) 06 R41",
+        "🇫🇷 法国 (France) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

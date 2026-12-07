@@ -4,55 +4,54 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 01",
-      "server": "5.39.223.19",
-      "server_port": 443,
-      "uuid": "390117f1-8962-4d27-a904-a6cbfbb4b81d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0",
-          "short_id": "2f"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇳🇱 荷兰 (Netherlands) 02",
-      "server": "201.58.182.202",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl.alderfield.apruxdomain.xyz",
-        "insecure": false
-      }
+      "server": "152.53.106.143",
+      "server_port": 2342,
+      "method": "chacha20-ietf-poly1305",
+      "password": "2bueDRvM0TvY7ttZCGy9AB"
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 荷兰 (Netherlands) 03",
-      "server": "13.141.51.162",
+      "tag": "🇳🇱 荷兰 (Netherlands) 02",
+      "server": "185.255.115.192",
       "server_port": 443,
-      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
       "tls": {
         "enabled": true,
-        "server_name": "55661dt.nl9.hopnode.icu",
+        "server_name": "c9a886g.nl6.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "short_id": "e1fe01eaac657173"
+          "public_key": "IkpT9FIW_SMUkSTHBRfdWIUaAERpvKkTse4W8W-6B0s",
+          "short_id": "465145ffa95dc4b5"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cb4b4d890dd8"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 荷兰 (Netherlands) 03",
+      "server": "164.37.224.238",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "f0d7aft.nl13.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI",
+          "short_id": "8956c57cb4c4f8d2"
         }
       }
     },
@@ -79,22 +78,25 @@
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 05",
-      "server": "130.12.242.106",
-      "server_port": 443,
-      "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da",
-      "flow": "xtls-rprx-vision",
+      "server": "150.251.143.236",
+      "server_port": 2223,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
       "tls": {
         "enabled": true,
-        "server_name": "deepl.com",
+        "server_name": "oxaeprivett.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "randomized"
         },
         "reality": {
           "enabled": true,
-          "public_key": "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8",
-          "short_id": "15affa0af66dfc79"
+          "public_key": "a2TOFpteTaek1Dmp8YobdJa9bvQa0hABN7uOSwejnSU",
+          "short_id": "61cd5e57d0089e02"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-telemetry"
       }
     },
     {
