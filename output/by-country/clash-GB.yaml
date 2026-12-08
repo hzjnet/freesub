@@ -19,10 +19,41 @@ proxies:
   tls: true
   servername: lond-1.turbo-tunnel.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: assets0949de8b9829
+- name: 🇬🇧 英国 (United Kingdom) 03
+  server: de-fra-2.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇬🇧 英国 (United Kingdom) 04 R56
+  server: uk01a.anyco.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +61,8 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R56
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -37,5 +70,7 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R56
 rules:
 - MATCH,PROXIES

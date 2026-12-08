@@ -20,12 +20,9 @@
         "enabled": true,
         "server_name": "lond-1.turbo-tunnel.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -34,12 +31,58 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 03",
+      "server": "de-fra-2.opentun.net",
+      "server_port": 8443,
+      "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "opentun-grpc"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 R56",
+      "server": "uk01a.anyco.vip",
+      "server_port": 443,
+      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk01a.anyco.vip",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ccLS/fsldse_192.m3u8",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03",
+        "🇬🇧 英国 (United Kingdom) 04 R56"
       ]
     },
     {
@@ -47,7 +90,9 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03",
+        "🇬🇧 英国 (United Kingdom) 04 R56"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,40 +4,37 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 R53
-  server: 54.39.96.233
+- name: 🇨🇦 加拿大 (Canada) 01 R57
+  server: 15.235.121.109
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
+  password: bel7vxco6e742k9y
 - name: 🇨🇦 加拿大 (Canada) 02
-  server: 184.107.141.234
-  port: 443
-  udp: true
-  type: vless
-  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
-  tls: true
-  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
-- name: 🇨🇦 加拿大 (Canada) 03
   server: 103.106.229.177
-  port: 21002
+  port: 21003
   udp: true
   type: vless
   uuid: 67952583-8572-42e1-943d-0602794f885b
   tls: true
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
+    short-id: f3602a3a1cf928b7
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 03
+  server: 103.106.229.177
+  port: 21004
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 04
   server: 103.106.229.177
   port: 21001
@@ -52,26 +49,14 @@ proxies:
   client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 05
   server: 103.106.229.177
-  port: 21004
+  port: 21002
   udp: true
   type: vless
   uuid: 67952583-8572-42e1-943d-0602794f885b
   tls: true
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 06
-  server: 103.106.229.177
-  port: 21003
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
+    short-id: d9a6b52e98121db2
   servername: www.cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
@@ -79,22 +64,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 R53
+  - 🇨🇦 加拿大 (Canada) 01 R57
   - 🇨🇦 加拿大 (Canada) 02
   - 🇨🇦 加拿大 (Canada) 03
   - 🇨🇦 加拿大 (Canada) 04
   - 🇨🇦 加拿大 (Canada) 05
-  - 🇨🇦 加拿大 (Canada) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 R53
+  - 🇨🇦 加拿大 (Canada) 01 R57
   - 🇨🇦 加拿大 (Canada) 02
   - 🇨🇦 加拿大 (Canada) 03
   - 🇨🇦 加拿大 (Canada) 04
   - 🇨🇦 加拿大 (Canada) 05
-  - 🇨🇦 加拿大 (Canada) 06
 rules:
 - MATCH,PROXIES
