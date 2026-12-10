@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 01 R40",
-      "server": "46.105.222.155",
+      "server": "91.134.35.72",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -32,19 +32,6 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 03 R40",
-      "server": "91.134.35.72",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 04 R40",
       "server": "46.105.222.156",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -56,16 +43,24 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 05 R40",
-      "server": "46.105.222.157",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 04",
+      "server": "161.97.160.224",
+      "server_port": 443,
+      "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+          "short_id": "e6"
+        }
       }
     },
     {
@@ -76,8 +71,7 @@
         "🇫🇷 法国 (France) 01 R40",
         "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R40",
-        "🇫🇷 法国 (France) 04 R40",
-        "🇫🇷 法国 (France) 05 R40"
+        "🇫🇷 法国 (France) 04"
       ]
     },
     {
@@ -87,8 +81,7 @@
         "🇫🇷 法国 (France) 01 R40",
         "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R40",
-        "🇫🇷 法国 (France) 04 R40",
-        "🇫🇷 法国 (France) 05 R40"
+        "🇫🇷 法国 (France) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
