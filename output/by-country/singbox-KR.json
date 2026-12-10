@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 01",
-      "server": "13.124.183.182",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 02",
-      "server": "3.36.122.11",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 03 R59",
+      "tag": "🇰🇷 韩国 (South Korea) 01 R62",
       "server": "203.227.191.97",
       "server_port": 443,
       "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
@@ -31,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -45,18 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03 R59"
+        "🇰🇷 韩国 (South Korea) 01 R62"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03 R59"
+        "🇰🇷 韩国 (South Korea) 01 R62"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
