@@ -6,6 +6,30 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "195.206.235.114",
+      "server_port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "tls": {
+        "enabled": true,
+        "server_name": "85d9e9g.pl17.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w",
+          "short_id": "5cbfeb6eeec6c9d0"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "df97e0be0d84"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 02",
       "server": "619d4dt.pl12.safetunn.shop",
       "server_port": 443,
       "uuid": "ae727302-8491-4887-b1c5-559cf7e348bf",
@@ -28,14 +52,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
