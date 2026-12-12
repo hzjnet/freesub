@@ -4,25 +4,44 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 R41
-  server: peaceful-lamprey.otter826.click
+- name: 🇭🇰 中国香港 (Hong Kong) 01
+  server: 43.159.7.40
   port: 443
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
+  type: vless
+  uuid: d65700f9-cac0-4178-8464-0e151e8c10ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4
+    short-id: '8341'
+  servername: media-hkg-relay.appcli.net
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 02
+  server: 202.144.192.76
+  port: 13779
+  udp: true
+  type: vless
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
+  tls: true
+  reality-opts:
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
+    short-id: af1bdd293097b664
+  servername: tesla.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 R41
+  - 🇭🇰 中国香港 (Hong Kong) 01
+  - 🇭🇰 中国香港 (Hong Kong) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 R41
+  - 🇭🇰 中国香港 (Hong Kong) 01
+  - 🇭🇰 中国香港 (Hong Kong) 02
 rules:
 - MATCH,PROXIES

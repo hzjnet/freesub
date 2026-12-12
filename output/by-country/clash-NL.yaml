@@ -5,47 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 9.247.54.38
-  port: 2223
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  tls: true
-  reality-opts:
-    public-key: a2TOFpteTaek1Dmp8YobdJa9bvQa0hABN7uOSwejnSU
-    short-id: 61cd5e57d0089e02
-  servername: oxaeprivett.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-telemetry
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 84.75.64.117
-  port: 25360
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
-    short-id: 4a32765e4de4cfc9
-  servername: bd09cbr.nl10.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 153.56.229.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  tls: true
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 193.148.253.75
+  server: 195.206.235.74
   port: 443
   udp: true
   type: vless
@@ -55,30 +15,18 @@ proxies:
     public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
     short-id: 8956c57cb4c4f8d2
   servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: de3newswallet.velnux.ir
-  port: 5031
-  udp: true
-  type: vless
-  uuid: 862fd00e-2a90-427c-be6b-2ba6c47809fc
-  tls: true
-  reality-opts:
-    public-key: dMOaYcJKvsgNdFhtr_0UU4i2JXPZ0lhXh1_PmcxZEGc
-    short-id: c237f0ebd01fac41
-  servername: www.hetzner.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 8d3887t.nl25.h1clayd.shop
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 79.182.72.1
   port: 443
   udp: true
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   tls: true
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -87,10 +35,6 @@ proxy-groups:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03
-  - 🇳🇱 荷兰 (Netherlands) 04
-  - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -98,9 +42,5 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03
-  - 🇳🇱 荷兰 (Netherlands) 04
-  - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
 rules:
 - MATCH,PROXIES

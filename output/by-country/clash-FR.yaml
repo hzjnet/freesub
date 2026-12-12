@@ -5,23 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40
-  server: 188.114.96.1
-  port: 443
+  server: 162.19.82.57
+  port: 1270
   udp: true
   type: vmess
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
-  servername: www.windowsmsidownloads.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.windowsmsidownloads.com
 - name: 🇫🇷 法国 (France) 02 R40
-  server: 46.105.222.157
+  server: 91.134.35.72
   port: 1270
   udp: true
   type: vmess
@@ -32,18 +27,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R40
-  server: 194.122.84.180
-  port: 443
+  server: 46.105.222.155
+  port: 1270
   udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  servername: fr3.starmy.store
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R40
   server: 46.105.222.153
   port: 1270
@@ -56,28 +49,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 05 R40
-  server: 46.105.222.155
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R40
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 07 R40
   server: 46.105.222.156
   port: 1270
   udp: true
@@ -88,8 +59,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 08 R40
-  server: 162.19.82.57
+- name: 🇫🇷 法国 (France) 06 R40
+  server: 79.137.99.183
   port: 1270
   udp: true
   type: vmess
@@ -99,14 +70,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 09 R40
-  server: 79.137.99.183
-  port: 19999
+- name: 🇫🇷 法国 (France) 07 R40
+  server: 46.105.222.157
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 10
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08
   server: 161.97.160.224
   port: 443
   udp: true
@@ -118,7 +93,7 @@ proxies:
     public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
     short-id: e6
   servername: passport.yandex.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -131,9 +106,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 05 R40
   - 🇫🇷 法国 (France) 06 R40
   - 🇫🇷 法国 (France) 07 R40
-  - 🇫🇷 法国 (France) 08 R40
-  - 🇫🇷 法国 (France) 09 R40
-  - 🇫🇷 法国 (France) 10
+  - 🇫🇷 法国 (France) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -146,8 +119,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 05 R40
   - 🇫🇷 法国 (France) 06 R40
   - 🇫🇷 法国 (France) 07 R40
-  - 🇫🇷 法国 (France) 08 R40
-  - 🇫🇷 法国 (France) 09 R40
-  - 🇫🇷 法国 (France) 10
+  - 🇫🇷 法国 (France) 08
 rules:
 - MATCH,PROXIES
