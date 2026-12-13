@@ -5,19 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 43.159.7.40
+  server: 154.36.144.92
+  port: 29935
+  udp: true
+  type: vless
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+- name: 🇭🇰 中国香港 (Hong Kong) 02
+  server: 64.118.134.42
   port: 443
   udp: true
   type: vless
-  uuid: d65700f9-cac0-4178-8464-0e151e8c10ff
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  tls: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 03
+  server: vl.004.node-for-bigairport.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4
-    short-id: '8341'
-  servername: media-hkg-relay.appcli.net
+    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
+    short-id: e34bd35bf4
+  servername: ap-east-1.console.aws.amazon.com
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 02
+- name: 🇭🇰 中国香港 (Hong Kong) 04
   server: 202.144.192.76
   port: 13779
   udp: true
@@ -36,6 +54,8 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 03
+  - 🇭🇰 中国香港 (Hong Kong) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +63,7 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 03
+  - 🇭🇰 中国香港 (Hong Kong) 04
 rules:
 - MATCH,PROXIES
