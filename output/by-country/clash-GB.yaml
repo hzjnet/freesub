@@ -11,28 +11,7 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 104.194.145.26
-  port: 35546
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇬🇧 英国 (United Kingdom) 03
-  server: 104.25.36.131
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
-  tls: true
-  servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /80017fc82a762c4a
-    headers:
-      Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-- name: 🇬🇧 英国 (United Kingdom) 04
+- name: 🇬🇧 英国 (United Kingdom) 02 R50
   server: 83.147.19.242
   port: 8448
   udp: true
@@ -45,33 +24,19 @@ proxies:
     path: /xray/vmess
     headers:
       Host: google.com
-- name: 🇬🇧 英国 (United Kingdom) 05 R62
-  server: gb002.fjolskylduoryggisverndar.com
-  port: 443
-  udp: true
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01
-  - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05 R62
+  - 🇬🇧 英国 (United Kingdom) 02 R50
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
-  - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05 R62
+  - 🇬🇧 英国 (United Kingdom) 02 R50
 rules:
 - MATCH,PROXIES

@@ -12,41 +12,8 @@
       "password": "~4HT,}bC@heiRai"
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "104.194.145.26",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "104.25.36.131",
-      "server_port": 443,
-      "uuid": "6620fbe6-2c8f-4e0a-ae1b-903b7f504862",
-      "tls": {
-        "enabled": true,
-        "server_name": "auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/80017fc82a762c4a",
-        "headers": {
-          "Host": "auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 04",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 R50",
       "server": "83.147.19.242",
       "server_port": 8448,
       "uuid": "ec23abba-e6ae-395a-8986-2bd39a377a78",
@@ -60,27 +27,12 @@
       }
     },
     {
-      "type": "anytls",
-      "tag": "🇬🇧 英国 (United Kingdom) 05 R62",
-      "server": "gb002.fjolskylduoryggisverndar.com",
-      "server_port": 443,
-      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
-      "tls": {
-        "enabled": true,
-        "server_name": "gb002.fjolskylduoryggisverndar.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05 R62"
+        "🇬🇧 英国 (United Kingdom) 02 R50"
       ]
     },
     {
@@ -88,10 +40,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05 R62"
+        "🇬🇧 英国 (United Kingdom) 02 R50"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

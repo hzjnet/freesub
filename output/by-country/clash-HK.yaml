@@ -5,37 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 202.144.192.76
-  port: 13779
-  udp: true
-  type: vless
-  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-  tls: true
-  reality-opts:
-    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
-    short-id: af1bdd293097b664
-  servername: tesla.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 02
   server: 154.36.144.92
   port: 29935
   udp: true
   type: vless
   uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-- name: 🇭🇰 中国香港 (Hong Kong) 03
-  server: 191.223.39.187
-  port: 443
+- name: 🇭🇰 中国香港 (Hong Kong) 02
+  server: 47.242.116.137
+  port: 54415
   udp: true
   type: vless
-  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+  uuid: 0f407b98-bf9e-4b3f-abbe-1be95dbf57d4
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
+    public-key: tO1tfgaIK6n28b85Utt5jTEyUBx6NlSKkSZjWNFGfT8
+    short-id: d475b6
+  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 04 R41
+- name: 🇭🇰 中国香港 (Hong Kong) 03 R43
   server: 185.14.47.138
   port: 443
   udp: true
@@ -50,8 +38,7 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04 R41
+  - 🇭🇰 中国香港 (Hong Kong) 03 R43
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,7 +46,6 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04 R41
+  - 🇭🇰 中国香港 (Hong Kong) 03 R43
 rules:
 - MATCH,PROXIES
