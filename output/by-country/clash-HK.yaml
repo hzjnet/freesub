@@ -5,37 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 154.36.144.92
-  port: 29935
-  udp: true
-  type: vless
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-- name: 🇭🇰 中国香港 (Hong Kong) 02
-  server: 64.118.134.42
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
-  tls: true
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: 644b6810b537edec
-  servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03
-  server: vl.004.node-for-bigairport.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
-    short-id: e34bd35bf4
-  servername: ap-east-1.console.aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 04
   server: 202.144.192.76
   port: 13779
   udp: true
@@ -47,6 +16,33 @@ proxies:
     short-id: af1bdd293097b664
   servername: tesla.com
   client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 02
+  server: 154.36.144.92
+  port: 29935
+  udp: true
+  type: vless
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+- name: 🇭🇰 中国香港 (Hong Kong) 03
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 04 R41
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,7 +51,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
   - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
+  - 🇭🇰 中国香港 (Hong Kong) 04 R41
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,6 +60,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
   - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
+  - 🇭🇰 中国香港 (Hong Kong) 04 R41
 rules:
 - MATCH,PROXIES

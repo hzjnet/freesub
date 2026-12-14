@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: vl.027.node-for-bigairport.com
+  server: 3.38.108.70
   port: 443
   udp: true
-  type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
-    short-id: 7a633511
-  servername: ap-northeast-2.console.aws.amazon.com
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
