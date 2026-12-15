@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 201.8.64.254
+  server: 82.38.31.79
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 79.182.39.135
   port: 443
   udp: true
   type: vless
@@ -19,33 +26,56 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 144.31.174.8
-  port: 2083
+- name: 🇳🇱 荷兰 (Netherlands) 03 R50
+  server: 95.155.131.114
+  port: 11371
   udp: true
-  type: vless
-  uuid: 9500bd08-1f96-44ec-b03b-bc6861b6dcb0
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: onecloudstream.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 84.75.64.102
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 155.94.135.176
   port: 443
   udp: true
   type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  servername: www.blokker.nl
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 45.137.203.227
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2044bc08-2138-4e3f-bf7e-a26dbc818a6a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fajube.hagrid-connected.com
+  skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 13.141.37.243
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: 31.59.197.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 9.247.54.228
   port: 443
   udp: true
   type: vless
@@ -59,8 +89,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 204adda7e3da
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 91.238.123.35
+- name: 🇳🇱 荷兰 (Netherlands) 08
+  server: 84.75.64.154
   port: 443
   udp: true
   type: vless
@@ -70,7 +100,7 @@ proxies:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
   servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,9 +108,12 @@ proxy-groups:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03
+  - 🇳🇱 荷兰 (Netherlands) 03 R50
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
+  - 🇳🇱 荷兰 (Netherlands) 06
+  - 🇳🇱 荷兰 (Netherlands) 07
+  - 🇳🇱 荷兰 (Netherlands) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,8 +121,11 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03
+  - 🇳🇱 荷兰 (Netherlands) 03 R50
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
+  - 🇳🇱 荷兰 (Netherlands) 06
+  - 🇳🇱 荷兰 (Netherlands) 07
+  - 🇳🇱 荷兰 (Netherlands) 08
 rules:
 - MATCH,PROXIES

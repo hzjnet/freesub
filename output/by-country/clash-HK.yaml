@@ -4,26 +4,41 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 154.36.144.92
-  port: 29935
+- name: 🇭🇰 中国香港 (Hong Kong) 01 R63
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R63
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03
+  server: 210.0.244.253
+  port: 443
   udp: true
   type: vless
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-- name: 🇭🇰 中国香港 (Hong Kong) 02
-  server: 47.242.116.137
-  port: 54415
-  udp: true
-  type: vless
-  uuid: 0f407b98-bf9e-4b3f-abbe-1be95dbf57d4
-  flow: xtls-rprx-vision
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   tls: true
   reality-opts:
-    public-key: tO1tfgaIK6n28b85Utt5jTEyUBx6NlSKkSZjWNFGfT8
-    short-id: d475b6
-  servername: www.apple.com
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 R43
+- name: 🇭🇰 中国香港 (Hong Kong) 04 R43
   server: 185.14.47.138
   port: 443
   udp: true
@@ -36,16 +51,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03 R43
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
+  - 🇭🇰 中国香港 (Hong Kong) 03
+  - 🇭🇰 中国香港 (Hong Kong) 04 R43
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03 R43
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
+  - 🇭🇰 中国香港 (Hong Kong) 03
+  - 🇭🇰 中国香港 (Hong Kong) 04 R43
 rules:
 - MATCH,PROXIES
