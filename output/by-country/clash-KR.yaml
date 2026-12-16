@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01
-  server: 79.182.72.146
+- name: 🇰🇷 韩国 (South Korea) 01 R58
+  server: 203.227.191.97
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01
+  - 🇰🇷 韩国 (South Korea) 01 R58
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01
+  - 🇰🇷 韩国 (South Korea) 01 R58
 rules:
 - MATCH,PROXIES
