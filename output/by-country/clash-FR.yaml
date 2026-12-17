@@ -11,20 +11,16 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 02
-  server: 46.105.222.155
-  port: 1270
+- name: 🇫🇷 法国 (France) 02 R47
+  server: 79.127.134.247
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03
-  server: 46.105.222.157
-  port: 1270
+  server: 91.134.35.39
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -34,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04
-  server: 79.137.99.183
+  server: 46.105.222.156
   port: 1270
   udp: true
   type: vmess
@@ -45,8 +41,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 05
-  server: 162.19.82.57
-  port: 1270
+  server: 91.134.35.19
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,7 +52,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06
-  server: 91.134.35.72
+  server: 91.134.35.106
   port: 1270
   udp: true
   type: vmess
@@ -80,7 +76,7 @@ proxies:
   servername: adfstat.yandex.ru
   client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 08
-  server: 91.134.35.106
+  server: 91.134.35.72
   port: 1270
   udp: true
   type: vmess
@@ -91,7 +87,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 09
-  server: 46.105.222.156
+  server: 46.105.222.157
   port: 1270
   udp: true
   type: vmess
@@ -101,25 +97,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 10
-  server: 467753211adhhd26433.panlora.ir
-  port: 3390
-  udp: true
-  type: vless
-  uuid: 1cb82b51-4949-4f59-93b7-d51052454c9a
-  tls: true
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: 9791feaccc1ca4d8
-  servername: www.hetzner.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇷 法国 (France) 01
-  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 02 R47
   - 🇫🇷 法国 (France) 03
   - 🇫🇷 法国 (France) 04
   - 🇫🇷 法国 (France) 05
@@ -127,14 +111,13 @@ proxy-groups:
   - 🇫🇷 法国 (France) 07
   - 🇫🇷 法国 (France) 08
   - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇷 法国 (France) 01
-  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 02 R47
   - 🇫🇷 法国 (France) 03
   - 🇫🇷 法国 (France) 04
   - 🇫🇷 法国 (France) 05
@@ -142,6 +125,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 07
   - 🇫🇷 法国 (France) 08
   - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10
 rules:
 - MATCH,PROXIES

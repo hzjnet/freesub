@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) R64",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
+      "server": "4a5b77g.lt2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "4a5b77g.lt2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "9xYwAcECgoarIUROUQfchU4uPC6a0_kyIJIbFWkFv38",
+          "short_id": "f3ce76012350ee61"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "5d370734886d"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64"
+        "🇱🇹 立陶宛 (Lithuania) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64"
+        "🇱🇹 立陶宛 (Lithuania) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

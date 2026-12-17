@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 13.141.36.10
+  server: 82.38.31.79
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 201.8.64.254
   port: 443
   udp: true
   type: vless
@@ -15,25 +22,12 @@ proxies:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
   servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 31.59.197.17
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 03 R53
-  server: 217.217.212.52
+- name: 🇳🇱 荷兰 (Netherlands) 03 R57
+  server: 188.166.109.59
   port: 52014
   udp: true
   type: vless
@@ -44,61 +38,23 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 31.59.197.58
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2f49c718-8ef1-430b-9b37-c4e43bc57759
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 82.38.31.79
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 31.59.197.58
-  port: 443
-  udp: true
-  type: vless
-  uuid: 532f1424-1d3b-45bf-974d-6376671dad1d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 07 R49
-  server: vip12.farvyboy.ir
-  port: 39182
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: TUBNn9B/0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug=:XSIhH96GHmznuDSqHAGxAFdIvl/FtQQqNZf8pzBanf0=
-- name: 🇳🇱 荷兰 (Netherlands) 08
-  server: 155.94.135.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  servername: www.blokker.nl
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 09 R57
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 82.24.145.31
+  port: 443
+  udp: true
+  type: vless
+  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
+  tls: true
+  reality-opts:
+    public-key: Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY
+    short-id: b562c58e1a4c8839
+  servername: 64fcdag.nl28.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 320cf91358c1
+- name: 🇳🇱 荷兰 (Netherlands) 05 R57
   server: 188.166.109.59
   port: 8443
   udp: true
@@ -111,8 +67,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 10 R57
-  server: 188.166.109.59
+- name: 🇳🇱 荷兰 (Netherlands) 06 R53
+  server: 217.217.212.52
   port: 52014
   udp: true
   type: vless
@@ -123,32 +79,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: leviko-nl9898.shopingggg.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
-  servername: www.asus.com
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 12
-  server: kejeci.hagrid-connected.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 954f7311-ebff-411e-ac47-188ad1f7e3cb
-  flow: xtls-rprx-vision
-  tls: true
-  servername: kejeci.hagrid-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 13 R50
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 07 R50
   server: 95.155.131.114
   port: 11371
   udp: true
@@ -159,7 +91,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 14
+- name: 🇳🇱 荷兰 (Netherlands) 08
   server: 144.31.203.145
   port: 443
   udp: true
@@ -172,7 +104,31 @@ proxies:
     short-id: a54ec85c94547b17
   servername: nemicro543.aidating.am
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 15
+- name: 🇳🇱 荷兰 (Netherlands) 09
+  server: 37.221.92.230
+  port: 443
+  udp: true
+  type: vless
+  uuid: d6191293-d0fc-4f2b-8d89-4b94002e80e7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: jivacu.friends-connected.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 10
+  server: 48.102.167.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: b79e34c67850ba15
+  servername: www.asus.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 11
   server: 193.148.253.75
   port: 443
   udp: true
@@ -184,7 +140,71 @@ proxies:
     short-id: 8956c57cb4c4f8d2
   servername: f0d7aft.nl13.h1clayd.click
   client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 12
+  server: 31.59.197.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 13
+  server: 155.94.135.176
+  port: 443
+  udp: true
+  type: vless
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  servername: www.blokker.nl
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 14
+  server: 4d4f0et.ee5.tidalnest.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  tls: true
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.tidalnest.shop
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 15
+  server: 31.59.197.17
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 16
+  server: 130.12.242.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  servername: deepl.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 17
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
   udp: true
@@ -203,20 +223,21 @@ proxy-groups:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03 R53
+  - 🇳🇱 荷兰 (Netherlands) 03 R57
   - 🇳🇱 荷兰 (Netherlands) 04
-  - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07 R49
+  - 🇳🇱 荷兰 (Netherlands) 05 R57
+  - 🇳🇱 荷兰 (Netherlands) 06 R53
+  - 🇳🇱 荷兰 (Netherlands) 07 R50
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09 R57
-  - 🇳🇱 荷兰 (Netherlands) 10 R57
+  - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
   - 🇳🇱 荷兰 (Netherlands) 11
   - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇳🇱 荷兰 (Netherlands) 13 R50
+  - 🇳🇱 荷兰 (Netherlands) 13
   - 🇳🇱 荷兰 (Netherlands) 14
   - 🇳🇱 荷兰 (Netherlands) 15
   - 🇳🇱 荷兰 (Netherlands) 16
+  - 🇳🇱 荷兰 (Netherlands) 17
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -224,19 +245,20 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01
   - 🇳🇱 荷兰 (Netherlands) 02
-  - 🇳🇱 荷兰 (Netherlands) 03 R53
+  - 🇳🇱 荷兰 (Netherlands) 03 R57
   - 🇳🇱 荷兰 (Netherlands) 04
-  - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07 R49
+  - 🇳🇱 荷兰 (Netherlands) 05 R57
+  - 🇳🇱 荷兰 (Netherlands) 06 R53
+  - 🇳🇱 荷兰 (Netherlands) 07 R50
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09 R57
-  - 🇳🇱 荷兰 (Netherlands) 10 R57
+  - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
   - 🇳🇱 荷兰 (Netherlands) 11
   - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇳🇱 荷兰 (Netherlands) 13 R50
+  - 🇳🇱 荷兰 (Netherlands) 13
   - 🇳🇱 荷兰 (Netherlands) 14
   - 🇳🇱 荷兰 (Netherlands) 15
   - 🇳🇱 荷兰 (Netherlands) 16
+  - 🇳🇱 荷兰 (Netherlands) 17
 rules:
 - MATCH,PROXIES
