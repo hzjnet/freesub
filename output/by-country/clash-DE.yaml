@@ -5,202 +5,154 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 31.77.129.187
-  port: 443
-  udp: true
-  type: vless
-  uuid: 600ad87c-a7ac-4f5f-af54-77c488bdbf37
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k
-    short-id: fafeb7d1fb8c
-  servername: www.arm.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 02 R52
-  server: 151.242.31.171
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 03
-  server: 82.153.62.154
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 04 R52
-  server: 151.242.31.162
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 05
-  server: 64.204.147.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 06
   server: 64.204.147.225
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 07 R52
-  server: 151.242.31.144
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 08 R63
-  server: 178.208.179.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 09 R45
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 10 R50
+- name: 🇩🇪 德国 (Germany) 02 R50
   server: 79.127.141.103
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 11 ⚠R
+- name: 🇩🇪 德国 (Germany) 03
+  server: 64.204.147.252
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 04 R45
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 05 ⚠R
   server: 95.177.109.37
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 12 R63
-  server: 217.216.246.9
+- name: 🇩🇪 德国 (Germany) 06 R63
+  server: 178.208.179.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 07 R52
+  server: 151.242.31.162
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 08 R52
+  server: 151.242.31.171
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 09
+  server: 64.204.147.207
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 10
+  server: 64.204.147.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 11 R40
+  server: 82.153.62.190
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 12 R52
+  server: 151.242.31.144
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 13
-  server: 80.253.251.2
-  port: 1080
+  server: 64.204.147.153
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 14
-  server: 64.204.147.107
-  port: 1270
+  server: 64.204.147.108
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 15
-  server: 64.204.147.96
-  port: 11371
+  server: 64.204.147.9
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 16
-  server: 144.31.63.56
-  port: 8444
+  server: 64.204.147.99
+  port: 19999
   udp: true
-  type: vless
-  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
-    short-id: 565fe1
-  servername: anima.ragnarok-it.ru
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 17 R52
-  server: 151.242.31.178
-  port: 52014
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 17
+  server: 64.204.147.144
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 18
-  server: 64.204.147.51
-  port: 11371
+  server: 64.204.147.126
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 19
-  server: 151.241.173.174
-  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 19 R63
+  server: 217.216.246.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: 188d6799-e350-489d-929a-9a598fdf187f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
-    short-id: e868a1491c7bbafe
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 20
-  server: 91.98.98.152
-  port: 443
+  server: 64.204.147.63
+  port: 19999
   udp: true
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 21
-  server: 151.241.173.79
-  port: 443
+  server: 82.153.62.154
+  port: 19999
   udp: true
-  type: vless
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 22 R52
-  server: 151.242.31.115
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 22
+  server: 64.204.147.124
   port: 52014
   udp: true
   type: vless
@@ -212,21 +164,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 23
-  server: 31.77.10.49
-  port: 443
-  udp: true
-  type: vless
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
-    short-id: b7f1063a40
-  servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 24 R63
-  server: 217.216.246.7
+- name: 🇩🇪 德国 (Germany) 23 R40
+  server: 82.153.62.188
   port: 52014
   udp: true
   type: vless
@@ -237,8 +176,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 25 R52
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 24 R52
   server: 151.242.31.187
   port: 52014
   udp: true
@@ -251,7 +190,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 26
+- name: 🇩🇪 德国 (Germany) 25
   server: 64.204.147.215
   port: 1270
   udp: true
@@ -262,7 +201,85 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 27
+- name: 🇩🇪 德国 (Germany) 26 R52
+  server: 151.242.31.115
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 27 R63
+  server: 217.216.246.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 28 R52
+  server: 151.242.31.34
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 29
+  server: 31.77.10.49
+  port: 443
+  udp: true
+  type: vless
+  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
+    short-id: b7f1063a40
+  servername: www.nvidia.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 30
+  server: 64.204.147.250
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 31
+  server: 151.241.173.174
+  port: 443
+  udp: true
+  type: vless
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 32
   server: 217.60.190.159
   port: 443
   udp: true
@@ -274,8 +291,76 @@ proxies:
     public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
   servername: gm.omgcloud.ru
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 28 R52
-  server: 151.242.31.197
+- name: 🇩🇪 德国 (Germany) 33
+  server: 64.204.147.187
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 34 R40
+  server: 82.153.62.187
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 35
+  server: 82.153.62.151
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 36
+  server: 64.204.147.60
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 37 R63
+  server: 178.208.186.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 38
+  server: 64.204.147.195
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 39 ⚠R
+  server: 95.177.109.37
   port: 1270
   udp: true
   type: vmess
@@ -285,7 +370,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 29 R63
+- name: 🇩🇪 德国 (Germany) 40 R63
+  server: 178.208.179.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 41
+  server: london1.herfeishoo20.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: london1.herfeishoo20.com
+- name: 🇩🇪 德国 (Germany) 42 R63
   server: 178.208.186.7
   port: 52014
   udp: true
@@ -298,83 +405,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 30
-  server: 64.204.147.123
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 31
-  server: 64.204.147.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 32 R52
-  server: 151.242.31.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 33 R63
-  server: 217.216.246.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 34 R63
-  server: 178.208.186.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 35
-  server: 64.204.147.188
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 36
-  server: 167.233.183.188
-  port: 443
-  udp: true
-  type: vless
-  uuid: f2b180b3-8486-4f60-8a97-fcfb675909e7
-  tls: true
-  servername: static.108.112.28.2.clients.your-server.de
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 37
+- name: 🇩🇪 德国 (Germany) 43
   server: 217.216.243.8
   port: 1270
   udp: true
@@ -385,20 +416,74 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 38
-  server: hhhhh.apruxdomain.lol
+- name: 🇩🇪 德国 (Germany) 44
+  server: 151.241.173.112
   port: 443
   udp: true
   type: vless
-  uuid: c4512a04-c2db-4996-bcb5-9fab168c348a
+  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: sh1Y8SZ3DlOjWzho6BarJ8xTfBeSTSZnyrlYdl6APFk
-    short-id: 3f0f2f4e
-  servername: hhhhh.apruxdomain.lol
+    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+    short-id: 8a8fb1485bee7c6b
+  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 39
+- name: 🇩🇪 德国 (Germany) 45
+  server: 64.204.147.188
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 46 R52
+  server: 151.242.31.197
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 47 R52
+  server: 151.242.31.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 48
+  server: 48.102.141.39
+  port: 443
+  udp: true
+  type: hysteria2
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  sni: hhhhh.apruxdomain.lol
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+- name: 🇩🇪 德国 (Germany) 49 R52
+  server: 151.242.31.60
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 50
   server: 64.204.147.150
   port: 11371
   udp: true
@@ -409,30 +494,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 40
-  server: 104.21.63.142
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 41
-  server: 64.204.147.195
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 42 ⚠R
-  server: 95.177.109.37
+- name: 🇩🇪 德国 (Germany) 51 R63
+  server: 217.216.246.8
   port: 1270
   udp: true
   type: vmess
@@ -442,8 +505,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 43
-  server: 82.153.62.151
+- name: 🇩🇪 德国 (Germany) 52
+  server: 64.204.147.96
   port: 11371
   udp: true
   type: vmess
@@ -453,7 +516,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 44
+- name: 🇩🇪 德国 (Germany) 53
+  server: 64.204.147.123
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 54
+  server: 64.204.147.107
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 55
   server: 64.204.147.177
   port: 11371
   udp: true
@@ -464,36 +549,62 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 45
-  server: ec51edt.de12.velloran.shop
+- name: 🇩🇪 德国 (Germany) 56
+  server: 64.204.147.51
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 57
+  server: 167.233.183.188
   port: 443
   udp: true
   type: vless
-  uuid: e4cadc49-d18e-4fb7-847f-700d79faf27e
+  uuid: f2b180b3-8486-4f60-8a97-fcfb675909e7
+  tls: true
+  servername: static.108.112.28.2.clients.your-server.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 58
+  server: leviko-de6323.shopingggg.ir
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: _T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM
-    short-id: ffc29a8801083c28
-  servername: ec51edt.de12.velloran.shop
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  servername: www.asus.com
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 46
-  server: 217.60.94.247
+- name: 🇩🇪 德国 (Germany) 59
+  server: dc1.evilnet.lat
   port: 443
   udp: true
   type: hysteria2
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   sni: dc1.evilnet.lat
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 47
-  server: 45.132.245.195
-  port: 57733
+- name: 🇩🇪 德国 (Germany) 60
+  server: 151.241.173.79
+  port: 443
   udp: true
-  type: hysteria2
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  sni: qq.edgeo.site
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 48
+  type: vless
+  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
+    short-id: c0129ed0f372d951
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 61
   server: 46.62.152.237
   port: 8009
   udp: true
@@ -502,9 +613,52 @@ proxies:
   tls: true
   servername: hy.cksurge.ir
   skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 49
-  server: 104.26.14.111
+- name: 🇩🇪 德国 (Germany) 62
+  server: 80.253.251.2
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇩🇪 德国 (Germany) 63 R52
+  server: 151.242.31.142
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 64
+  server: 64.204.147.79
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 65
+  server: 104.21.0.1
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇩🇪 德国 (Germany) 66
+  server: 185.193.30.94
   port: 2083
   udp: true
   type: vless
@@ -518,123 +672,147 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 50
-  server: 143.246.139.172
-  port: 3478
-  udp: true
-  type: hysteria2
-  password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
-  sni: germanone.lahey.one
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 R52
+  - 🇩🇪 德国 (Germany) 02 R50
   - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04 R52
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 04 R45
+  - 🇩🇪 德国 (Germany) 05 ⚠R
+  - 🇩🇪 德国 (Germany) 06 R63
   - 🇩🇪 德国 (Germany) 07 R52
-  - 🇩🇪 德国 (Germany) 08 R63
-  - 🇩🇪 德国 (Germany) 09 R45
-  - 🇩🇪 德国 (Germany) 10 R50
-  - 🇩🇪 德国 (Germany) 11 ⚠R
-  - 🇩🇪 德国 (Germany) 12 R63
+  - 🇩🇪 德国 (Germany) 08 R52
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10
+  - 🇩🇪 德国 (Germany) 11 R40
+  - 🇩🇪 德国 (Germany) 12 R52
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
   - 🇩🇪 德国 (Germany) 15
   - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17 R52
+  - 🇩🇪 德国 (Germany) 17
   - 🇩🇪 德国 (Germany) 18
-  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 19 R63
   - 🇩🇪 德国 (Germany) 20
   - 🇩🇪 德国 (Germany) 21
-  - 🇩🇪 德国 (Germany) 22 R52
-  - 🇩🇪 德国 (Germany) 23
-  - 🇩🇪 德国 (Germany) 24 R63
-  - 🇩🇪 德国 (Germany) 25 R52
-  - 🇩🇪 德国 (Germany) 26
-  - 🇩🇪 德国 (Germany) 27
+  - 🇩🇪 德国 (Germany) 22
+  - 🇩🇪 德国 (Germany) 23 R40
+  - 🇩🇪 德国 (Germany) 24 R52
+  - 🇩🇪 德国 (Germany) 25
+  - 🇩🇪 德国 (Germany) 26 R52
+  - 🇩🇪 德国 (Germany) 27 R63
   - 🇩🇪 德国 (Germany) 28 R52
-  - 🇩🇪 德国 (Germany) 29 R63
+  - 🇩🇪 德国 (Germany) 29
   - 🇩🇪 德国 (Germany) 30
   - 🇩🇪 德国 (Germany) 31
-  - 🇩🇪 德国 (Germany) 32 R52
-  - 🇩🇪 德国 (Germany) 33 R63
-  - 🇩🇪 德国 (Germany) 34 R63
+  - 🇩🇪 德国 (Germany) 32
+  - 🇩🇪 德国 (Germany) 33
+  - 🇩🇪 德国 (Germany) 34 R40
   - 🇩🇪 德国 (Germany) 35
   - 🇩🇪 德国 (Germany) 36
-  - 🇩🇪 德国 (Germany) 37
+  - 🇩🇪 德国 (Germany) 37 R63
   - 🇩🇪 德国 (Germany) 38
-  - 🇩🇪 德国 (Germany) 39
-  - 🇩🇪 德国 (Germany) 40
+  - 🇩🇪 德国 (Germany) 39 ⚠R
+  - 🇩🇪 德国 (Germany) 40 R63
   - 🇩🇪 德国 (Germany) 41
-  - 🇩🇪 德国 (Germany) 42 ⚠R
+  - 🇩🇪 德国 (Germany) 42 R63
   - 🇩🇪 德国 (Germany) 43
   - 🇩🇪 德国 (Germany) 44
   - 🇩🇪 德国 (Germany) 45
-  - 🇩🇪 德国 (Germany) 46
-  - 🇩🇪 德国 (Germany) 47
+  - 🇩🇪 德国 (Germany) 46 R52
+  - 🇩🇪 德国 (Germany) 47 R52
   - 🇩🇪 德国 (Germany) 48
-  - 🇩🇪 德国 (Germany) 49
+  - 🇩🇪 德国 (Germany) 49 R52
   - 🇩🇪 德国 (Germany) 50
+  - 🇩🇪 德国 (Germany) 51 R63
+  - 🇩🇪 德国 (Germany) 52
+  - 🇩🇪 德国 (Germany) 53
+  - 🇩🇪 德国 (Germany) 54
+  - 🇩🇪 德国 (Germany) 55
+  - 🇩🇪 德国 (Germany) 56
+  - 🇩🇪 德国 (Germany) 57
+  - 🇩🇪 德国 (Germany) 58
+  - 🇩🇪 德国 (Germany) 59
+  - 🇩🇪 德国 (Germany) 60
+  - 🇩🇪 德国 (Germany) 61
+  - 🇩🇪 德国 (Germany) 62
+  - 🇩🇪 德国 (Germany) 63 R52
+  - 🇩🇪 德国 (Germany) 64
+  - 🇩🇪 德国 (Germany) 65
+  - 🇩🇪 德国 (Germany) 66
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 R52
+  - 🇩🇪 德国 (Germany) 02 R50
   - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04 R52
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 04 R45
+  - 🇩🇪 德国 (Germany) 05 ⚠R
+  - 🇩🇪 德国 (Germany) 06 R63
   - 🇩🇪 德国 (Germany) 07 R52
-  - 🇩🇪 德国 (Germany) 08 R63
-  - 🇩🇪 德国 (Germany) 09 R45
-  - 🇩🇪 德国 (Germany) 10 R50
-  - 🇩🇪 德国 (Germany) 11 ⚠R
-  - 🇩🇪 德国 (Germany) 12 R63
+  - 🇩🇪 德国 (Germany) 08 R52
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10
+  - 🇩🇪 德国 (Germany) 11 R40
+  - 🇩🇪 德国 (Germany) 12 R52
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
   - 🇩🇪 德国 (Germany) 15
   - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17 R52
+  - 🇩🇪 德国 (Germany) 17
   - 🇩🇪 德国 (Germany) 18
-  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 19 R63
   - 🇩🇪 德国 (Germany) 20
   - 🇩🇪 德国 (Germany) 21
-  - 🇩🇪 德国 (Germany) 22 R52
-  - 🇩🇪 德国 (Germany) 23
-  - 🇩🇪 德国 (Germany) 24 R63
-  - 🇩🇪 德国 (Germany) 25 R52
-  - 🇩🇪 德国 (Germany) 26
-  - 🇩🇪 德国 (Germany) 27
+  - 🇩🇪 德国 (Germany) 22
+  - 🇩🇪 德国 (Germany) 23 R40
+  - 🇩🇪 德国 (Germany) 24 R52
+  - 🇩🇪 德国 (Germany) 25
+  - 🇩🇪 德国 (Germany) 26 R52
+  - 🇩🇪 德国 (Germany) 27 R63
   - 🇩🇪 德国 (Germany) 28 R52
-  - 🇩🇪 德国 (Germany) 29 R63
+  - 🇩🇪 德国 (Germany) 29
   - 🇩🇪 德国 (Germany) 30
   - 🇩🇪 德国 (Germany) 31
-  - 🇩🇪 德国 (Germany) 32 R52
-  - 🇩🇪 德国 (Germany) 33 R63
-  - 🇩🇪 德国 (Germany) 34 R63
+  - 🇩🇪 德国 (Germany) 32
+  - 🇩🇪 德国 (Germany) 33
+  - 🇩🇪 德国 (Germany) 34 R40
   - 🇩🇪 德国 (Germany) 35
   - 🇩🇪 德国 (Germany) 36
-  - 🇩🇪 德国 (Germany) 37
+  - 🇩🇪 德国 (Germany) 37 R63
   - 🇩🇪 德国 (Germany) 38
-  - 🇩🇪 德国 (Germany) 39
-  - 🇩🇪 德国 (Germany) 40
+  - 🇩🇪 德国 (Germany) 39 ⚠R
+  - 🇩🇪 德国 (Germany) 40 R63
   - 🇩🇪 德国 (Germany) 41
-  - 🇩🇪 德国 (Germany) 42 ⚠R
+  - 🇩🇪 德国 (Germany) 42 R63
   - 🇩🇪 德国 (Germany) 43
   - 🇩🇪 德国 (Germany) 44
   - 🇩🇪 德国 (Germany) 45
-  - 🇩🇪 德国 (Germany) 46
-  - 🇩🇪 德国 (Germany) 47
+  - 🇩🇪 德国 (Germany) 46 R52
+  - 🇩🇪 德国 (Germany) 47 R52
   - 🇩🇪 德国 (Germany) 48
-  - 🇩🇪 德国 (Germany) 49
+  - 🇩🇪 德国 (Germany) 49 R52
   - 🇩🇪 德国 (Germany) 50
+  - 🇩🇪 德国 (Germany) 51 R63
+  - 🇩🇪 德国 (Germany) 52
+  - 🇩🇪 德国 (Germany) 53
+  - 🇩🇪 德国 (Germany) 54
+  - 🇩🇪 德国 (Germany) 55
+  - 🇩🇪 德国 (Germany) 56
+  - 🇩🇪 德国 (Germany) 57
+  - 🇩🇪 德国 (Germany) 58
+  - 🇩🇪 德国 (Germany) 59
+  - 🇩🇪 德国 (Germany) 60
+  - 🇩🇪 德国 (Germany) 61
+  - 🇩🇪 德国 (Germany) 62
+  - 🇩🇪 德国 (Germany) 63 R52
+  - 🇩🇪 德国 (Germany) 64
+  - 🇩🇪 德国 (Germany) 65
+  - 🇩🇪 德国 (Germany) 66
 rules:
 - MATCH,PROXIES
