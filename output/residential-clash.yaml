@@ -4,45 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽)
-  server: 66.132.239.9
-  port: 1443
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽)
+  server: 123.31.38.177
+  port: 19999
   udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 02 (移动家宽)
-  server: 46.202.82.139
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
-    short-id: c9aeca4f
-  servername: v1-dy.ixigua.com
-  client-fingerprint: safari
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽)
-  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽)
-  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
 rules:
 - MATCH,PROXIES
