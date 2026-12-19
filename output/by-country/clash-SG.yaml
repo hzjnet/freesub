@@ -6,19 +6,20 @@ log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01
   server: 158.178.239.36
+  port: 46236
+  udp: true
+  type: vmess
+  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 02
+  server: 158.178.239.36
   port: 63360
   udp: true
   type: vmess
   uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 02 R49
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 03 R49
   server: 68.183.227.4
   port: 8080
@@ -26,59 +27,21 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 R63
-  server: 178.83.114.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 05
-  server: 66.90.116.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 06
-  server: 140.245.113.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  servername: learn.microsoft.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 07
-  server: 158.178.239.36
-  port: 46236
-  udp: true
-  type: vmess
-  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 08 R49
-  server: 68.183.227.45
+- name: 🇸🇬 新加坡 (Singapore) 04 R49
+  server: 68.183.227.180
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 09 R63
+- name: 🇸🇬 新加坡 (Singapore) 05 R49
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 06 R63
   server: 178.83.114.107
   port: 1270
   udp: true
@@ -89,79 +52,28 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 10
-  server: 178.83.114.80
-  port: 1270
+- name: 🇸🇬 新加坡 (Singapore) 07 R49
+  server: 128.199.172.224
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 11 R63
-  server: 178.83.114.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 12 R55
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 08 R55
   server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 13 R49
-  server: 68.183.235.122
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 14 R63
-  server: 178.83.114.105
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 15 R63
-  server: 178.83.114.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 16 R49
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 17 R49
+- name: 🇸🇬 新加坡 (Singapore) 09 R49
   server: 68.183.235.240
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 18 R63
+- name: 🇸🇬 新加坡 (Singapore) 10 R63
   server: 178.83.114.25
   port: 52014
   udp: true
@@ -174,7 +86,76 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 19 R63
+- name: 🇸🇬 新加坡 (Singapore) 11 R49
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 12 R63
+  server: 178.83.114.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 13
+  server: 45.135.228.80
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 14
+  server: 178.83.114.78
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 15
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 16
+  server: 66.90.116.144
+  port: 443
+  udp: true
+  type: hysteria2
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  sni: app.streamru30.net
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 17 R63
+  server: 178.83.114.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 18 R63
   server: 178.83.114.24
   port: 11371
   udp: true
@@ -185,16 +166,69 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 20
-  server: 66.90.116.144
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 19 R63
+  server: 178.83.114.15
+  port: 11371
   udp: true
-  type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  sni: app.streamru30.net
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 20 R63
+  server: 178.83.114.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 21
-  server: 146.235.18.14
+  server: 178.83.114.80
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 22 R49
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 23
+  server: 140.245.113.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 24
+  server: 168.138.161.153
+  port: 16435
+  udp: true
+  type: hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 25
+  server: sg.075661.xyz
   port: 47776
   udp: true
   type: vless
@@ -206,80 +240,65 @@ proxies:
     short-id: d819a4be9016
   servername: yahoo.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 22
-  server: 178.83.114.78
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 23
-  server: zaobasg.890718.xyz
-  port: 16435
-  udp: true
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01
-  - 🇸🇬 新加坡 (Singapore) 02 R49
+  - 🇸🇬 新加坡 (Singapore) 02
   - 🇸🇬 新加坡 (Singapore) 03 R49
-  - 🇸🇬 新加坡 (Singapore) 04 R63
-  - 🇸🇬 新加坡 (Singapore) 05
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07
-  - 🇸🇬 新加坡 (Singapore) 08 R49
-  - 🇸🇬 新加坡 (Singapore) 09 R63
-  - 🇸🇬 新加坡 (Singapore) 10
-  - 🇸🇬 新加坡 (Singapore) 11 R63
-  - 🇸🇬 新加坡 (Singapore) 12 R55
-  - 🇸🇬 新加坡 (Singapore) 13 R49
-  - 🇸🇬 新加坡 (Singapore) 14 R63
-  - 🇸🇬 新加坡 (Singapore) 15 R63
-  - 🇸🇬 新加坡 (Singapore) 16 R49
-  - 🇸🇬 新加坡 (Singapore) 17 R49
+  - 🇸🇬 新加坡 (Singapore) 04 R49
+  - 🇸🇬 新加坡 (Singapore) 05 R49
+  - 🇸🇬 新加坡 (Singapore) 06 R63
+  - 🇸🇬 新加坡 (Singapore) 07 R49
+  - 🇸🇬 新加坡 (Singapore) 08 R55
+  - 🇸🇬 新加坡 (Singapore) 09 R49
+  - 🇸🇬 新加坡 (Singapore) 10 R63
+  - 🇸🇬 新加坡 (Singapore) 11 R49
+  - 🇸🇬 新加坡 (Singapore) 12 R63
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇸🇬 新加坡 (Singapore) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇸🇬 新加坡 (Singapore) 17 R63
   - 🇸🇬 新加坡 (Singapore) 18 R63
   - 🇸🇬 新加坡 (Singapore) 19 R63
-  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 20 R63
   - 🇸🇬 新加坡 (Singapore) 21
-  - 🇸🇬 新加坡 (Singapore) 22
+  - 🇸🇬 新加坡 (Singapore) 22 R49
   - 🇸🇬 新加坡 (Singapore) 23
+  - 🇸🇬 新加坡 (Singapore) 24
+  - 🇸🇬 新加坡 (Singapore) 25
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01
-  - 🇸🇬 新加坡 (Singapore) 02 R49
+  - 🇸🇬 新加坡 (Singapore) 02
   - 🇸🇬 新加坡 (Singapore) 03 R49
-  - 🇸🇬 新加坡 (Singapore) 04 R63
-  - 🇸🇬 新加坡 (Singapore) 05
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07
-  - 🇸🇬 新加坡 (Singapore) 08 R49
-  - 🇸🇬 新加坡 (Singapore) 09 R63
-  - 🇸🇬 新加坡 (Singapore) 10
-  - 🇸🇬 新加坡 (Singapore) 11 R63
-  - 🇸🇬 新加坡 (Singapore) 12 R55
-  - 🇸🇬 新加坡 (Singapore) 13 R49
-  - 🇸🇬 新加坡 (Singapore) 14 R63
-  - 🇸🇬 新加坡 (Singapore) 15 R63
-  - 🇸🇬 新加坡 (Singapore) 16 R49
-  - 🇸🇬 新加坡 (Singapore) 17 R49
+  - 🇸🇬 新加坡 (Singapore) 04 R49
+  - 🇸🇬 新加坡 (Singapore) 05 R49
+  - 🇸🇬 新加坡 (Singapore) 06 R63
+  - 🇸🇬 新加坡 (Singapore) 07 R49
+  - 🇸🇬 新加坡 (Singapore) 08 R55
+  - 🇸🇬 新加坡 (Singapore) 09 R49
+  - 🇸🇬 新加坡 (Singapore) 10 R63
+  - 🇸🇬 新加坡 (Singapore) 11 R49
+  - 🇸🇬 新加坡 (Singapore) 12 R63
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇸🇬 新加坡 (Singapore) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇸🇬 新加坡 (Singapore) 17 R63
   - 🇸🇬 新加坡 (Singapore) 18 R63
   - 🇸🇬 新加坡 (Singapore) 19 R63
-  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 20 R63
   - 🇸🇬 新加坡 (Singapore) 21
-  - 🇸🇬 新加坡 (Singapore) 22
+  - 🇸🇬 新加坡 (Singapore) 22 R49
   - 🇸🇬 新加坡 (Singapore) 23
+  - 🇸🇬 新加坡 (Singapore) 24
+  - 🇸🇬 新加坡 (Singapore) 25
 rules:
 - MATCH,PROXIES

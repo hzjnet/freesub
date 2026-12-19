@@ -18,32 +18,18 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 79.182.72.87
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  tls: true
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-    short-id: a0b179dd8354b7b2
-  servername: 0dbe20t.pl9.pellwick.top
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03
-  server: dc56f0g.pl6.hopnode.icu
+  server: 82.24.154.10
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 rules:
 - MATCH,PROXIES

@@ -5,16 +5,16 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 01 R63",
-      "server": "178.94.213.9",
+      "tag": "🇨🇭 瑞士 (Switzerland) 01 ⚠R",
+      "server": "186.190.215.171",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 ⚠R",
-      "server": "186.190.215.171",
+      "tag": "🇨🇭 瑞士 (Switzerland) 02 R63",
+      "server": "178.94.213.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -39,7 +39,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -49,30 +49,9 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 05 R52",
-      "server": "178.83.209.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 06 R52",
-      "server": "178.83.209.60",
+      "tag": "🇨🇭 瑞士 (Switzerland) 05 R52",
+      "server": "178.83.209.33",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -84,9 +63,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 07 R63",
-      "server": "178.94.213.8",
-      "server_port": 1270,
+      "tag": "🇨🇭 瑞士 (Switzerland) 06 R52",
+      "server": "178.83.209.69",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -97,7 +76,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 08 R63",
+      "tag": "🇨🇭 瑞士 (Switzerland) 07 R63",
       "server": "178.94.213.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -118,8 +97,21 @@
     },
     {
       "type": "vmess",
+      "tag": "🇨🇭 瑞士 (Switzerland) 08 R63",
+      "server": "178.94.213.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇨🇭 瑞士 (Switzerland) 09 R52",
-      "server": "178.83.209.42",
+      "server": "178.83.209.123",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -143,9 +135,30 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇨🇭 瑞士 (Switzerland) 11 R52",
-      "server": "178.83.209.69",
+      "server": "178.83.209.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇭 瑞士 (Switzerland) 12",
+      "server": "178.83.209.114",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -160,8 +173,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇭 瑞士 (Switzerland) 01 R63",
-        "🇨🇭 瑞士 (Switzerland) 02 ⚠R",
+        "🇨🇭 瑞士 (Switzerland) 01 ⚠R",
+        "🇨🇭 瑞士 (Switzerland) 02 R63",
         "🇨🇭 瑞士 (Switzerland) 03 R63",
         "🇨🇭 瑞士 (Switzerland) 04 R51",
         "🇨🇭 瑞士 (Switzerland) 05 R52",
@@ -170,15 +183,16 @@
         "🇨🇭 瑞士 (Switzerland) 08 R63",
         "🇨🇭 瑞士 (Switzerland) 09 R52",
         "🇨🇭 瑞士 (Switzerland) 10 R52",
-        "🇨🇭 瑞士 (Switzerland) 11 R52"
+        "🇨🇭 瑞士 (Switzerland) 11 R52",
+        "🇨🇭 瑞士 (Switzerland) 12"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇭 瑞士 (Switzerland) 01 R63",
-        "🇨🇭 瑞士 (Switzerland) 02 ⚠R",
+        "🇨🇭 瑞士 (Switzerland) 01 ⚠R",
+        "🇨🇭 瑞士 (Switzerland) 02 R63",
         "🇨🇭 瑞士 (Switzerland) 03 R63",
         "🇨🇭 瑞士 (Switzerland) 04 R51",
         "🇨🇭 瑞士 (Switzerland) 05 R52",
@@ -187,7 +201,8 @@
         "🇨🇭 瑞士 (Switzerland) 08 R63",
         "🇨🇭 瑞士 (Switzerland) 09 R52",
         "🇨🇭 瑞士 (Switzerland) 10 R52",
-        "🇨🇭 瑞士 (Switzerland) 11 R52"
+        "🇨🇭 瑞士 (Switzerland) 11 R52",
+        "🇨🇭 瑞士 (Switzerland) 12"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

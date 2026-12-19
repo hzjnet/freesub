@@ -5,21 +5,27 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
-      "server": "45.88.183.55",
+      "tag": "🇦🇪 阿联酋 (UAE) 01 R48",
+      "server": "18.66.102.11",
       "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "uuid": "33bee56c-5708-417d-8f4a-2c132601a033",
       "tls": {
         "enabled": true,
-        "server_name": "bdc5a0t.lt3.h1clayd.click",
+        "server_name": "d1qgbph83a8fw2.cloudfront.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-          "short_id": "0b7a02ad3ef5b4e3"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "d1qgbph83a8fw2.cloudfront.net"
         }
       }
     },
@@ -28,14 +34,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇦🇪 阿联酋 (UAE) 01 R48"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇦🇪 阿联酋 (UAE) 01 R48"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
