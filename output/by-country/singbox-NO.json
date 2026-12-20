@@ -4,16 +4,47 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 01 R63",
-      "server": "82.40.51.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "82.40.51.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 02 R63",
+      "tag": "🇳🇴 挪威 (Norway) 02 ⚠R",
+      "server": "84.75.165.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇴 挪威 (Norway) 03 R63",
+      "server": "82.40.51.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇴 挪威 (Norway) 04 R63",
       "server": "82.40.51.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -30,7 +61,9 @@
       "outbounds": [
         "auto",
         "🇳🇴 挪威 (Norway) 01 R63",
-        "🇳🇴 挪威 (Norway) 02 R63"
+        "🇳🇴 挪威 (Norway) 02 ⚠R",
+        "🇳🇴 挪威 (Norway) 03 R63",
+        "🇳🇴 挪威 (Norway) 04 R63"
       ]
     },
     {
@@ -38,7 +71,9 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇴 挪威 (Norway) 01 R63",
-        "🇳🇴 挪威 (Norway) 02 R63"
+        "🇳🇴 挪威 (Norway) 02 ⚠R",
+        "🇳🇴 挪威 (Norway) 03 R63",
+        "🇳🇴 挪威 (Norway) 04 R63"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

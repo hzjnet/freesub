@@ -29,16 +29,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04
-  server: 48.102.166.185
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 04 R63
+  server: 45.159.13.8
+  port: 1270
   udp: true
-  type: hysteria2
-  password: aa1277571258a76e3274aa6bb30e38aa
-  sni: 48.102.166.185
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
 - name: 🇸🇪 瑞典 (Sweden) 05 R63
   server: 45.159.13.6
   port: 11371
@@ -51,16 +52,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06
-  server: 212.189.119.151
+  server: 48.102.166.185
   port: 443
   udp: true
-  type: vless
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  flow: xtls-rprx-vision
-  tls: true
-  servername: f75264.qevdul.ir
+  type: hysteria2
+  password: aa1277571258a76e3274aa6bb30e38aa
+  sni: 48.102.166.185
   skip-cert-verify: false
-  client-fingerprint: chrome
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,7 +69,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
   - 🇸🇪 瑞典 (Sweden) 03 R57
-  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 04 R63
   - 🇸🇪 瑞典 (Sweden) 05 R63
   - 🇸🇪 瑞典 (Sweden) 06
 - name: AUTO
@@ -80,7 +80,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
   - 🇸🇪 瑞典 (Sweden) 03 R57
-  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 04 R63
   - 🇸🇪 瑞典 (Sweden) 05 R63
   - 🇸🇪 瑞典 (Sweden) 06
 rules:
