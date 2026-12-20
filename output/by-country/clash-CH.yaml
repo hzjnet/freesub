@@ -5,41 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01 R63
-  server: 178.94.213.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 02 R63
   server: 178.94.213.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 03 ⚠R
-  server: 186.190.215.171
+- name: 🇨🇭 瑞士 (Switzerland) 02 R63
+  server: 178.94.213.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 R52
-  server: 178.83.209.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇭 瑞士 (Switzerland) 05 R52
-  server: 178.83.209.15
+- name: 🇨🇭 瑞士 (Switzerland) 03 R52
+  server: 178.83.209.123
   port: 11371
   udp: true
   type: vmess
@@ -49,40 +29,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 06 R50
-  server: 178.83.209.150
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 07 R52
-  server: 178.83.209.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 08 R52
-  server: 178.83.209.42
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 09
+- name: 🇨🇭 瑞士 (Switzerland) 04
   server: 153.56.229.45
   port: 443
   udp: true
@@ -94,8 +41,37 @@ proxies:
     short-id: 8e80a263986b5eac
   servername: db66aft.ch1.h1clayd.click
   client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 10 R52
-  server: 178.83.209.51
+- name: 🇨🇭 瑞士 (Switzerland) 05 R52
+  server: 178.83.209.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 06 ⚠R
+  server: 186.190.215.171
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 07 R52
+  server: 178.83.209.96
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 08 R52
+  server: 178.83.209.33
   port: 11371
   udp: true
   type: vmess
@@ -112,14 +88,12 @@ proxy-groups:
   - AUTO
   - 🇨🇭 瑞士 (Switzerland) 01 R63
   - 🇨🇭 瑞士 (Switzerland) 02 R63
-  - 🇨🇭 瑞士 (Switzerland) 03 ⚠R
-  - 🇨🇭 瑞士 (Switzerland) 04 R52
+  - 🇨🇭 瑞士 (Switzerland) 03 R52
+  - 🇨🇭 瑞士 (Switzerland) 04
   - 🇨🇭 瑞士 (Switzerland) 05 R52
-  - 🇨🇭 瑞士 (Switzerland) 06 R50
+  - 🇨🇭 瑞士 (Switzerland) 06 ⚠R
   - 🇨🇭 瑞士 (Switzerland) 07 R52
   - 🇨🇭 瑞士 (Switzerland) 08 R52
-  - 🇨🇭 瑞士 (Switzerland) 09
-  - 🇨🇭 瑞士 (Switzerland) 10 R52
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,13 +101,11 @@ proxy-groups:
   proxies:
   - 🇨🇭 瑞士 (Switzerland) 01 R63
   - 🇨🇭 瑞士 (Switzerland) 02 R63
-  - 🇨🇭 瑞士 (Switzerland) 03 ⚠R
-  - 🇨🇭 瑞士 (Switzerland) 04 R52
+  - 🇨🇭 瑞士 (Switzerland) 03 R52
+  - 🇨🇭 瑞士 (Switzerland) 04
   - 🇨🇭 瑞士 (Switzerland) 05 R52
-  - 🇨🇭 瑞士 (Switzerland) 06 R50
+  - 🇨🇭 瑞士 (Switzerland) 06 ⚠R
   - 🇨🇭 瑞士 (Switzerland) 07 R52
   - 🇨🇭 瑞士 (Switzerland) 08 R52
-  - 🇨🇭 瑞士 (Switzerland) 09
-  - 🇨🇭 瑞士 (Switzerland) 10 R52
 rules:
 - MATCH,PROXIES

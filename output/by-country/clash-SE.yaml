@@ -18,17 +18,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03
-  server: 48.102.166.185
-  port: 443
-  udp: true
-  type: hysteria2
-  password: aa1277571258a76e3274aa6bb30e38aa
-  sni: 48.102.166.185
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-- name: 🇸🇪 瑞典 (Sweden) 04 R57
+- name: 🇸🇪 瑞典 (Sweden) 03 R57
   server: 62.93.166.169
   port: 1270
   udp: true
@@ -39,22 +29,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 05
-  server: 82.24.154.159
+- name: 🇸🇪 瑞典 (Sweden) 04
+  server: 48.102.166.185
   port: 443
   udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: -9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4
-    short-id: f1ef7dc0c7792a28
-  servername: 62901fg.se1.tidalnest.shop
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 6017dcf0f4ca
-- name: 🇸🇪 瑞典 (Sweden) 06 R63
+  type: hysteria2
+  password: aa1277571258a76e3274aa6bb30e38aa
+  sni: 48.102.166.185
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+- name: 🇸🇪 瑞典 (Sweden) 05 R63
   server: 45.159.13.6
   port: 11371
   udp: true
@@ -65,6 +50,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 06
+  server: 212.189.119.151
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+  flow: xtls-rprx-vision
+  tls: true
+  servername: f75264.qevdul.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,10 +68,10 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
-  - 🇸🇪 瑞典 (Sweden) 03
-  - 🇸🇪 瑞典 (Sweden) 04 R57
-  - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06 R63
+  - 🇸🇪 瑞典 (Sweden) 03 R57
+  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 05 R63
+  - 🇸🇪 瑞典 (Sweden) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,9 +79,9 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
-  - 🇸🇪 瑞典 (Sweden) 03
-  - 🇸🇪 瑞典 (Sweden) 04 R57
-  - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06 R63
+  - 🇸🇪 瑞典 (Sweden) 03 R57
+  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 05 R63
+  - 🇸🇪 瑞典 (Sweden) 06
 rules:
 - MATCH,PROXIES
