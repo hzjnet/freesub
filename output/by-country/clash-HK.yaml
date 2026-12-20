@@ -11,14 +11,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02
-  server: 187.54.52.254
-  port: 30115
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
-- name: 🇭🇰 中国香港 (Hong Kong) 03 R63
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R63
   server: 87.83.171.8
   port: 1270
   udp: true
@@ -29,6 +22,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03 R63
+  server: 151.247.44.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 04 R43
   server: 185.14.47.138
   port: 443
@@ -49,18 +55,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 06 R63
-  server: 151.247.44.7
-  port: 52014
+  server: 151.247.44.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 07
   server: 210.0.244.253
   port: 443
@@ -72,14 +76,14 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 R63
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
   - 🇭🇰 中国香港 (Hong Kong) 03 R63
   - 🇭🇰 中国香港 (Hong Kong) 04 R43
   - 🇭🇰 中国香港 (Hong Kong) 05 R63
@@ -91,7 +95,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 R63
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
   - 🇭🇰 中国香港 (Hong Kong) 03 R63
   - 🇭🇰 中国香港 (Hong Kong) 04 R43
   - 🇭🇰 中国香港 (Hong Kong) 05 R63
