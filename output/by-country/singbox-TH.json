@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 01",
+      "server": "82.110.49.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 02",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
@@ -18,18 +31,36 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 03",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+      "transport": {
+        "type": "ws",
+        "path": "/put",
+        "headers": {
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01"
+        "🇹🇭 泰国 (Thailand) 01",
+        "🇹🇭 泰国 (Thailand) 02",
+        "🇹🇭 泰国 (Thailand) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01"
+        "🇹🇭 泰国 (Thailand) 01",
+        "🇹🇭 泰国 (Thailand) 02",
+        "🇹🇭 泰国 (Thailand) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

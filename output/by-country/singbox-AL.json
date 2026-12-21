@@ -5,27 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 01 R48",
-      "server": "18.66.102.11",
+      "tag": "🇦🇱 AL 01",
+      "server": "3b4fabt.al1.safetunn.shop",
       "server_port": 443,
-      "uuid": "33bee56c-5708-417d-8f4a-2c132601a033",
+      "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
       "tls": {
         "enabled": true,
-        "server_name": "d1qgbph83a8fw2.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "3b4fabt.al1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "d1qgbph83a8fw2.cloudfront.net"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg",
+          "short_id": "72fdcea12cbe1349"
         }
       }
     },
@@ -34,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01 R48"
+        "🇦🇱 AL 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01 R48"
+        "🇦🇱 AL 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

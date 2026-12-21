@@ -20,16 +20,19 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 R57",
-      "server": "62.93.166.169",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 03",
+      "server": "48.102.166.185",
+      "server_port": 443,
+      "password": "aa1277571258a76e3274aa6bb30e38aa",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "48.102.166.185",
         "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "da46afcd70aee39439c6bfdafa387235"
       }
     },
     {
@@ -46,45 +49,14 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 R63",
-      "server": "45.159.13.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇸🇪 瑞典 (Sweden) 06",
-      "server": "48.102.166.185",
-      "server_port": 443,
-      "password": "aa1277571258a76e3274aa6bb30e38aa",
-      "tls": {
-        "enabled": true,
-        "server_name": "48.102.166.185",
-        "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "da46afcd70aee39439c6bfdafa387235"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01 R63",
         "🇸🇪 瑞典 (Sweden) 02 R63",
-        "🇸🇪 瑞典 (Sweden) 03 R57",
-        "🇸🇪 瑞典 (Sweden) 04 R63",
-        "🇸🇪 瑞典 (Sweden) 05 R63",
-        "🇸🇪 瑞典 (Sweden) 06"
+        "🇸🇪 瑞典 (Sweden) 03",
+        "🇸🇪 瑞典 (Sweden) 04 R63"
       ]
     },
     {
@@ -93,10 +65,8 @@
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01 R63",
         "🇸🇪 瑞典 (Sweden) 02 R63",
-        "🇸🇪 瑞典 (Sweden) 03 R57",
-        "🇸🇪 瑞典 (Sweden) 04 R63",
-        "🇸🇪 瑞典 (Sweden) 05 R63",
-        "🇸🇪 瑞典 (Sweden) 06"
+        "🇸🇪 瑞典 (Sweden) 03",
+        "🇸🇪 瑞典 (Sweden) 04 R63"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
