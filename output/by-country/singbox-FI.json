@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "65.109.184.160",
-      "server_port": 25964,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "nOHxhI19CH29xNvMx/DFd5EIIeJadNYNumXpjLldzkw=:kT4adegZayqC7jBUSLGbp07zuNdZu4uZI7Wrv5r17+Q="
+      "server": "177.3.214.49",
+      "server_port": 443,
+      "uuid": "35484903-0498-47d5-ac77-696b84e06754",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "idjb.pashalloh.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY",
+          "short_id": "da4d87fa"
+        }
+      }
     },
     {
       "type": "vless",

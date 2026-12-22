@@ -4,33 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇿 新西兰 (New Zealand) 01 R63
-  server: 151.241.36.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 02 R63
-  server: 151.241.36.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 03 R63
+- name: 🇳🇿 新西兰 (New Zealand) 01 R60
   server: 151.241.36.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 04 R63
-  server: 151.241.36.6
+- name: 🇳🇿 新西兰 (New Zealand) 02 R60
+  server: 151.241.36.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 (New Zealand) 03 R60
+  server: 151.241.36.15
   port: 11371
   udp: true
   type: vmess
@@ -45,18 +34,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇿 新西兰 (New Zealand) 01 R63
-  - 🇳🇿 新西兰 (New Zealand) 02 R63
-  - 🇳🇿 新西兰 (New Zealand) 03 R63
-  - 🇳🇿 新西兰 (New Zealand) 04 R63
+  - 🇳🇿 新西兰 (New Zealand) 01 R60
+  - 🇳🇿 新西兰 (New Zealand) 02 R60
+  - 🇳🇿 新西兰 (New Zealand) 03 R60
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇿 新西兰 (New Zealand) 01 R63
-  - 🇳🇿 新西兰 (New Zealand) 02 R63
-  - 🇳🇿 新西兰 (New Zealand) 03 R63
-  - 🇳🇿 新西兰 (New Zealand) 04 R63
+  - 🇳🇿 新西兰 (New Zealand) 01 R60
+  - 🇳🇿 新西兰 (New Zealand) 02 R60
+  - 🇳🇿 新西兰 (New Zealand) 03 R60
 rules:
 - MATCH,PROXIES
