@@ -4,14 +4,39 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇹 奥地利 (Austria) 01 R50
+- name: 🇦🇹 奥地利 (Austria) 01 R60
+  server: 31.77.117.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 奥地利 (Austria) 02
+  server: 31.77.117.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 奥地利 (Austria) 03 R50
   server: 95.177.87.58
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 02 R60
+- name: 🇦🇹 奥地利 (Austria) 04
+  server: leviko-at1150.shopingggg.ir
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇹 奥地利 (Austria) 05 R60
   server: 82.110.60.33
   port: 11371
   udp: true
@@ -22,25 +47,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 03 R50
-  server: 95.177.87.58
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 R60
-  server: 31.77.117.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 05
+- name: 🇦🇹 奥地利 (Austria) 06
   server: 62.60.239.64
   port: 8443
   udp: true
@@ -53,20 +60,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇹 奥地利 (Austria) 01 R50
-  - 🇦🇹 奥地利 (Austria) 02 R60
+  - 🇦🇹 奥地利 (Austria) 01 R60
+  - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03 R50
-  - 🇦🇹 奥地利 (Austria) 04 R60
-  - 🇦🇹 奥地利 (Austria) 05
+  - 🇦🇹 奥地利 (Austria) 04
+  - 🇦🇹 奥地利 (Austria) 05 R60
+  - 🇦🇹 奥地利 (Austria) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇹 奥地利 (Austria) 01 R50
-  - 🇦🇹 奥地利 (Austria) 02 R60
+  - 🇦🇹 奥地利 (Austria) 01 R60
+  - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03 R50
-  - 🇦🇹 奥地利 (Austria) 04 R60
-  - 🇦🇹 奥地利 (Austria) 05
+  - 🇦🇹 奥地利 (Austria) 04
+  - 🇦🇹 奥地利 (Austria) 05 R60
+  - 🇦🇹 奥地利 (Austria) 06
 rules:
 - MATCH,PROXIES

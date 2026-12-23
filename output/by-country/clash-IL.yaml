@@ -4,32 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01
-  server: 2.27.243.120
+- name: 🇮🇱 以色列 (Israel) 01
+  server: cf.877774.xyz
   port: 443
   udp: true
-  type: vless
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  type: vmess
+  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: germanyhetz.onlineblog.ir
+  servername: sap-il.086571.xyz
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
+  network: ws
+  ws-opts:
+    path: /vmess-argo
     headers:
-      Host: ''
+      Host: sap-il.086571.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01
+  - 🇮🇱 以色列 (Israel) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01
+  - 🇮🇱 以色列 (Israel) 01
 rules:
 - MATCH,PROXIES
