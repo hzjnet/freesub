@@ -4,149 +4,60 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 R71
-  server: 178.93.212.225
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 02 R43
+- name: 🇨🇦 加拿大 (Canada) 01 R43
   server: 178.93.212.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 03 R67
-  server: 178.93.212.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 04 ⚠R
-  server: 178.93.212.234
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 05 R60
-  server: 178.93.212.52
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 06
-  server: 178.93.212.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 07 R50
-  server: 178.93.212.97
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 08
-  server: 178.93.212.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 09
-  server: 178.93.212.61
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 10 R43
-  server: 178.93.212.135
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 11 ⚠R
-  server: 178.93.212.90
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 12
-  server: 178.93.212.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 13 ⚠R
-  server: 178.93.212.232
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 14 R70
+- name: 🇨🇦 加拿大 (Canada) 02 R70
   server: 178.93.212.180
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 15 R50
-  server: 178.93.212.189
+- name: 🇨🇦 加拿大 (Canada) 03 R60
+  server: 178.93.212.207
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 16
-  server: 178.93.212.18
+- name: 🇨🇦 加拿大 (Canada) 04 R43
+  server: 178.93.212.171
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 17 R71
+- name: 🇨🇦 加拿大 (Canada) 05
+  server: 178.93.212.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 06 R67
+  server: 178.93.212.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 07 ⚠R
+  server: 178.93.212.89
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 08 R71
   server: 178.93.212.223
   port: 52014
   udp: true
@@ -159,45 +70,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 18
-  server: 178.93.212.16
-  port: 52014
+- name: 🇨🇦 加拿大 (Canada) 09
+  server: 178.93.212.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 19
-  server: 178.93.212.196
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 20 R43
-  server: 178.93.212.170
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 21 R50
-  server: 178.93.212.151
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 10 R50
+  server: 178.93.212.97
   port: 52014
   udp: true
   type: vless
@@ -209,55 +90,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 22 R50
-  server: 178.93.212.215
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 23 R43
-  server: 178.93.212.168
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 24 R50
-  server: 178.93.212.99
+- name: 🇨🇦 加拿大 (Canada) 11
+  server: 178.93.212.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 25 R71
-  server: 178.93.212.222
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 26 R60
-  server: 178.93.212.207
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 27 R43
-  server: 178.93.212.133
+- name: 🇨🇦 加拿大 (Canada) 12 R60
+  server: 178.93.212.52
   port: 52014
   udp: true
   type: vless
@@ -269,129 +110,52 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 28 R60
-  server: 178.93.212.205
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 29 R43
-  server: 178.93.212.143
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 30 R50
-  server: 178.93.212.216
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 31 R50
-  server: 178.93.212.96
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 32 R43
-  server: 178.93.212.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 33 R43
-  server: 178.93.212.141
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 34 R50
-  server: 178.93.212.152
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 35
-  server: 178.93.212.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 36 R43
-  server: 178.93.212.144
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 37 R50
-  server: 178.93.212.150
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 38 R43
-  server: 178.93.212.132
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 39
+- name: 🇨🇦 加拿大 (Canada) 13
   server: 178.93.212.198
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 40 R43
+- name: 🇨🇦 加拿大 (Canada) 14 R67
+  server: 178.93.212.43
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 15 R43
+  server: 178.93.212.135
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 16 ⚠R
+  server: 178.93.212.234
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 17
+  server: 178.93.212.197
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 18 R43
   server: 178.93.212.142
   port: 52014
   udp: true
@@ -404,9 +168,239 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 41 R71
-  server: 178.93.212.224
+- name: 🇨🇦 加拿大 (Canada) 19 R43
+  server: 178.93.212.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 20 ⚠R
+  server: 178.93.212.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 21 ⚠R
+  server: 178.93.212.232
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 22 R50
+  server: 178.93.212.151
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 23 R67
+  server: 178.93.212.42
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 24
+  server: 178.93.212.60
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 25 R50
+  server: 178.93.212.216
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 26 ⚠R
+  server: 178.93.212.231
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 27 R60
+  server: 178.93.212.204
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 28 R71
+  server: 178.93.212.225
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 29 R50
+  server: 178.93.212.152
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 30 R43
+  server: 178.93.212.168
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 31 R43
+  server: 178.93.212.144
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 32 R50
+  server: 178.93.212.98
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 33 R50
+  server: 178.93.212.150
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 34 R50
+  server: 178.93.212.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 35 ⚠R
+  server: 178.93.212.233
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 36 R60
+  server: 178.93.212.51
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 37 R50
+  server: 178.93.212.213
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 38 R70
+  server: 178.93.212.179
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 39
+  server: 178.93.212.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 40 R50
+  server: 178.93.212.188
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 41 R50
+  server: 178.93.212.186
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -426,7 +420,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 43
+- name: 🇨🇦 加拿大 (Canada) 43 R43
+  server: 178.93.212.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 44
   server: 178.93.212.8
   port: 1270
   udp: true
@@ -437,15 +442,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 44 R43
-  server: 178.93.212.171
+- name: 🇨🇦 加拿大 (Canada) 45 R50
+  server: 178.93.212.96
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 46 R67
+  server: 178.93.212.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 47 R50
+  server: 178.93.212.189
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 (Canada) 45 R60
-  server: 178.93.212.204
+- name: 🇨🇦 加拿大 (Canada) 48 ⚠R
+  server: 178.93.212.87
   port: 11371
   udp: true
   type: vmess
@@ -455,8 +482,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 46 R50
-  server: 178.93.212.188
+- name: 🇨🇦 加拿大 (Canada) 49 R71
+  server: 178.93.212.224
   port: 1270
   udp: true
   type: vmess
@@ -466,67 +493,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 47 ⚠R
-  server: 178.93.212.88
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 48 R70
-  server: 178.93.212.179
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 49 R67
-  server: 178.93.212.43
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 50 ⚠R
-  server: 178.93.212.233
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 51 R43
-  server: 178.93.212.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 52 R60
-  server: 178.93.212.51
+- name: 🇨🇦 加拿大 (Canada) 50 R71
+  server: 178.93.212.222
   port: 11371
   udp: true
   type: vmess
@@ -536,7 +504,62 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 53 R40
+- name: 🇨🇦 加拿大 (Canada) 51 R70
+  server: 178.93.212.177
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 52 R50
+  server: 178.93.212.215
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 53 R43
+  server: 178.93.212.170
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 54 R43
+  server: 178.93.212.141
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 55
+  server: 178.93.212.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 56 R40
   server: lfk45ky1.zibayeman.com
   port: 8443
   udp: true
@@ -551,8 +574,8 @@ proxies:
     path: /
     headers:
       Host: lfk45ky1.zibayeman.com
-- name: 🇨🇦 加拿大 (Canada) 54 R67
-  server: 178.93.212.44
+- name: 🇨🇦 加拿大 (Canada) 57
+  server: 178.93.212.62
   port: 1270
   udp: true
   type: vmess
@@ -562,41 +585,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 55 ⚠R
-  server: 178.93.212.231
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 56
-  server: 178.93.212.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 57 ⚠R
-  server: 178.93.212.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 58
-  server: 178.93.212.197
+- name: 🇨🇦 加拿大 (Canada) 58 R43
+  server: 178.93.212.134
   port: 1270
   udp: true
   type: vmess
@@ -606,131 +596,174 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 59 ⚠R
+  server: 178.93.212.88
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 60 R43
+  server: 178.93.212.143
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 61 R50
+  server: 178.93.212.187
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 R71
-  - 🇨🇦 加拿大 (Canada) 02 R43
-  - 🇨🇦 加拿大 (Canada) 03 R67
-  - 🇨🇦 加拿大 (Canada) 04 ⚠R
-  - 🇨🇦 加拿大 (Canada) 05 R60
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇨🇦 加拿大 (Canada) 07 R50
-  - 🇨🇦 加拿大 (Canada) 08
+  - 🇨🇦 加拿大 (Canada) 01 R43
+  - 🇨🇦 加拿大 (Canada) 02 R70
+  - 🇨🇦 加拿大 (Canada) 03 R60
+  - 🇨🇦 加拿大 (Canada) 04 R43
+  - 🇨🇦 加拿大 (Canada) 05
+  - 🇨🇦 加拿大 (Canada) 06 R67
+  - 🇨🇦 加拿大 (Canada) 07 ⚠R
+  - 🇨🇦 加拿大 (Canada) 08 R71
   - 🇨🇦 加拿大 (Canada) 09
-  - 🇨🇦 加拿大 (Canada) 10 R43
-  - 🇨🇦 加拿大 (Canada) 11 ⚠R
-  - 🇨🇦 加拿大 (Canada) 12
-  - 🇨🇦 加拿大 (Canada) 13 ⚠R
-  - 🇨🇦 加拿大 (Canada) 14 R70
-  - 🇨🇦 加拿大 (Canada) 15 R50
-  - 🇨🇦 加拿大 (Canada) 16
-  - 🇨🇦 加拿大 (Canada) 17 R71
-  - 🇨🇦 加拿大 (Canada) 18
-  - 🇨🇦 加拿大 (Canada) 19
-  - 🇨🇦 加拿大 (Canada) 20 R43
-  - 🇨🇦 加拿大 (Canada) 21 R50
+  - 🇨🇦 加拿大 (Canada) 10 R50
+  - 🇨🇦 加拿大 (Canada) 11
+  - 🇨🇦 加拿大 (Canada) 12 R60
+  - 🇨🇦 加拿大 (Canada) 13
+  - 🇨🇦 加拿大 (Canada) 14 R67
+  - 🇨🇦 加拿大 (Canada) 15 R43
+  - 🇨🇦 加拿大 (Canada) 16 ⚠R
+  - 🇨🇦 加拿大 (Canada) 17
+  - 🇨🇦 加拿大 (Canada) 18 R43
+  - 🇨🇦 加拿大 (Canada) 19 R43
+  - 🇨🇦 加拿大 (Canada) 20 ⚠R
+  - 🇨🇦 加拿大 (Canada) 21 ⚠R
   - 🇨🇦 加拿大 (Canada) 22 R50
-  - 🇨🇦 加拿大 (Canada) 23 R43
-  - 🇨🇦 加拿大 (Canada) 24 R50
-  - 🇨🇦 加拿大 (Canada) 25 R71
-  - 🇨🇦 加拿大 (Canada) 26 R60
-  - 🇨🇦 加拿大 (Canada) 27 R43
-  - 🇨🇦 加拿大 (Canada) 28 R60
-  - 🇨🇦 加拿大 (Canada) 29 R43
-  - 🇨🇦 加拿大 (Canada) 30 R50
-  - 🇨🇦 加拿大 (Canada) 31 R50
-  - 🇨🇦 加拿大 (Canada) 32 R43
-  - 🇨🇦 加拿大 (Canada) 33 R43
+  - 🇨🇦 加拿大 (Canada) 23 R67
+  - 🇨🇦 加拿大 (Canada) 24
+  - 🇨🇦 加拿大 (Canada) 25 R50
+  - 🇨🇦 加拿大 (Canada) 26 ⚠R
+  - 🇨🇦 加拿大 (Canada) 27 R60
+  - 🇨🇦 加拿大 (Canada) 28 R71
+  - 🇨🇦 加拿大 (Canada) 29 R50
+  - 🇨🇦 加拿大 (Canada) 30 R43
+  - 🇨🇦 加拿大 (Canada) 31 R43
+  - 🇨🇦 加拿大 (Canada) 32 R50
+  - 🇨🇦 加拿大 (Canada) 33 R50
   - 🇨🇦 加拿大 (Canada) 34 R50
-  - 🇨🇦 加拿大 (Canada) 35
-  - 🇨🇦 加拿大 (Canada) 36 R43
+  - 🇨🇦 加拿大 (Canada) 35 ⚠R
+  - 🇨🇦 加拿大 (Canada) 36 R60
   - 🇨🇦 加拿大 (Canada) 37 R50
-  - 🇨🇦 加拿大 (Canada) 38 R43
+  - 🇨🇦 加拿大 (Canada) 38 R70
   - 🇨🇦 加拿大 (Canada) 39
-  - 🇨🇦 加拿大 (Canada) 40 R43
-  - 🇨🇦 加拿大 (Canada) 41 R71
+  - 🇨🇦 加拿大 (Canada) 40 R50
+  - 🇨🇦 加拿大 (Canada) 41 R50
   - 🇨🇦 加拿大 (Canada) 42
-  - 🇨🇦 加拿大 (Canada) 43
-  - 🇨🇦 加拿大 (Canada) 44 R43
-  - 🇨🇦 加拿大 (Canada) 45 R60
-  - 🇨🇦 加拿大 (Canada) 46 R50
-  - 🇨🇦 加拿大 (Canada) 47 ⚠R
-  - 🇨🇦 加拿大 (Canada) 48 R70
-  - 🇨🇦 加拿大 (Canada) 49 R67
-  - 🇨🇦 加拿大 (Canada) 50 ⚠R
-  - 🇨🇦 加拿大 (Canada) 51 R43
-  - 🇨🇦 加拿大 (Canada) 52 R60
-  - 🇨🇦 加拿大 (Canada) 53 R40
-  - 🇨🇦 加拿大 (Canada) 54 R67
-  - 🇨🇦 加拿大 (Canada) 55 ⚠R
-  - 🇨🇦 加拿大 (Canada) 56
-  - 🇨🇦 加拿大 (Canada) 57 ⚠R
-  - 🇨🇦 加拿大 (Canada) 58
+  - 🇨🇦 加拿大 (Canada) 43 R43
+  - 🇨🇦 加拿大 (Canada) 44
+  - 🇨🇦 加拿大 (Canada) 45 R50
+  - 🇨🇦 加拿大 (Canada) 46 R67
+  - 🇨🇦 加拿大 (Canada) 47 R50
+  - 🇨🇦 加拿大 (Canada) 48 ⚠R
+  - 🇨🇦 加拿大 (Canada) 49 R71
+  - 🇨🇦 加拿大 (Canada) 50 R71
+  - 🇨🇦 加拿大 (Canada) 51 R70
+  - 🇨🇦 加拿大 (Canada) 52 R50
+  - 🇨🇦 加拿大 (Canada) 53 R43
+  - 🇨🇦 加拿大 (Canada) 54 R43
+  - 🇨🇦 加拿大 (Canada) 55
+  - 🇨🇦 加拿大 (Canada) 56 R40
+  - 🇨🇦 加拿大 (Canada) 57
+  - 🇨🇦 加拿大 (Canada) 58 R43
+  - 🇨🇦 加拿大 (Canada) 59 ⚠R
+  - 🇨🇦 加拿大 (Canada) 60 R43
+  - 🇨🇦 加拿大 (Canada) 61 R50
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 R71
-  - 🇨🇦 加拿大 (Canada) 02 R43
-  - 🇨🇦 加拿大 (Canada) 03 R67
-  - 🇨🇦 加拿大 (Canada) 04 ⚠R
-  - 🇨🇦 加拿大 (Canada) 05 R60
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇨🇦 加拿大 (Canada) 07 R50
-  - 🇨🇦 加拿大 (Canada) 08
+  - 🇨🇦 加拿大 (Canada) 01 R43
+  - 🇨🇦 加拿大 (Canada) 02 R70
+  - 🇨🇦 加拿大 (Canada) 03 R60
+  - 🇨🇦 加拿大 (Canada) 04 R43
+  - 🇨🇦 加拿大 (Canada) 05
+  - 🇨🇦 加拿大 (Canada) 06 R67
+  - 🇨🇦 加拿大 (Canada) 07 ⚠R
+  - 🇨🇦 加拿大 (Canada) 08 R71
   - 🇨🇦 加拿大 (Canada) 09
-  - 🇨🇦 加拿大 (Canada) 10 R43
-  - 🇨🇦 加拿大 (Canada) 11 ⚠R
-  - 🇨🇦 加拿大 (Canada) 12
-  - 🇨🇦 加拿大 (Canada) 13 ⚠R
-  - 🇨🇦 加拿大 (Canada) 14 R70
-  - 🇨🇦 加拿大 (Canada) 15 R50
-  - 🇨🇦 加拿大 (Canada) 16
-  - 🇨🇦 加拿大 (Canada) 17 R71
-  - 🇨🇦 加拿大 (Canada) 18
-  - 🇨🇦 加拿大 (Canada) 19
-  - 🇨🇦 加拿大 (Canada) 20 R43
-  - 🇨🇦 加拿大 (Canada) 21 R50
+  - 🇨🇦 加拿大 (Canada) 10 R50
+  - 🇨🇦 加拿大 (Canada) 11
+  - 🇨🇦 加拿大 (Canada) 12 R60
+  - 🇨🇦 加拿大 (Canada) 13
+  - 🇨🇦 加拿大 (Canada) 14 R67
+  - 🇨🇦 加拿大 (Canada) 15 R43
+  - 🇨🇦 加拿大 (Canada) 16 ⚠R
+  - 🇨🇦 加拿大 (Canada) 17
+  - 🇨🇦 加拿大 (Canada) 18 R43
+  - 🇨🇦 加拿大 (Canada) 19 R43
+  - 🇨🇦 加拿大 (Canada) 20 ⚠R
+  - 🇨🇦 加拿大 (Canada) 21 ⚠R
   - 🇨🇦 加拿大 (Canada) 22 R50
-  - 🇨🇦 加拿大 (Canada) 23 R43
-  - 🇨🇦 加拿大 (Canada) 24 R50
-  - 🇨🇦 加拿大 (Canada) 25 R71
-  - 🇨🇦 加拿大 (Canada) 26 R60
-  - 🇨🇦 加拿大 (Canada) 27 R43
-  - 🇨🇦 加拿大 (Canada) 28 R60
-  - 🇨🇦 加拿大 (Canada) 29 R43
-  - 🇨🇦 加拿大 (Canada) 30 R50
-  - 🇨🇦 加拿大 (Canada) 31 R50
-  - 🇨🇦 加拿大 (Canada) 32 R43
-  - 🇨🇦 加拿大 (Canada) 33 R43
+  - 🇨🇦 加拿大 (Canada) 23 R67
+  - 🇨🇦 加拿大 (Canada) 24
+  - 🇨🇦 加拿大 (Canada) 25 R50
+  - 🇨🇦 加拿大 (Canada) 26 ⚠R
+  - 🇨🇦 加拿大 (Canada) 27 R60
+  - 🇨🇦 加拿大 (Canada) 28 R71
+  - 🇨🇦 加拿大 (Canada) 29 R50
+  - 🇨🇦 加拿大 (Canada) 30 R43
+  - 🇨🇦 加拿大 (Canada) 31 R43
+  - 🇨🇦 加拿大 (Canada) 32 R50
+  - 🇨🇦 加拿大 (Canada) 33 R50
   - 🇨🇦 加拿大 (Canada) 34 R50
-  - 🇨🇦 加拿大 (Canada) 35
-  - 🇨🇦 加拿大 (Canada) 36 R43
+  - 🇨🇦 加拿大 (Canada) 35 ⚠R
+  - 🇨🇦 加拿大 (Canada) 36 R60
   - 🇨🇦 加拿大 (Canada) 37 R50
-  - 🇨🇦 加拿大 (Canada) 38 R43
+  - 🇨🇦 加拿大 (Canada) 38 R70
   - 🇨🇦 加拿大 (Canada) 39
-  - 🇨🇦 加拿大 (Canada) 40 R43
-  - 🇨🇦 加拿大 (Canada) 41 R71
+  - 🇨🇦 加拿大 (Canada) 40 R50
+  - 🇨🇦 加拿大 (Canada) 41 R50
   - 🇨🇦 加拿大 (Canada) 42
-  - 🇨🇦 加拿大 (Canada) 43
-  - 🇨🇦 加拿大 (Canada) 44 R43
-  - 🇨🇦 加拿大 (Canada) 45 R60
-  - 🇨🇦 加拿大 (Canada) 46 R50
-  - 🇨🇦 加拿大 (Canada) 47 ⚠R
-  - 🇨🇦 加拿大 (Canada) 48 R70
-  - 🇨🇦 加拿大 (Canada) 49 R67
-  - 🇨🇦 加拿大 (Canada) 50 ⚠R
-  - 🇨🇦 加拿大 (Canada) 51 R43
-  - 🇨🇦 加拿大 (Canada) 52 R60
-  - 🇨🇦 加拿大 (Canada) 53 R40
-  - 🇨🇦 加拿大 (Canada) 54 R67
-  - 🇨🇦 加拿大 (Canada) 55 ⚠R
-  - 🇨🇦 加拿大 (Canada) 56
-  - 🇨🇦 加拿大 (Canada) 57 ⚠R
-  - 🇨🇦 加拿大 (Canada) 58
+  - 🇨🇦 加拿大 (Canada) 43 R43
+  - 🇨🇦 加拿大 (Canada) 44
+  - 🇨🇦 加拿大 (Canada) 45 R50
+  - 🇨🇦 加拿大 (Canada) 46 R67
+  - 🇨🇦 加拿大 (Canada) 47 R50
+  - 🇨🇦 加拿大 (Canada) 48 ⚠R
+  - 🇨🇦 加拿大 (Canada) 49 R71
+  - 🇨🇦 加拿大 (Canada) 50 R71
+  - 🇨🇦 加拿大 (Canada) 51 R70
+  - 🇨🇦 加拿大 (Canada) 52 R50
+  - 🇨🇦 加拿大 (Canada) 53 R43
+  - 🇨🇦 加拿大 (Canada) 54 R43
+  - 🇨🇦 加拿大 (Canada) 55
+  - 🇨🇦 加拿大 (Canada) 56 R40
+  - 🇨🇦 加拿大 (Canada) 57
+  - 🇨🇦 加拿大 (Canada) 58 R43
+  - 🇨🇦 加拿大 (Canada) 59 ⚠R
+  - 🇨🇦 加拿大 (Canada) 60 R43
+  - 🇨🇦 加拿大 (Canada) 61 R50
 rules:
 - MATCH,PROXIES
