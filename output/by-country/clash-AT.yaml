@@ -11,21 +11,20 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 02
-  server: 31.77.117.18
+- name: 🇦🇹 奥地利 (Austria) 02 R50
+  server: 95.177.87.58
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 (Austria) 03
-  server: 62.60.239.64
-  port: 8443
+  server: 31.77.117.18
+  port: 19999
   udp: true
-  type: hysteria2
-  password: 0eb8aa8e7d845ff385fb1f6307c8a95a
-  sni: vienna.allgoodvpn.su
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 (Austria) 04
   server: leviko-at5072.shopingggg.ir
   port: 1270
@@ -43,7 +42,7 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01 R60
-  - 🇦🇹 奥地利 (Austria) 02
+  - 🇦🇹 奥地利 (Austria) 02 R50
   - 🇦🇹 奥地利 (Austria) 03
   - 🇦🇹 奥地利 (Austria) 04
 - name: AUTO
@@ -52,7 +51,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇦🇹 奥地利 (Austria) 01 R60
-  - 🇦🇹 奥地利 (Austria) 02
+  - 🇦🇹 奥地利 (Austria) 02 R50
   - 🇦🇹 奥地利 (Austria) 03
   - 🇦🇹 奥地利 (Austria) 04
 rules:

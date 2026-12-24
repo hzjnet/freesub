@@ -4,50 +4,50 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国 (France) 01 R60
-  server: 178.92.58.36
+- name: 🇫🇷 法国 (France) 01 ⚠R
+  server: 172.99.189.35
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 02
-  server: 91.134.35.7
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 03 R67
+- name: 🇫🇷 法国 (France) 02 R67
   server: 167.17.64.87
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 04
-  server: 91.134.82.243
+- name: 🇫🇷 法国 (France) 03
+  server: 91.134.35.39
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 05
-  server: 172.99.189.13
+- name: 🇫🇷 法国 (France) 04
+  server: 162.19.82.57
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 05 R60
+  server: 178.93.91.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 06
-  server: 162.19.28.118
+  server: 172.99.189.13
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 07 R50
-  server: 172.99.189.49
+- name: 🇫🇷 法国 (France) 07
+  server: 162.19.28.118
   port: 19999
   udp: true
   type: ss
@@ -55,30 +55,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 08
   server: 79.137.99.183
-  port: 1270
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 09
-  server: 91.134.35.71
+  server: 46.105.222.157
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 10 ⚠R
-  server: 172.99.189.35
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 11 R60
+- name: 🇫🇷 法国 (France) 10 R60
   server: 178.93.91.16
   port: 52014
   udp: true
@@ -91,14 +80,67 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 12 R46
-  server: 79.127.134.247
+- name: 🇫🇷 法国 (France) 11
+  server: 91.134.82.254
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 13 R60
+- name: 🇫🇷 法国 (France) 12
+  server: 91.134.35.25
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 13
+  server: 162.19.82.57
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 14
+  server: 91.134.54.237
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 15
+  server: 46.105.222.156
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 16
+  server: 46.105.222.154
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 17
+  server: 91.134.35.71
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 18
+  server: 91.134.82.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 19 R60
   server: 178.92.58.33
   port: 11371
   udp: true
@@ -109,59 +151,69 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 14 R67
-  server: 167.17.64.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 15 R44
-  server: 57.131.151.126
-  port: 4443
-  udp: true
-  type: vmess
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
-  alterId: 0
-  cipher: auto
-- name: 🇫🇷 法国 (France) 16 R60
-  server: 178.93.91.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 17
-  server: 79.137.99.183
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 18 R60
-  server: 178.93.91.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 19
-  server: 198.244.202.215
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 20
-  server: 108.138.245.49
+  server: 57.128.126.34
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 21
+  server: 79.137.99.183
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 22
+  server: 91.134.35.106
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 23
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 24
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 25
+  server: 91.134.35.7
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 26
+  server: 46.105.222.155
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 27
+  server: 108.138.245.45
   port: 443
   udp: true
   type: vless
@@ -175,55 +227,148 @@ proxies:
     path: /Cpanel/logs/api/key65456454564
     headers:
       Host: dh4vwwgmsx80v.cloudfront.net
+- name: 🇫🇷 法国 (France) 28
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 29
+  server: 198.244.202.215
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 30
+  server: 91.134.82.254
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 31
+  server: 46.105.222.153
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 32
+  server: 91.134.35.19
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 33 R46
+  server: 79.127.134.247
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 34
+  server: 18.64.16.131
+  port: 443
+  udp: true
+  type: vless
+  uuid: 15411986-4d2f-4e7e-91d9-5463021a4824
+  tls: true
+  servername: d14jyezfrcyf60.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d14jyezfrcyf60.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 (France) 01 R60
-  - 🇫🇷 法国 (France) 02
-  - 🇫🇷 法国 (France) 03 R67
+  - 🇫🇷 法国 (France) 01 ⚠R
+  - 🇫🇷 法国 (France) 02 R67
+  - 🇫🇷 法国 (France) 03
   - 🇫🇷 法国 (France) 04
-  - 🇫🇷 法国 (France) 05
+  - 🇫🇷 法国 (France) 05 R60
   - 🇫🇷 法国 (France) 06
-  - 🇫🇷 法国 (France) 07 R50
+  - 🇫🇷 法国 (France) 07
   - 🇫🇷 法国 (France) 08
   - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10 ⚠R
-  - 🇫🇷 法国 (France) 11 R60
-  - 🇫🇷 法国 (France) 12 R46
-  - 🇫🇷 法国 (France) 13 R60
-  - 🇫🇷 法国 (France) 14 R67
-  - 🇫🇷 法国 (France) 15 R44
-  - 🇫🇷 法国 (France) 16 R60
+  - 🇫🇷 法国 (France) 10 R60
+  - 🇫🇷 法国 (France) 11
+  - 🇫🇷 法国 (France) 12
+  - 🇫🇷 法国 (France) 13
+  - 🇫🇷 法国 (France) 14
+  - 🇫🇷 法国 (France) 15
+  - 🇫🇷 法国 (France) 16
   - 🇫🇷 法国 (France) 17
-  - 🇫🇷 法国 (France) 18 R60
-  - 🇫🇷 法国 (France) 19
+  - 🇫🇷 法国 (France) 18
+  - 🇫🇷 法国 (France) 19 R60
   - 🇫🇷 法国 (France) 20
+  - 🇫🇷 法国 (France) 21
+  - 🇫🇷 法国 (France) 22
+  - 🇫🇷 法国 (France) 23
+  - 🇫🇷 法国 (France) 24
+  - 🇫🇷 法国 (France) 25
+  - 🇫🇷 法国 (France) 26
+  - 🇫🇷 法国 (France) 27
+  - 🇫🇷 法国 (France) 28
+  - 🇫🇷 法国 (France) 29
+  - 🇫🇷 法国 (France) 30
+  - 🇫🇷 法国 (France) 31
+  - 🇫🇷 法国 (France) 32
+  - 🇫🇷 法国 (France) 33 R46
+  - 🇫🇷 法国 (France) 34
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 (France) 01 R60
-  - 🇫🇷 法国 (France) 02
-  - 🇫🇷 法国 (France) 03 R67
+  - 🇫🇷 法国 (France) 01 ⚠R
+  - 🇫🇷 法国 (France) 02 R67
+  - 🇫🇷 法国 (France) 03
   - 🇫🇷 法国 (France) 04
-  - 🇫🇷 法国 (France) 05
+  - 🇫🇷 法国 (France) 05 R60
   - 🇫🇷 法国 (France) 06
-  - 🇫🇷 法国 (France) 07 R50
+  - 🇫🇷 法国 (France) 07
   - 🇫🇷 法国 (France) 08
   - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10 ⚠R
-  - 🇫🇷 法国 (France) 11 R60
-  - 🇫🇷 法国 (France) 12 R46
-  - 🇫🇷 法国 (France) 13 R60
-  - 🇫🇷 法国 (France) 14 R67
-  - 🇫🇷 法国 (France) 15 R44
-  - 🇫🇷 法国 (France) 16 R60
+  - 🇫🇷 法国 (France) 10 R60
+  - 🇫🇷 法国 (France) 11
+  - 🇫🇷 法国 (France) 12
+  - 🇫🇷 法国 (France) 13
+  - 🇫🇷 法国 (France) 14
+  - 🇫🇷 法国 (France) 15
+  - 🇫🇷 法国 (France) 16
   - 🇫🇷 法国 (France) 17
-  - 🇫🇷 法国 (France) 18 R60
-  - 🇫🇷 法国 (France) 19
+  - 🇫🇷 法国 (France) 18
+  - 🇫🇷 法国 (France) 19 R60
   - 🇫🇷 法国 (France) 20
+  - 🇫🇷 法国 (France) 21
+  - 🇫🇷 法国 (France) 22
+  - 🇫🇷 法国 (France) 23
+  - 🇫🇷 法国 (France) 24
+  - 🇫🇷 法国 (France) 25
+  - 🇫🇷 法国 (France) 26
+  - 🇫🇷 法国 (France) 27
+  - 🇫🇷 法国 (France) 28
+  - 🇫🇷 法国 (France) 29
+  - 🇫🇷 法国 (France) 30
+  - 🇫🇷 法国 (France) 31
+  - 🇫🇷 法国 (France) 32
+  - 🇫🇷 法国 (France) 33 R46
+  - 🇫🇷 法国 (France) 34
 rules:
 - MATCH,PROXIES

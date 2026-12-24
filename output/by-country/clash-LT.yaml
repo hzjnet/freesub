@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇹 立陶宛 (Lithuania) 01
+  server: 82.24.154.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
+  tls: true
+  reality-opts:
+    public-key: m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY
+    short-id: 3a0b3002ea05630c
+  servername: 1e2008t.lt2.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: b88445b32578
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇹 立陶宛 (Lithuania) 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇹 立陶宛 (Lithuania) 01
+rules:
+- MATCH,PROXIES
