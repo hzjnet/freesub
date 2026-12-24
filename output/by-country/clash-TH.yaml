@@ -18,16 +18,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 R45
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.16
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 03 R45
   server: 82.110.49.15
   port: 11371
@@ -51,29 +53,16 @@ proxies:
   ws-opts:
     path: /111
 - name: 🇹🇭 泰国 (Thailand) 05 R45
-  server: 82.110.49.16
-  port: 52014
+  server: 82.110.49.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 06
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +73,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 R45
   - 🇹🇭 泰国 (Thailand) 04
   - 🇹🇭 泰国 (Thailand) 05 R45
-  - 🇹🇭 泰国 (Thailand) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,6 +83,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 R45
   - 🇹🇭 泰国 (Thailand) 04
   - 🇹🇭 泰国 (Thailand) 05 R45
-  - 🇹🇭 泰国 (Thailand) 06
 rules:
 - MATCH,PROXIES

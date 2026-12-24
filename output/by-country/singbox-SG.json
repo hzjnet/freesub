@@ -4,24 +4,87 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "dog-sg.kunlun01dns.com",
-      "server_port": 21028,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "server": "172.67.208.235",
+      "server_port": 2096,
+      "uuid": "b9ede7a5-5b4b-4aee-ac37-2c307e587e47",
+      "tls": {
+        "enabled": true,
+        "server_name": "courses.mftplus.qzz.io",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
+        "headers": {
+          "Host": "courses.mftplus.qzz.io"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
+      "server": "172.66.44.124",
+      "server_port": 8443,
+      "uuid": "b2f2f9f2-1864-48ea-839b-22815faff1f1",
+      "tls": {
+        "enabled": true,
+        "server_name": "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "randomized"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev"
+        }
+      }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 02 R47",
-      "server": "128.199.172.224",
+      "tag": "🇸🇬 新加坡 (Singapore) 03 R47",
+      "server": "68.183.227.45",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 03 R60",
+      "tag": "🇸🇬 新加坡 (Singapore) 04",
+      "server": "57.129.130.200",
+      "server_port": 52014,
+      "uuid": "c8b0617e-010f-43a8-b3d0-d5358febf0c9",
+      "tls": {
+        "enabled": true,
+        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 05 R60",
       "server": "178.83.114.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -41,27 +104,68 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 04 R47",
-      "server": "68.183.227.180",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "dog-sg.kunlun01dns.com",
-      "server_port": 21026,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 06",
+      "server": "203.137.165.164",
+      "server_port": 57554,
+      "uuid": "e5b2a063-a114-4bd0-802d-b2da1fe1d1da",
+      "tls": {
+        "enabled": true,
+        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 06",
-      "server": "163.128.98.104",
+      "tag": "🇸🇬 新加坡 (Singapore) 07",
+      "server": "66.90.116.78",
       "server_port": 443,
-      "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+      "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
+          "short_id": "e148f71a25c7f167"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 08 R60",
+      "server": "178.83.114.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 09",
+      "server": "163.128.99.186",
+      "server_port": 443,
+      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -72,14 +176,35 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
-          "short_id": "147ee475565ba91c"
+          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "short_id": "52cec7b7cc6880ad"
         }
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 10 R47",
+      "server": "68.183.227.180",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 11 R60",
+      "server": "178.83.114.107",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 07",
+      "tag": "🇸🇬 新加坡 (Singapore) 12",
       "server": "178.83.114.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -100,8 +225,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 08 R60",
-      "server": "178.83.114.107",
+      "tag": "🇸🇬 新加坡 (Singapore) 13 R60",
+      "server": "178.83.114.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -112,8 +237,42 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 14",
+      "server": "5.34.177.164",
+      "server_port": 443,
+      "uuid": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
+          "short_id": "b2efed6d157e7bb0"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 09 R60",
+      "tag": "🇸🇬 新加坡 (Singapore) 15 R60",
+      "server": "178.83.114.78",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 16 R60",
       "server": "178.83.114.105",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -125,16 +284,21 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 10",
-      "server": "18.139.206.83",
-      "server_port": 60626,
-      "method": "chacha20-ietf-poly1305",
-      "password": "NxEDz6QU8HhUvOVPipyjex"
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 17 R60",
+      "server": "178.83.114.80",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 11",
+      "tag": "🇸🇬 新加坡 (Singapore) 18",
       "server": "178.83.114.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -146,29 +310,107 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 19 R47",
+      "server": "68.183.227.236",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 12",
-      "server": "66.90.116.78",
+      "tag": "🇸🇬 新加坡 (Singapore) 20 R54",
+      "server": "172.104.58.226",
       "server_port": 443,
-      "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
+      "uuid": "b57c4221-a838-408c-8ca6-2e7ca1329ae1",
+      "tls": {
+        "enabled": true,
+        "server_name": "freenettunneling.sahanwickraramasinghe.tech",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 21",
+      "server": "163.128.98.104",
+      "server_port": 443,
+      "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
-          "short_id": "e148f71a25c7f167"
+          "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+          "short_id": "147ee475565ba91c"
         }
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 22",
+      "server": "178.83.114.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 13 R60",
+      "tag": "🇸🇬 新加坡 (Singapore) 23",
+      "server": "163.128.98.245",
+      "server_port": 443,
+      "uuid": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM",
+          "short_id": "f85930b7b7fd1b57"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 24 R47",
+      "server": "128.199.172.224",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬 新加坡 (Singapore) 25",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "faithful-lemming.otter826.click",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 26 R60",
       "server": "178.83.114.79",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -188,81 +430,34 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 14 R60",
-      "server": "178.83.114.78",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 27 R54",
+      "server": "104.17.70.206",
+      "server_port": 8443,
+      "uuid": "bb92a111-892e-48a9-ab64-18e263edd643",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "freenettunneling.sahanwickraramasinghe.tech",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "freenettunneling.sahanwickraramasinghe.tech"
+        }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 15",
-      "server": "178.83.114.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 16 R60",
-      "server": "178.83.114.80",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 17 R60",
-      "server": "178.83.114.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 18 R60",
-      "server": "178.83.114.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 19 R47",
-      "server": "68.183.235.240",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 (Singapore) 20",
+      "tag": "🇸🇬 新加坡 (Singapore) 28",
       "server": "66.90.116.144",
       "server_port": 443,
       "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
@@ -278,25 +473,33 @@
       "outbounds": [
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
-        "🇸🇬 新加坡 (Singapore) 02 R47",
-        "🇸🇬 新加坡 (Singapore) 03 R60",
-        "🇸🇬 新加坡 (Singapore) 04 R47",
-        "🇸🇬 新加坡 (Singapore) 05",
+        "🇸🇬 新加坡 (Singapore) 02",
+        "🇸🇬 新加坡 (Singapore) 03 R47",
+        "🇸🇬 新加坡 (Singapore) 04",
+        "🇸🇬 新加坡 (Singapore) 05 R60",
         "🇸🇬 新加坡 (Singapore) 06",
         "🇸🇬 新加坡 (Singapore) 07",
         "🇸🇬 新加坡 (Singapore) 08 R60",
-        "🇸🇬 新加坡 (Singapore) 09 R60",
-        "🇸🇬 新加坡 (Singapore) 10",
-        "🇸🇬 新加坡 (Singapore) 11",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇸🇬 新加坡 (Singapore) 10 R47",
+        "🇸🇬 新加坡 (Singapore) 11 R60",
         "🇸🇬 新加坡 (Singapore) 12",
         "🇸🇬 新加坡 (Singapore) 13 R60",
-        "🇸🇬 新加坡 (Singapore) 14 R60",
-        "🇸🇬 新加坡 (Singapore) 15",
+        "🇸🇬 新加坡 (Singapore) 14",
+        "🇸🇬 新加坡 (Singapore) 15 R60",
         "🇸🇬 新加坡 (Singapore) 16 R60",
         "🇸🇬 新加坡 (Singapore) 17 R60",
-        "🇸🇬 新加坡 (Singapore) 18 R60",
+        "🇸🇬 新加坡 (Singapore) 18",
         "🇸🇬 新加坡 (Singapore) 19 R47",
-        "🇸🇬 新加坡 (Singapore) 20"
+        "🇸🇬 新加坡 (Singapore) 20 R54",
+        "🇸🇬 新加坡 (Singapore) 21",
+        "🇸🇬 新加坡 (Singapore) 22",
+        "🇸🇬 新加坡 (Singapore) 23",
+        "🇸🇬 新加坡 (Singapore) 24 R47",
+        "🇸🇬 新加坡 (Singapore) 25",
+        "🇸🇬 新加坡 (Singapore) 26 R60",
+        "🇸🇬 新加坡 (Singapore) 27 R54",
+        "🇸🇬 新加坡 (Singapore) 28"
       ]
     },
     {
@@ -304,25 +507,33 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
-        "🇸🇬 新加坡 (Singapore) 02 R47",
-        "🇸🇬 新加坡 (Singapore) 03 R60",
-        "🇸🇬 新加坡 (Singapore) 04 R47",
-        "🇸🇬 新加坡 (Singapore) 05",
+        "🇸🇬 新加坡 (Singapore) 02",
+        "🇸🇬 新加坡 (Singapore) 03 R47",
+        "🇸🇬 新加坡 (Singapore) 04",
+        "🇸🇬 新加坡 (Singapore) 05 R60",
         "🇸🇬 新加坡 (Singapore) 06",
         "🇸🇬 新加坡 (Singapore) 07",
         "🇸🇬 新加坡 (Singapore) 08 R60",
-        "🇸🇬 新加坡 (Singapore) 09 R60",
-        "🇸🇬 新加坡 (Singapore) 10",
-        "🇸🇬 新加坡 (Singapore) 11",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇸🇬 新加坡 (Singapore) 10 R47",
+        "🇸🇬 新加坡 (Singapore) 11 R60",
         "🇸🇬 新加坡 (Singapore) 12",
         "🇸🇬 新加坡 (Singapore) 13 R60",
-        "🇸🇬 新加坡 (Singapore) 14 R60",
-        "🇸🇬 新加坡 (Singapore) 15",
+        "🇸🇬 新加坡 (Singapore) 14",
+        "🇸🇬 新加坡 (Singapore) 15 R60",
         "🇸🇬 新加坡 (Singapore) 16 R60",
         "🇸🇬 新加坡 (Singapore) 17 R60",
-        "🇸🇬 新加坡 (Singapore) 18 R60",
+        "🇸🇬 新加坡 (Singapore) 18",
         "🇸🇬 新加坡 (Singapore) 19 R47",
-        "🇸🇬 新加坡 (Singapore) 20"
+        "🇸🇬 新加坡 (Singapore) 20 R54",
+        "🇸🇬 新加坡 (Singapore) 21",
+        "🇸🇬 新加坡 (Singapore) 22",
+        "🇸🇬 新加坡 (Singapore) 23",
+        "🇸🇬 新加坡 (Singapore) 24 R47",
+        "🇸🇬 新加坡 (Singapore) 25",
+        "🇸🇬 新加坡 (Singapore) 26 R60",
+        "🇸🇬 新加坡 (Singapore) 27 R54",
+        "🇸🇬 新加坡 (Singapore) 28"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

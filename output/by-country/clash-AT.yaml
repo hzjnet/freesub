@@ -18,15 +18,16 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 03 R50
-  server: 95.177.87.58
-  port: 19999
+- name: 🇦🇹 奥地利 (Austria) 03
+  server: 62.60.239.64
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: hysteria2
+  password: 0eb8aa8e7d845ff385fb1f6307c8a95a
+  sni: vienna.allgoodvpn.su
+  skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 04
-  server: leviko-at1150.shopingggg.ir
+  server: leviko-at5072.shopingggg.ir
   port: 1270
   udp: true
   type: vmess
@@ -36,25 +37,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 05 R60
-  server: 82.110.60.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 06
-  server: 62.60.239.64
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 0eb8aa8e7d845ff385fb1f6307c8a95a
-  sni: vienna.allgoodvpn.su
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,10 +44,8 @@ proxy-groups:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01 R60
   - 🇦🇹 奥地利 (Austria) 02
-  - 🇦🇹 奥地利 (Austria) 03 R50
+  - 🇦🇹 奥地利 (Austria) 03
   - 🇦🇹 奥地利 (Austria) 04
-  - 🇦🇹 奥地利 (Austria) 05 R60
-  - 🇦🇹 奥地利 (Austria) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,9 +53,7 @@ proxy-groups:
   proxies:
   - 🇦🇹 奥地利 (Austria) 01 R60
   - 🇦🇹 奥地利 (Austria) 02
-  - 🇦🇹 奥地利 (Austria) 03 R50
+  - 🇦🇹 奥地利 (Austria) 03
   - 🇦🇹 奥地利 (Austria) 04
-  - 🇦🇹 奥地利 (Austria) 05 R60
-  - 🇦🇹 奥地利 (Austria) 06
 rules:
 - MATCH,PROXIES

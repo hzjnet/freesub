@@ -4,50 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "217.177.75.164",
-      "server_port": 443,
-      "uuid": "756688b2-c7cd-5db8-b6d6-57da6c9d6966",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ualFf3ACeRIAZClkKTjtB7rFoMJClPvWYKVEjpAikHM",
-          "short_id": "fbbf46767bbb07e3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 02 ⚠R",
-      "server": "93.177.115.88",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "62.93.179.119",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03",
+      "tag": "🇪🇸 西班牙 (Spain) 02",
       "server": "93.177.115.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -55,39 +21,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04",
-      "server": "93.177.115.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 R50",
-      "server": "93.177.115.72",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 R57",
-      "server": "93.177.115.99",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 R67",
-      "server": "93.177.115.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 08 ⚠R",
+      "tag": "🇪🇸 西班牙 (Spain) 03 ⚠R",
       "server": "93.177.115.90",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -95,8 +29,48 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 04 R60",
+      "server": "80.174.120.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 R57",
+      "server": "93.177.115.99",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 06 R67",
+      "server": "93.177.115.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 07 R50",
+      "server": "93.177.115.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 08 R67",
+      "server": "93.177.115.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 09",
-      "server": "62.93.179.119",
+      "server": "93.177.115.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -104,77 +78,6 @@
     {
       "type": "vless",
       "tag": "🇪🇸 西班牙 (Spain) 10",
-      "server": "93.177.115.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇪🇸 西班牙 (Spain) 11 R67",
-      "server": "93.177.115.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 12 R40",
-      "server": "93.177.115.81",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇪🇸 西班牙 (Spain) 13 ⚠R",
-      "server": "93.177.115.51",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 14 ⚠R",
-      "server": "93.177.115.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 15 R67",
-      "server": "93.177.115.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 16",
       "server": "46.28.71.247",
       "server_port": 443,
       "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
@@ -194,38 +97,51 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 17 R60",
-      "server": "80.174.120.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 18 R60",
-      "server": "80.174.120.9",
+      "tag": "🇪🇸 西班牙 (Spain) 11 R40",
+      "server": "93.177.115.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇪🇸 西班牙 (Spain) 19 R67",
-      "server": "93.177.115.15",
+      "tag": "🇪🇸 西班牙 (Spain) 12",
+      "server": "93.177.115.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 13 ⚠R",
+      "server": "93.177.115.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇸 西班牙 (Spain) 14 R67",
+      "server": "93.177.115.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇸 西班牙 (Spain) 15 R60",
+      "server": "80.174.120.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -241,24 +157,20 @@
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02 ⚠R",
-        "🇪🇸 西班牙 (Spain) 03",
-        "🇪🇸 西班牙 (Spain) 04",
-        "🇪🇸 西班牙 (Spain) 05 R50",
-        "🇪🇸 西班牙 (Spain) 06 R57",
-        "🇪🇸 西班牙 (Spain) 07 R67",
-        "🇪🇸 西班牙 (Spain) 08 ⚠R",
+        "🇪🇸 西班牙 (Spain) 02",
+        "🇪🇸 西班牙 (Spain) 03 ⚠R",
+        "🇪🇸 西班牙 (Spain) 04 R60",
+        "🇪🇸 西班牙 (Spain) 05 R57",
+        "🇪🇸 西班牙 (Spain) 06 R67",
+        "🇪🇸 西班牙 (Spain) 07 R50",
+        "🇪🇸 西班牙 (Spain) 08 R67",
         "🇪🇸 西班牙 (Spain) 09",
         "🇪🇸 西班牙 (Spain) 10",
-        "🇪🇸 西班牙 (Spain) 11 R67",
-        "🇪🇸 西班牙 (Spain) 12 R40",
+        "🇪🇸 西班牙 (Spain) 11 R40",
+        "🇪🇸 西班牙 (Spain) 12",
         "🇪🇸 西班牙 (Spain) 13 ⚠R",
-        "🇪🇸 西班牙 (Spain) 14 ⚠R",
-        "🇪🇸 西班牙 (Spain) 15 R67",
-        "🇪🇸 西班牙 (Spain) 16",
-        "🇪🇸 西班牙 (Spain) 17 R60",
-        "🇪🇸 西班牙 (Spain) 18 R60",
-        "🇪🇸 西班牙 (Spain) 19 R67"
+        "🇪🇸 西班牙 (Spain) 14 R67",
+        "🇪🇸 西班牙 (Spain) 15 R60"
       ]
     },
     {
@@ -266,24 +178,20 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02 ⚠R",
-        "🇪🇸 西班牙 (Spain) 03",
-        "🇪🇸 西班牙 (Spain) 04",
-        "🇪🇸 西班牙 (Spain) 05 R50",
-        "🇪🇸 西班牙 (Spain) 06 R57",
-        "🇪🇸 西班牙 (Spain) 07 R67",
-        "🇪🇸 西班牙 (Spain) 08 ⚠R",
+        "🇪🇸 西班牙 (Spain) 02",
+        "🇪🇸 西班牙 (Spain) 03 ⚠R",
+        "🇪🇸 西班牙 (Spain) 04 R60",
+        "🇪🇸 西班牙 (Spain) 05 R57",
+        "🇪🇸 西班牙 (Spain) 06 R67",
+        "🇪🇸 西班牙 (Spain) 07 R50",
+        "🇪🇸 西班牙 (Spain) 08 R67",
         "🇪🇸 西班牙 (Spain) 09",
         "🇪🇸 西班牙 (Spain) 10",
-        "🇪🇸 西班牙 (Spain) 11 R67",
-        "🇪🇸 西班牙 (Spain) 12 R40",
+        "🇪🇸 西班牙 (Spain) 11 R40",
+        "🇪🇸 西班牙 (Spain) 12",
         "🇪🇸 西班牙 (Spain) 13 ⚠R",
-        "🇪🇸 西班牙 (Spain) 14 ⚠R",
-        "🇪🇸 西班牙 (Spain) 15 R67",
-        "🇪🇸 西班牙 (Spain) 16",
-        "🇪🇸 西班牙 (Spain) 17 R60",
-        "🇪🇸 西班牙 (Spain) 18 R60",
-        "🇪🇸 西班牙 (Spain) 19 R67"
+        "🇪🇸 西班牙 (Spain) 14 R67",
+        "🇪🇸 西班牙 (Spain) 15 R60"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

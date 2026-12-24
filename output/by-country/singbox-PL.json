@@ -5,21 +5,16 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 01",
-      "server": "cf.877774.xyz",
-      "server_port": 443,
-      "uuid": "60518fc8-889b-4ef0-8b09-63004f8b2964",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "54.37.131.126",
+      "server_port": 80,
+      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
       "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "sap-il.086571.xyz",
-        "insecure": false
-      },
       "transport": {
         "type": "ws",
-        "path": "/vmess-argo",
+        "path": "/",
         "headers": {
-          "Host": "sap-il.086571.xyz"
+          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
         }
       }
     },
@@ -28,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇱 以色列 (Israel) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇱 以色列 (Israel) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

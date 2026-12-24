@@ -17,29 +17,17 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 02
-  server: dl.shayanshopsoftnew.ir
-  port: 27822
-  udp: true
-  type: hysteria2
-  password: 55sr4jfcmwvaddh4
-  sni: dl.shayanshopsoftnew.ir
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: eqzkfwjlso4xl4dn
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - MATCH,PROXIES
