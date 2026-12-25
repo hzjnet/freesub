@@ -4,58 +4,50 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇱 荷兰 (Netherlands) 01
-  server: god.god-3490e3.workers.dev
-  port: 443
-  udp: true
-  type: vless
-  uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
-  tls: true
-  servername: god.god-3490e3.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: god.god-3490e3.workers.dev
-- name: 🇳🇱 荷兰 (Netherlands) 02 ⚠R
-  server: 95.155.131.72
+- name: 🇳🇱 荷兰 (Netherlands) 01 R55
+  server: 217.217.212.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 03 R43
-  server: 95.155.131.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 04 ⚠R
-  server: 89.222.112.199
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 05 R63
+- name: 🇳🇱 荷兰 (Netherlands) 02 R63
   server: 95.155.131.153
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 95.155.131.144
+- name: 🇳🇱 荷兰 (Netherlands) 03 R60
+  server: 188.221.171.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 07 R43
+- name: 🇳🇱 荷兰 (Netherlands) 04 R43
   server: 95.155.131.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 05 ⚠R
+  server: 89.222.112.199
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 06 R43
+  server: 95.155.131.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 89.222.112.203
   port: 19999
   udp: true
   type: ss
@@ -76,61 +68,28 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇳🇱 荷兰 (Netherlands) 09 R60
-  server: 147.90.31.18
+- name: 🇳🇱 荷兰 (Netherlands) 09 ⚠R
+  server: 95.155.131.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 10 ⚠R
-  server: 95.155.131.117
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 11 R50
+- name: 🇳🇱 荷兰 (Netherlands) 10 R50
   server: 217.217.212.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 12 R40
-  server: 95.155.131.171
+- name: 🇳🇱 荷兰 (Netherlands) 11 ⚠R
+  server: 95.155.131.117
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 13
-  server: 84.75.64.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-    short-id: ba451acdec853fb8
-  servername: 3635cct.nl20.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 14 R43
-  server: 95.155.131.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 15 R60
+- name: 🇳🇱 荷兰 (Netherlands) 12 R60
   server: 147.90.31.7
   port: 52014
   udp: true
@@ -143,66 +102,41 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 16
-  server: 89.222.112.203
+- name: 🇳🇱 荷兰 (Netherlands) 13 R40
+  server: 95.155.131.171
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 17 R55
-  server: 217.217.212.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 18
-  server: 79.182.72.202
+- name: 🇳🇱 荷兰 (Netherlands) 14
+  server: 82.24.154.37
   port: 443
   udp: true
   type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.tidalnest.shop
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+  servername: 3635cct.nl20.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 19 R43
-  server: 95.155.131.159
-  port: 11371
+- name: 🇳🇱 荷兰 (Netherlands) 15
+  server: 95.155.131.144
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 20
-  server: 82.23.165.51
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 16 R60
+  server: 147.90.31.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 21 R60
-  server: 188.221.171.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 22 R60
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 17 R60
   server: 147.90.31.8
   port: 1270
   udp: true
@@ -213,29 +147,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 23 R60
-  server: 147.90.31.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 24 R60
-  server: 188.221.171.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 25 R60
+- name: 🇳🇱 荷兰 (Netherlands) 18 R60
   server: 147.90.31.16
   port: 52014
   udp: true
@@ -247,8 +159,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 26
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 19 R60
+  server: 188.221.171.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 20
   server: 130.12.242.106
   port: 443
   udp: true
@@ -260,8 +183,8 @@ proxies:
     public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
     short-id: 15affa0af66dfc79
   servername: deepl.com
-  client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 27 R60
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 21 R60
   server: 82.23.165.16
   port: 52014
   udp: true
@@ -274,8 +197,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 28 R60
-  server: 188.221.171.15
+- name: 🇳🇱 荷兰 (Netherlands) 22 R60
+  server: 188.221.171.6
   port: 11371
   udp: true
   type: vmess
@@ -285,7 +208,42 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 29 R60
+- name: 🇳🇱 荷兰 (Netherlands) 23 R60
+  server: 188.221.171.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 24 ⚠R
+  server: 95.155.131.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 25 ⚠R
+  server: 95.155.131.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 26 R60
   server: 147.90.31.6
   port: 11371
   udp: true
@@ -296,21 +254,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 30 R60
-  server: 188.221.171.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 31 ⚠R
+- name: 🇳🇱 荷兰 (Netherlands) 27 ⚠R
   server: 95.155.131.135
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 32
+- name: 🇳🇱 荷兰 (Netherlands) 28
+  server: 82.23.165.51
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 29 R60
+  server: 188.221.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 30
   server: 48.102.167.68
   port: 443
   udp: true
@@ -323,108 +296,88 @@ proxies:
     short-id: b79e34c67850ba15
   servername: www.asus.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 33 R51
-  server: 155.94.135.176
-  port: 443
+- name: 🇳🇱 荷兰 (Netherlands) 31 R50
+  server: 217.217.212.51
+  port: 11371
   udp: true
-  type: vless
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  servername: www.blokker.nl
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 34
-  server: node-nl.avara.fit
-  port: 443
-  udp: true
-  type: vless
-  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
-  servername: node-nl.avara.fit
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 (Netherlands) 01
-  - 🇳🇱 荷兰 (Netherlands) 02 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 03 R43
-  - 🇳🇱 荷兰 (Netherlands) 04 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 05 R63
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07 R43
+  - 🇳🇱 荷兰 (Netherlands) 01 R55
+  - 🇳🇱 荷兰 (Netherlands) 02 R63
+  - 🇳🇱 荷兰 (Netherlands) 03 R60
+  - 🇳🇱 荷兰 (Netherlands) 04 R43
+  - 🇳🇱 荷兰 (Netherlands) 05 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 06 R43
+  - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09 R60
-  - 🇳🇱 荷兰 (Netherlands) 10 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 11 R50
-  - 🇳🇱 荷兰 (Netherlands) 12 R40
-  - 🇳🇱 荷兰 (Netherlands) 13
-  - 🇳🇱 荷兰 (Netherlands) 14 R43
-  - 🇳🇱 荷兰 (Netherlands) 15 R60
-  - 🇳🇱 荷兰 (Netherlands) 16
-  - 🇳🇱 荷兰 (Netherlands) 17 R55
-  - 🇳🇱 荷兰 (Netherlands) 18
-  - 🇳🇱 荷兰 (Netherlands) 19 R43
+  - 🇳🇱 荷兰 (Netherlands) 09 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 10 R50
+  - 🇳🇱 荷兰 (Netherlands) 11 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 12 R60
+  - 🇳🇱 荷兰 (Netherlands) 13 R40
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇳🇱 荷兰 (Netherlands) 15
+  - 🇳🇱 荷兰 (Netherlands) 16 R60
+  - 🇳🇱 荷兰 (Netherlands) 17 R60
+  - 🇳🇱 荷兰 (Netherlands) 18 R60
+  - 🇳🇱 荷兰 (Netherlands) 19 R60
   - 🇳🇱 荷兰 (Netherlands) 20
   - 🇳🇱 荷兰 (Netherlands) 21 R60
   - 🇳🇱 荷兰 (Netherlands) 22 R60
   - 🇳🇱 荷兰 (Netherlands) 23 R60
-  - 🇳🇱 荷兰 (Netherlands) 24 R60
-  - 🇳🇱 荷兰 (Netherlands) 25 R60
-  - 🇳🇱 荷兰 (Netherlands) 26
-  - 🇳🇱 荷兰 (Netherlands) 27 R60
-  - 🇳🇱 荷兰 (Netherlands) 28 R60
+  - 🇳🇱 荷兰 (Netherlands) 24 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 25 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 26 R60
+  - 🇳🇱 荷兰 (Netherlands) 27 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 28
   - 🇳🇱 荷兰 (Netherlands) 29 R60
-  - 🇳🇱 荷兰 (Netherlands) 30 R60
-  - 🇳🇱 荷兰 (Netherlands) 31 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 32
-  - 🇳🇱 荷兰 (Netherlands) 33 R51
-  - 🇳🇱 荷兰 (Netherlands) 34
+  - 🇳🇱 荷兰 (Netherlands) 30
+  - 🇳🇱 荷兰 (Netherlands) 31 R50
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 (Netherlands) 01
-  - 🇳🇱 荷兰 (Netherlands) 02 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 03 R43
-  - 🇳🇱 荷兰 (Netherlands) 04 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 05 R63
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07 R43
+  - 🇳🇱 荷兰 (Netherlands) 01 R55
+  - 🇳🇱 荷兰 (Netherlands) 02 R63
+  - 🇳🇱 荷兰 (Netherlands) 03 R60
+  - 🇳🇱 荷兰 (Netherlands) 04 R43
+  - 🇳🇱 荷兰 (Netherlands) 05 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 06 R43
+  - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09 R60
-  - 🇳🇱 荷兰 (Netherlands) 10 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 11 R50
-  - 🇳🇱 荷兰 (Netherlands) 12 R40
-  - 🇳🇱 荷兰 (Netherlands) 13
-  - 🇳🇱 荷兰 (Netherlands) 14 R43
-  - 🇳🇱 荷兰 (Netherlands) 15 R60
-  - 🇳🇱 荷兰 (Netherlands) 16
-  - 🇳🇱 荷兰 (Netherlands) 17 R55
-  - 🇳🇱 荷兰 (Netherlands) 18
-  - 🇳🇱 荷兰 (Netherlands) 19 R43
+  - 🇳🇱 荷兰 (Netherlands) 09 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 10 R50
+  - 🇳🇱 荷兰 (Netherlands) 11 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 12 R60
+  - 🇳🇱 荷兰 (Netherlands) 13 R40
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇳🇱 荷兰 (Netherlands) 15
+  - 🇳🇱 荷兰 (Netherlands) 16 R60
+  - 🇳🇱 荷兰 (Netherlands) 17 R60
+  - 🇳🇱 荷兰 (Netherlands) 18 R60
+  - 🇳🇱 荷兰 (Netherlands) 19 R60
   - 🇳🇱 荷兰 (Netherlands) 20
   - 🇳🇱 荷兰 (Netherlands) 21 R60
   - 🇳🇱 荷兰 (Netherlands) 22 R60
   - 🇳🇱 荷兰 (Netherlands) 23 R60
-  - 🇳🇱 荷兰 (Netherlands) 24 R60
-  - 🇳🇱 荷兰 (Netherlands) 25 R60
-  - 🇳🇱 荷兰 (Netherlands) 26
-  - 🇳🇱 荷兰 (Netherlands) 27 R60
-  - 🇳🇱 荷兰 (Netherlands) 28 R60
+  - 🇳🇱 荷兰 (Netherlands) 24 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 25 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 26 R60
+  - 🇳🇱 荷兰 (Netherlands) 27 ⚠R
+  - 🇳🇱 荷兰 (Netherlands) 28
   - 🇳🇱 荷兰 (Netherlands) 29 R60
-  - 🇳🇱 荷兰 (Netherlands) 30 R60
-  - 🇳🇱 荷兰 (Netherlands) 31 ⚠R
-  - 🇳🇱 荷兰 (Netherlands) 32
-  - 🇳🇱 荷兰 (Netherlands) 33 R51
-  - 🇳🇱 荷兰 (Netherlands) 34
+  - 🇳🇱 荷兰 (Netherlands) 30
+  - 🇳🇱 荷兰 (Netherlands) 31 R50
 rules:
 - MATCH,PROXIES
