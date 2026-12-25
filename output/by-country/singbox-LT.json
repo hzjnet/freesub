@@ -6,25 +6,39 @@
     {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01",
-      "server": "82.24.154.143",
+      "server": "84.32.214.162",
       "server_port": 443,
-      "uuid": "9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0",
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "1e2008t.lt2.hopnode.icu",
+        "server_name": "app.streamru19.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02",
+      "server": "93.115.24.245",
+      "server_port": 443,
+      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lt.caminoso.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY",
-          "short_id": "3a0b3002ea05630c"
+          "public_key": "jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE",
+          "short_id": ""
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "b88445b32578"
       }
     },
     {
@@ -32,14 +46,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
