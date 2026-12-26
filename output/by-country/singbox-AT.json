@@ -5,15 +5,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 01 R50",
-      "server": "95.177.87.58",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 02",
+      "tag": "🇦🇹 奥地利 (Austria) 01",
       "server": "31.77.117.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,7 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 03 R60",
+      "tag": "🇦🇹 奥地利 (Austria) 02 R60",
       "server": "31.77.117.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,7 +21,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 04 R53",
+      "tag": "🇦🇹 奥地利 (Austria) 03 R53",
       "server": "82.110.60.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -42,7 +34,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 05 R60",
+      "tag": "🇦🇹 奥地利 (Austria) 04 R60",
       "server": "82.110.60.33",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -54,26 +46,52 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 05",
+      "server": "162.159.152.69",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 奥地利 (Austria) 01 R50",
-        "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03 R60",
-        "🇦🇹 奥地利 (Austria) 04 R53",
-        "🇦🇹 奥地利 (Austria) 05 R60"
+        "🇦🇹 奥地利 (Austria) 01",
+        "🇦🇹 奥地利 (Austria) 02 R60",
+        "🇦🇹 奥地利 (Austria) 03 R53",
+        "🇦🇹 奥地利 (Austria) 04 R60",
+        "🇦🇹 奥地利 (Austria) 05"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 奥地利 (Austria) 01 R50",
-        "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03 R60",
-        "🇦🇹 奥地利 (Austria) 04 R53",
-        "🇦🇹 奥地利 (Austria) 05 R60"
+        "🇦🇹 奥地利 (Austria) 01",
+        "🇦🇹 奥地利 (Austria) 02 R60",
+        "🇦🇹 奥地利 (Austria) 03 R53",
+        "🇦🇹 奥地利 (Austria) 04 R60",
+        "🇦🇹 奥地利 (Austria) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

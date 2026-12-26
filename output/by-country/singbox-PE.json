@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇪 秘鲁 (Peru) 01 R60",
-      "server": "82.47.13.18",
+      "server": "82.47.13.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,36 +14,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇪 秘鲁 (Peru) 02 R60",
-      "server": "82.47.13.9",
+      "server": "82.47.13.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇪 秘鲁 (Peru) 03 R60",
-      "server": "82.47.13.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇪 秘鲁 (Peru) 04 R60",
-      "server": "82.47.13.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
     },
     {
       "type": "selector",
@@ -51,9 +25,7 @@
       "outbounds": [
         "auto",
         "🇵🇪 秘鲁 (Peru) 01 R60",
-        "🇵🇪 秘鲁 (Peru) 02 R60",
-        "🇵🇪 秘鲁 (Peru) 03 R60",
-        "🇵🇪 秘鲁 (Peru) 04 R60"
+        "🇵🇪 秘鲁 (Peru) 02 R60"
       ]
     },
     {
@@ -61,9 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇪 秘鲁 (Peru) 01 R60",
-        "🇵🇪 秘鲁 (Peru) 02 R60",
-        "🇵🇪 秘鲁 (Peru) 03 R60",
-        "🇵🇪 秘鲁 (Peru) 04 R60"
+        "🇵🇪 秘鲁 (Peru) 02 R60"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
