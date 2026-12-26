@@ -18,18 +18,25 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 03 R53
-  server: 82.110.60.69
-  port: 11371
+- name: 🇦🇹 奥地利 (Austria) 03
+  server: 152.53.33.156
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 R60
+  type: vless
+  uuid: 9056b54b-fee1-4c05-a7a2-bacfb296eb7a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.53.33.156
+- name: 🇦🇹 奥地利 (Austria) 04 R50
+  server: 95.177.87.58
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 奥地利 (Austria) 05 R60
   server: 82.110.60.33
   port: 11371
   udp: true
@@ -40,21 +47,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 05
-  server: 162.159.152.69
-  port: 443
+- name: 🇦🇹 奥地利 (Austria) 06 R53
+  server: 82.110.60.69
+  port: 11371
   udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: xx.jimobenpao.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,9 +65,10 @@ proxy-groups:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02 R60
-  - 🇦🇹 奥地利 (Austria) 03 R53
-  - 🇦🇹 奥地利 (Austria) 04 R60
-  - 🇦🇹 奥地利 (Austria) 05
+  - 🇦🇹 奥地利 (Austria) 03
+  - 🇦🇹 奥地利 (Austria) 04 R50
+  - 🇦🇹 奥地利 (Austria) 05 R60
+  - 🇦🇹 奥地利 (Austria) 06 R53
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,8 +76,9 @@ proxy-groups:
   proxies:
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02 R60
-  - 🇦🇹 奥地利 (Austria) 03 R53
-  - 🇦🇹 奥地利 (Austria) 04 R60
-  - 🇦🇹 奥地利 (Austria) 05
+  - 🇦🇹 奥地利 (Austria) 03
+  - 🇦🇹 奥地利 (Austria) 04 R50
+  - 🇦🇹 奥地利 (Austria) 05 R60
+  - 🇦🇹 奥地利 (Austria) 06 R53
 rules:
 - MATCH,PROXIES

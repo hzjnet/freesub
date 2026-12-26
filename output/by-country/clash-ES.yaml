@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇸 西班牙 (Spain) 01 R40
-  server: 93.177.115.81
+- name: 🇪🇸 西班牙 (Spain) 01
+  server: 93.177.115.9
   port: 19999
   udp: true
   type: ss
@@ -18,67 +18,49 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 03 R57
-  server: 93.177.115.99
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 04
+- name: 🇪🇸 西班牙 (Spain) 03
   server: 62.93.179.119
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 05 R67
+- name: 🇪🇸 西班牙 (Spain) 04 R67
   server: 93.177.115.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 05 R40
+  server: 93.177.115.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 06
-  server: 93.177.115.9
+  server: 93.177.115.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 07 R67
-  server: 93.177.115.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 08 R50
+- name: 🇪🇸 西班牙 (Spain) 07 R50
   server: 93.177.115.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 09 ⚠R
+- name: 🇪🇸 西班牙 (Spain) 08 ⚠R
   server: 93.177.115.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 10 R67
-  server: 93.177.115.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 11 R60
+- name: 🇪🇸 西班牙 (Spain) 09 R60
   server: 80.174.120.7
   port: 52014
   udp: true
@@ -91,40 +73,28 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 12 R60
-  server: 80.174.120.6
-  port: 11371
+- name: 🇪🇸 西班牙 (Spain) 10 R60
+  server: 80.174.120.9
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 13 R57
-  server: 93.177.115.96
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 11 R67
+  server: 93.177.115.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 14 ⚠R
-  server: 93.177.115.87
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 12 R57
+  server: 93.177.115.99
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 15
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 13
   server: 93.177.115.6
   port: 11371
   udp: true
@@ -140,40 +110,36 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 (Spain) 01 R40
+  - 🇪🇸 西班牙 (Spain) 01
   - 🇪🇸 西班牙 (Spain) 02 ⚠R
-  - 🇪🇸 西班牙 (Spain) 03 R57
-  - 🇪🇸 西班牙 (Spain) 04
-  - 🇪🇸 西班牙 (Spain) 05 R67
+  - 🇪🇸 西班牙 (Spain) 03
+  - 🇪🇸 西班牙 (Spain) 04 R67
+  - 🇪🇸 西班牙 (Spain) 05 R40
   - 🇪🇸 西班牙 (Spain) 06
-  - 🇪🇸 西班牙 (Spain) 07 R67
-  - 🇪🇸 西班牙 (Spain) 08 R50
-  - 🇪🇸 西班牙 (Spain) 09 ⚠R
-  - 🇪🇸 西班牙 (Spain) 10 R67
-  - 🇪🇸 西班牙 (Spain) 11 R60
-  - 🇪🇸 西班牙 (Spain) 12 R60
-  - 🇪🇸 西班牙 (Spain) 13 R57
-  - 🇪🇸 西班牙 (Spain) 14 ⚠R
-  - 🇪🇸 西班牙 (Spain) 15
+  - 🇪🇸 西班牙 (Spain) 07 R50
+  - 🇪🇸 西班牙 (Spain) 08 ⚠R
+  - 🇪🇸 西班牙 (Spain) 09 R60
+  - 🇪🇸 西班牙 (Spain) 10 R60
+  - 🇪🇸 西班牙 (Spain) 11 R67
+  - 🇪🇸 西班牙 (Spain) 12 R57
+  - 🇪🇸 西班牙 (Spain) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 (Spain) 01 R40
+  - 🇪🇸 西班牙 (Spain) 01
   - 🇪🇸 西班牙 (Spain) 02 ⚠R
-  - 🇪🇸 西班牙 (Spain) 03 R57
-  - 🇪🇸 西班牙 (Spain) 04
-  - 🇪🇸 西班牙 (Spain) 05 R67
+  - 🇪🇸 西班牙 (Spain) 03
+  - 🇪🇸 西班牙 (Spain) 04 R67
+  - 🇪🇸 西班牙 (Spain) 05 R40
   - 🇪🇸 西班牙 (Spain) 06
-  - 🇪🇸 西班牙 (Spain) 07 R67
-  - 🇪🇸 西班牙 (Spain) 08 R50
-  - 🇪🇸 西班牙 (Spain) 09 ⚠R
-  - 🇪🇸 西班牙 (Spain) 10 R67
-  - 🇪🇸 西班牙 (Spain) 11 R60
-  - 🇪🇸 西班牙 (Spain) 12 R60
-  - 🇪🇸 西班牙 (Spain) 13 R57
-  - 🇪🇸 西班牙 (Spain) 14 ⚠R
-  - 🇪🇸 西班牙 (Spain) 15
+  - 🇪🇸 西班牙 (Spain) 07 R50
+  - 🇪🇸 西班牙 (Spain) 08 ⚠R
+  - 🇪🇸 西班牙 (Spain) 09 R60
+  - 🇪🇸 西班牙 (Spain) 10 R60
+  - 🇪🇸 西班牙 (Spain) 11 R67
+  - 🇪🇸 西班牙 (Spain) 12 R57
+  - 🇪🇸 西班牙 (Spain) 13
 rules:
 - MATCH,PROXIES

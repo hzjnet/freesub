@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 82.41.162.246
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: 6ef0be70-f97a-449e-8172-3e7b81b65747
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk
-    short-id: 0962c67e1369530c
-  servername: de09b2g.fi-p2.safetunn.shop
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f2f5fad2c5c2
 proxy-groups:
 - name: PROXIES
   type: select

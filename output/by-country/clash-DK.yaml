@@ -4,18 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇰 丹麦 (Denmark) 01
-  server: 31.77.118.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇰 丹麦 (Denmark) 02 R60
+- name: 🇩🇰 丹麦 (Denmark) 01 R60
   server: 31.77.118.6
   port: 11371
   udp: true
@@ -31,14 +20,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇰 丹麦 (Denmark) 01
-  - 🇩🇰 丹麦 (Denmark) 02 R60
+  - 🇩🇰 丹麦 (Denmark) 01 R60
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇰 丹麦 (Denmark) 01
-  - 🇩🇰 丹麦 (Denmark) 02 R60
+  - 🇩🇰 丹麦 (Denmark) 01 R60
 rules:
 - MATCH,PROXIES
