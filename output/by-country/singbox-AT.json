@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 01",
-      "server": "31.77.117.18",
+      "tag": "🇦🇹 奥地利 (Austria) 01 R60",
+      "server": "82.110.60.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -20,16 +20,26 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 03 R60",
-      "server": "82.110.60.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 03",
+      "server": "104.19.151.219",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
       }
     },
     {
@@ -71,9 +81,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 奥地利 (Austria) 01",
+        "🇦🇹 奥地利 (Austria) 01 R60",
         "🇦🇹 奥地利 (Austria) 02 R50",
-        "🇦🇹 奥地利 (Austria) 03 R60",
+        "🇦🇹 奥地利 (Austria) 03",
         "🇦🇹 奥地利 (Austria) 04",
         "🇦🇹 奥地利 (Austria) 05 R60",
         "🇦🇹 奥地利 (Austria) 06 R50"
@@ -83,9 +93,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 奥地利 (Austria) 01",
+        "🇦🇹 奥地利 (Austria) 01 R60",
         "🇦🇹 奥地利 (Austria) 02 R50",
-        "🇦🇹 奥地利 (Austria) 03 R60",
+        "🇦🇹 奥地利 (Austria) 03",
         "🇦🇹 奥地利 (Austria) 04",
         "🇦🇹 奥地利 (Austria) 05 R60",
         "🇦🇹 奥地利 (Austria) 06 R50"

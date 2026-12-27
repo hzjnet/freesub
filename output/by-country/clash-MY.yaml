@@ -4,21 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇾 马来西亚 (Malaysia) 01 R46
-  server: 152.233.3.33
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 02 R60
+- name: 🇲🇾 马来西亚 (Malaysia) 01 R60
   server: 151.244.14.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 03 R46
+- name: 🇲🇾 马来西亚 (Malaysia) 02 R46
   server: 152.233.3.33
   port: 1270
   udp: true
@@ -29,6 +22,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇾 马来西亚 (Malaysia) 03 R46
+  server: 152.233.3.33
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇾 马来西亚 (Malaysia) 04 R60
   server: 151.244.14.8
   port: 1270
@@ -45,8 +45,8 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇲🇾 马来西亚 (Malaysia) 01 R46
-  - 🇲🇾 马来西亚 (Malaysia) 02 R60
+  - 🇲🇾 马来西亚 (Malaysia) 01 R60
+  - 🇲🇾 马来西亚 (Malaysia) 02 R46
   - 🇲🇾 马来西亚 (Malaysia) 03 R46
   - 🇲🇾 马来西亚 (Malaysia) 04 R60
 - name: AUTO
@@ -54,8 +54,8 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇾 马来西亚 (Malaysia) 01 R46
-  - 🇲🇾 马来西亚 (Malaysia) 02 R60
+  - 🇲🇾 马来西亚 (Malaysia) 01 R60
+  - 🇲🇾 马来西亚 (Malaysia) 02 R46
   - 🇲🇾 马来西亚 (Malaysia) 03 R46
   - 🇲🇾 马来西亚 (Malaysia) 04 R60
 rules:
