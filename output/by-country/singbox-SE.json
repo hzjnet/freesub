@@ -6,56 +6,108 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 R60",
-      "server": "45.159.13.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 02",
-      "server": "46.246.98.155",
-      "server_port": 44013,
-      "method": "chacha20-ietf-poly1305",
-      "password": "C18xZzLLidINcA02DYVMgH"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 R60",
       "server": "45.159.13.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 R60",
-      "server": "45.159.13.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 R60",
+      "server": "45.159.13.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03",
+      "server": "136.148.172.228",
+      "server_port": 443,
+      "uuid": "64f59576-d568-4ef5-a041-83aad7f48f99",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "a17658g.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI",
+          "short_id": "2dbcb3b09d06e9fc"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "85238ecc0656"
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 R60",
-      "server": "45.159.13.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 ⚠R",
+      "server": "62.93.166.143",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 05",
+      "server": "13.63.18.7",
+      "server_port": 443,
+      "uuid": "59e7dd31-ef37-4f8c-a7cc-9467d83bbb11",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "aws11-9f19.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=fis8zcra0fnu0urb8glrwyc3iy497t988kmwb88priskyc78jdoenk6vym2duk1e"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 06",
+      "server": "46.246.98.155",
+      "server_port": 44013,
+      "method": "chacha20-ietf-poly1305",
+      "password": "C18xZzLLidINcA02DYVMgH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 07",
+      "server": "13.61.204.146",
+      "server_port": 443,
+      "uuid": "63c3eab5-4333-463c-aaff-e2b1dfbadad5",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws92-a1f3.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n"
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 06",
+      "tag": "🇸🇪 瑞典 (Sweden) 08",
       "server": "aws29-7363.ir-learn.com",
       "server_port": 443,
       "uuid": "83c0cc10-b3d8-4480-9800-4de3cdffa8fa",
@@ -78,28 +130,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 07",
-      "server": "ad3b88t.se5.h1clayd.shop",
-      "server_port": 443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ad3b88t.se5.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM",
-          "short_id": "72970fffa25bc747"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 08",
+      "tag": "🇸🇪 瑞典 (Sweden) 09",
       "server": "13.63.224.148",
       "server_port": 443,
       "uuid": "39934ef3-de9f-479f-870e-17a5bb1d6080",
@@ -121,49 +152,55 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 09",
-      "server": "aws11-9f19.ir-learn.com",
-      "server_port": 443,
-      "uuid": "59e7dd31-ef37-4f8c-a7cc-9467d83bbb11",
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 10 R60",
+      "server": "45.159.13.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "aws11-9f19.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=fis8zcra0fnu0urb8glrwyc3iy497t988kmwb88priskyc78jdoenk6vym2duk1e"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 10",
-      "server": "leviko-se0632.shopingggg.ir",
-      "server_port": 443,
-      "uuid": "63c3eab5-4333-463c-aaff-e2b1dfbadad5",
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 11 R60",
+      "server": "45.159.13.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "aws92-a1f3.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 12 R56",
+      "server": "62.93.166.169",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 13 R60",
+      "server": "45.159.13.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -172,15 +209,18 @@
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01 R60",
-        "🇸🇪 瑞典 (Sweden) 02",
-        "🇸🇪 瑞典 (Sweden) 03 R60",
-        "🇸🇪 瑞典 (Sweden) 04 R60",
-        "🇸🇪 瑞典 (Sweden) 05 R60",
+        "🇸🇪 瑞典 (Sweden) 02 R60",
+        "🇸🇪 瑞典 (Sweden) 03",
+        "🇸🇪 瑞典 (Sweden) 04 ⚠R",
+        "🇸🇪 瑞典 (Sweden) 05",
         "🇸🇪 瑞典 (Sweden) 06",
         "🇸🇪 瑞典 (Sweden) 07",
         "🇸🇪 瑞典 (Sweden) 08",
         "🇸🇪 瑞典 (Sweden) 09",
-        "🇸🇪 瑞典 (Sweden) 10"
+        "🇸🇪 瑞典 (Sweden) 10 R60",
+        "🇸🇪 瑞典 (Sweden) 11 R60",
+        "🇸🇪 瑞典 (Sweden) 12 R56",
+        "🇸🇪 瑞典 (Sweden) 13 R60"
       ]
     },
     {
@@ -188,15 +228,18 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01 R60",
-        "🇸🇪 瑞典 (Sweden) 02",
-        "🇸🇪 瑞典 (Sweden) 03 R60",
-        "🇸🇪 瑞典 (Sweden) 04 R60",
-        "🇸🇪 瑞典 (Sweden) 05 R60",
+        "🇸🇪 瑞典 (Sweden) 02 R60",
+        "🇸🇪 瑞典 (Sweden) 03",
+        "🇸🇪 瑞典 (Sweden) 04 ⚠R",
+        "🇸🇪 瑞典 (Sweden) 05",
         "🇸🇪 瑞典 (Sweden) 06",
         "🇸🇪 瑞典 (Sweden) 07",
         "🇸🇪 瑞典 (Sweden) 08",
         "🇸🇪 瑞典 (Sweden) 09",
-        "🇸🇪 瑞典 (Sweden) 10"
+        "🇸🇪 瑞典 (Sweden) 10 R60",
+        "🇸🇪 瑞典 (Sweden) 11 R60",
+        "🇸🇪 瑞典 (Sweden) 12 R56",
+        "🇸🇪 瑞典 (Sweden) 13 R60"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
