@@ -4,16 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 01",
-      "server": "168.110.215.172",
-      "server_port": 8443,
-      "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51",
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "54.37.131.126",
+      "server_port": 80,
+      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+      "security": "auto",
       "transport": {
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "168.110.215.172"
+          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
         }
       }
     },
@@ -22,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

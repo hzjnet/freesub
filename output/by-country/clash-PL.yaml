@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽)
-  server: 126.25.69.241
-  port: 2082
+- name: 🇵🇱 波兰 (Poland) 01
+  server: 54.37.131.126
+  port: 80
   udp: true
   type: vmess
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    path: /
     headers:
-      Host: www.bing.com
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽)
+  - 🇵🇱 波兰 (Poland) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽)
+  - 🇵🇱 波兰 (Poland) 01
 rules:
 - MATCH,PROXIES

@@ -5,35 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 R60
-  server: 151.244.213.36
+  server: 151.244.213.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 02 R60
-  server: 151.244.213.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 03 R60
   server: 151.244.213.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 04 R60
-  server: 151.244.213.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 05 R60
-  server: 151.244.213.34
+- name: 🇧🇷 巴西 (Brazil) 03 R60
+  server: 151.244.213.16
   port: 52014
   udp: true
   type: vless
@@ -45,77 +31,42 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇧🇷 巴西 (Brazil) 06 R60
-  server: 151.244.213.26
-  port: 1270
+- name: 🇧🇷 巴西 (Brazil) 04 R60
+  server: 151.244.213.45
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 07 R60
-  server: 151.244.213.51
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 08 R60
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 05 R60
   server: 151.244.213.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 09 R60
-  server: 151.244.213.33
-  port: 11371
+- name: 🇧🇷 巴西 (Brazil) 06 R60
+  server: 151.244.213.43
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 10 R60
-  server: 151.244.213.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 11 R60
-  server: 151.244.213.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 12
-  server: 103.14.27.77
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 (Brazil) 07 R60
+  server: 151.244.213.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 13 R60
-  server: 151.244.213.53
+- name: 🇧🇷 巴西 (Brazil) 08 R60
+  server: 151.244.213.17
   port: 1270
   udp: true
   type: vmess
@@ -125,7 +76,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 14 R60
+- name: 🇧🇷 巴西 (Brazil) 09 R60
   server: 151.244.213.35
   port: 1270
   udp: true
@@ -136,8 +87,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 15 R60
-  server: 151.244.213.24
+- name: 🇧🇷 巴西 (Brazil) 10
+  server: 134.65.224.86
+  port: 33000
+  udp: true
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: hy1.kipfel.dev
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 11 R60
+  server: 151.244.213.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 12 R60
+  server: 151.244.213.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 13 R60
+  server: 151.244.213.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 14 R60
+  server: 151.244.213.60
   port: 11371
   udp: true
   type: vmess
@@ -147,13 +131,51 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 16
-  server: 134.65.224.86
-  port: 33000
+- name: 🇧🇷 巴西 (Brazil) 15 R60
+  server: 151.244.213.25
+  port: 52014
   udp: true
-  type: hysteria2
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy1.kipfel.dev
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 (Brazil) 16 R60
+  server: 151.244.213.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 17 R60
+  server: 151.245.115.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 18 R60
+  server: 151.244.213.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -169,13 +191,15 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 07 R60
   - 🇧🇷 巴西 (Brazil) 08 R60
   - 🇧🇷 巴西 (Brazil) 09 R60
-  - 🇧🇷 巴西 (Brazil) 10 R60
+  - 🇧🇷 巴西 (Brazil) 10
   - 🇧🇷 巴西 (Brazil) 11 R60
-  - 🇧🇷 巴西 (Brazil) 12
+  - 🇧🇷 巴西 (Brazil) 12 R60
   - 🇧🇷 巴西 (Brazil) 13 R60
   - 🇧🇷 巴西 (Brazil) 14 R60
   - 🇧🇷 巴西 (Brazil) 15 R60
-  - 🇧🇷 巴西 (Brazil) 16
+  - 🇧🇷 巴西 (Brazil) 16 R60
+  - 🇧🇷 巴西 (Brazil) 17 R60
+  - 🇧🇷 巴西 (Brazil) 18 R60
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -190,12 +214,14 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 07 R60
   - 🇧🇷 巴西 (Brazil) 08 R60
   - 🇧🇷 巴西 (Brazil) 09 R60
-  - 🇧🇷 巴西 (Brazil) 10 R60
+  - 🇧🇷 巴西 (Brazil) 10
   - 🇧🇷 巴西 (Brazil) 11 R60
-  - 🇧🇷 巴西 (Brazil) 12
+  - 🇧🇷 巴西 (Brazil) 12 R60
   - 🇧🇷 巴西 (Brazil) 13 R60
   - 🇧🇷 巴西 (Brazil) 14 R60
   - 🇧🇷 巴西 (Brazil) 15 R60
-  - 🇧🇷 巴西 (Brazil) 16
+  - 🇧🇷 巴西 (Brazil) 16 R60
+  - 🇧🇷 巴西 (Brazil) 17 R60
+  - 🇧🇷 巴西 (Brazil) 18 R60
 rules:
 - MATCH,PROXIES

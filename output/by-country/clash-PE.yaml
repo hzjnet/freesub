@@ -11,25 +11,14 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇪 秘鲁 (Peru) 02 R60
-  server: 82.47.13.18
+- name: 🇵🇪 秘鲁 (Peru) 02 R46
+  server: 79.127.176.65
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇪 秘鲁 (Peru) 03 R60
-  server: 82.47.13.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇪 秘鲁 (Peru) 04 R60
   server: 82.47.13.17
   port: 1270
   udp: true
@@ -40,23 +29,43 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇪 秘鲁 (Peru) 04 R60
+  server: 82.47.13.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇪 秘鲁 (Peru) 05 R60
+  server: 82.47.13.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇪 秘鲁 (Peru) 01 R60
-  - 🇵🇪 秘鲁 (Peru) 02 R60
+  - 🇵🇪 秘鲁 (Peru) 02 R46
   - 🇵🇪 秘鲁 (Peru) 03 R60
   - 🇵🇪 秘鲁 (Peru) 04 R60
+  - 🇵🇪 秘鲁 (Peru) 05 R60
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇪 秘鲁 (Peru) 01 R60
-  - 🇵🇪 秘鲁 (Peru) 02 R60
+  - 🇵🇪 秘鲁 (Peru) 02 R46
   - 🇵🇪 秘鲁 (Peru) 03 R60
   - 🇵🇪 秘鲁 (Peru) 04 R60
+  - 🇵🇪 秘鲁 (Peru) 05 R60
 rules:
 - MATCH,PROXIES
