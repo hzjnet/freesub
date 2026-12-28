@@ -11,15 +11,21 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽)
-  server: 123.31.38.177
-  port: 19999
+- name: 🇯🇵 日本 (Japan) 02 (家宽)
+  server: 126.25.69.241
+  port: 2082
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: www.bing.com
 - name: 🇩🇪 德国 (Germany) 03 (家宽)
-  server: de2.lalibobi.online
+  server: 157.173.16.220
   port: 443
   udp: true
   type: vless
@@ -37,7 +43,7 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
+  - 🇯🇵 日本 (Japan) 02 (家宽)
   - 🇩🇪 德国 (Germany) 03 (家宽)
 - name: AUTO
   type: url-test
@@ -45,7 +51,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
+  - 🇯🇵 日本 (Japan) 02 (家宽)
   - 🇩🇪 德国 (Germany) 03 (家宽)
 rules:
 - MATCH,PROXIES

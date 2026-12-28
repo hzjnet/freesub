@@ -25,8 +25,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 03 R45
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,17 +36,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 04 R45
-  server: 82.110.49.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 05 R45
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -58,10 +47,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇭 泰国 (Thailand) 06 R45
-  server: 82.110.49.17
-  port: 1270
+  client-fingerprint: random
+- name: 🇹🇭 泰国 (Thailand) 05 R45
+  server: 82.110.49.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,7 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 07
+- name: 🇹🇭 泰国 (Thailand) 06
   server: 8.213.195.38
   port: 31674
   udp: true
@@ -81,7 +70,7 @@ proxies:
   network: ws
   ws-opts:
     path: /111
-- name: 🇹🇭 泰国 (Thailand) 08
+- name: 🇹🇭 泰国 (Thailand) 07
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -92,6 +81,17 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 08
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -102,7 +102,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 R45
   - 🇹🇭 泰国 (Thailand) 04 R45
   - 🇹🇭 泰国 (Thailand) 05 R45
-  - 🇹🇭 泰国 (Thailand) 06 R45
+  - 🇹🇭 泰国 (Thailand) 06
   - 🇹🇭 泰国 (Thailand) 07
   - 🇹🇭 泰国 (Thailand) 08
 - name: AUTO
@@ -115,7 +115,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 R45
   - 🇹🇭 泰国 (Thailand) 04 R45
   - 🇹🇭 泰国 (Thailand) 05 R45
-  - 🇹🇭 泰国 (Thailand) 06 R45
+  - 🇹🇭 泰国 (Thailand) 06
   - 🇹🇭 泰国 (Thailand) 07
   - 🇹🇭 泰国 (Thailand) 08
 rules:

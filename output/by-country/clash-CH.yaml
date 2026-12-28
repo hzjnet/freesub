@@ -4,15 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01
-  server: 79.127.184.83
+- name: 🇨🇭 瑞士 (Switzerland) 01 ⚠R
+  server: 23.166.88.89
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 02 R60
-  server: 178.94.213.18
+- name: 🇨🇭 瑞士 (Switzerland) 02 ⚠R
+  server: 186.190.215.171
   port: 19999
   udp: true
   type: ss
@@ -25,75 +25,56 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 R50
-  server: elenaaaa.mosikharast.abrdns.com
+- name: 🇨🇭 瑞士 (Switzerland) 04
+  server: 178.83.209.171
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 05 R48
-  server: 178.83.209.27
+- name: 🇨🇭 瑞士 (Switzerland) 05 R50
+  server: 178.83.209.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 06 R50
+- name: 🇨🇭 瑞士 (Switzerland) 06 R60
+  server: 178.94.213.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 07
+  server: 178.83.209.126
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 08 R50
   server: 178.83.209.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 07 ⚠R
-  server: 23.166.88.89
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 08 ⚠R
-  server: 186.190.215.171
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 09 R48
-  server: 178.83.209.105
-  port: 11371
+  server: 178.83.209.27
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 10 R48
-  server: 178.83.209.96
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 10 R50
+  server: 79.127.184.101
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 11 R48
-  server: 178.83.209.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 12 R50
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 11 R50
   server: 178.83.209.52
   port: 52014
   udp: true
@@ -106,80 +87,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 13
-  server: 178.83.209.123
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 14 R60
-  server: 178.94.213.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 15 R50
-  server: 178.83.209.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 16 R52
-  server: 45.90.59.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇨🇭 瑞士 (Switzerland) 17 R48
-  server: 178.83.209.150
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 18
-  server: 178.83.209.171
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 19
-  server: 178.83.226.244
-  port: 443
-  udp: true
-  type: vless
-  uuid: d4094257-3d0f-4fe1-a23d-a96113cfa96b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CajLL200YlPsWdKaBGavBf1ZEP57B8DtUxawQ5xMhl0
-    short-id: 076f4dae5c6b5a15
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 20 R60
+- name: 🇨🇭 瑞士 (Switzerland) 12 R60
   server: 178.94.213.8
   port: 1270
   udp: true
@@ -190,8 +98,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 21 R50
-  server: 178.83.209.141
+- name: 🇨🇭 瑞士 (Switzerland) 13 R48
+  server: 178.83.209.96
   port: 11371
   udp: true
   type: vmess
@@ -201,7 +109,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 22 R48
+- name: 🇨🇭 瑞士 (Switzerland) 14 R48
   server: 178.83.209.69
   port: 11371
   udp: true
@@ -212,8 +120,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 23 R48
-  server: 178.83.209.60
+- name: 🇨🇭 瑞士 (Switzerland) 15 R50
+  server: 178.83.209.141
   port: 11371
   udp: true
   type: vmess
@@ -223,7 +131,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 24 R60
+- name: 🇨🇭 瑞士 (Switzerland) 16 R48
+  server: 178.83.209.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 17 R67
+  server: 178.83.209.132
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 18 R60
   server: 178.94.213.15
   port: 11371
   udp: true
@@ -234,63 +164,73 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 19 R60
+  server: 178.94.213.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 20
+  server: 79.127.184.83
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 (Switzerland) 01
-  - 🇨🇭 瑞士 (Switzerland) 02 R60
+  - 🇨🇭 瑞士 (Switzerland) 01 ⚠R
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠R
   - 🇨🇭 瑞士 (Switzerland) 03 R60
-  - 🇨🇭 瑞士 (Switzerland) 04 R50
-  - 🇨🇭 瑞士 (Switzerland) 05 R48
-  - 🇨🇭 瑞士 (Switzerland) 06 R50
-  - 🇨🇭 瑞士 (Switzerland) 07 ⚠R
-  - 🇨🇭 瑞士 (Switzerland) 08 ⚠R
+  - 🇨🇭 瑞士 (Switzerland) 04
+  - 🇨🇭 瑞士 (Switzerland) 05 R50
+  - 🇨🇭 瑞士 (Switzerland) 06 R60
+  - 🇨🇭 瑞士 (Switzerland) 07
+  - 🇨🇭 瑞士 (Switzerland) 08 R50
   - 🇨🇭 瑞士 (Switzerland) 09 R48
-  - 🇨🇭 瑞士 (Switzerland) 10 R48
-  - 🇨🇭 瑞士 (Switzerland) 11 R48
-  - 🇨🇭 瑞士 (Switzerland) 12 R50
-  - 🇨🇭 瑞士 (Switzerland) 13
-  - 🇨🇭 瑞士 (Switzerland) 14 R60
+  - 🇨🇭 瑞士 (Switzerland) 10 R50
+  - 🇨🇭 瑞士 (Switzerland) 11 R50
+  - 🇨🇭 瑞士 (Switzerland) 12 R60
+  - 🇨🇭 瑞士 (Switzerland) 13 R48
+  - 🇨🇭 瑞士 (Switzerland) 14 R48
   - 🇨🇭 瑞士 (Switzerland) 15 R50
-  - 🇨🇭 瑞士 (Switzerland) 16 R52
-  - 🇨🇭 瑞士 (Switzerland) 17 R48
-  - 🇨🇭 瑞士 (Switzerland) 18
-  - 🇨🇭 瑞士 (Switzerland) 19
-  - 🇨🇭 瑞士 (Switzerland) 20 R60
-  - 🇨🇭 瑞士 (Switzerland) 21 R50
-  - 🇨🇭 瑞士 (Switzerland) 22 R48
-  - 🇨🇭 瑞士 (Switzerland) 23 R48
-  - 🇨🇭 瑞士 (Switzerland) 24 R60
+  - 🇨🇭 瑞士 (Switzerland) 16 R48
+  - 🇨🇭 瑞士 (Switzerland) 17 R67
+  - 🇨🇭 瑞士 (Switzerland) 18 R60
+  - 🇨🇭 瑞士 (Switzerland) 19 R60
+  - 🇨🇭 瑞士 (Switzerland) 20
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01
-  - 🇨🇭 瑞士 (Switzerland) 02 R60
+  - 🇨🇭 瑞士 (Switzerland) 01 ⚠R
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠R
   - 🇨🇭 瑞士 (Switzerland) 03 R60
-  - 🇨🇭 瑞士 (Switzerland) 04 R50
-  - 🇨🇭 瑞士 (Switzerland) 05 R48
-  - 🇨🇭 瑞士 (Switzerland) 06 R50
-  - 🇨🇭 瑞士 (Switzerland) 07 ⚠R
-  - 🇨🇭 瑞士 (Switzerland) 08 ⚠R
+  - 🇨🇭 瑞士 (Switzerland) 04
+  - 🇨🇭 瑞士 (Switzerland) 05 R50
+  - 🇨🇭 瑞士 (Switzerland) 06 R60
+  - 🇨🇭 瑞士 (Switzerland) 07
+  - 🇨🇭 瑞士 (Switzerland) 08 R50
   - 🇨🇭 瑞士 (Switzerland) 09 R48
-  - 🇨🇭 瑞士 (Switzerland) 10 R48
-  - 🇨🇭 瑞士 (Switzerland) 11 R48
-  - 🇨🇭 瑞士 (Switzerland) 12 R50
-  - 🇨🇭 瑞士 (Switzerland) 13
-  - 🇨🇭 瑞士 (Switzerland) 14 R60
+  - 🇨🇭 瑞士 (Switzerland) 10 R50
+  - 🇨🇭 瑞士 (Switzerland) 11 R50
+  - 🇨🇭 瑞士 (Switzerland) 12 R60
+  - 🇨🇭 瑞士 (Switzerland) 13 R48
+  - 🇨🇭 瑞士 (Switzerland) 14 R48
   - 🇨🇭 瑞士 (Switzerland) 15 R50
-  - 🇨🇭 瑞士 (Switzerland) 16 R52
-  - 🇨🇭 瑞士 (Switzerland) 17 R48
-  - 🇨🇭 瑞士 (Switzerland) 18
-  - 🇨🇭 瑞士 (Switzerland) 19
-  - 🇨🇭 瑞士 (Switzerland) 20 R60
-  - 🇨🇭 瑞士 (Switzerland) 21 R50
-  - 🇨🇭 瑞士 (Switzerland) 22 R48
-  - 🇨🇭 瑞士 (Switzerland) 23 R48
-  - 🇨🇭 瑞士 (Switzerland) 24 R60
+  - 🇨🇭 瑞士 (Switzerland) 16 R48
+  - 🇨🇭 瑞士 (Switzerland) 17 R67
+  - 🇨🇭 瑞士 (Switzerland) 18 R60
+  - 🇨🇭 瑞士 (Switzerland) 19 R60
+  - 🇨🇭 瑞士 (Switzerland) 20
 rules:
 - MATCH,PROXIES

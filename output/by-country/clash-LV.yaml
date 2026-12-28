@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01
-  server: 188.130.154.46.nip.io
-  port: 7341
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
-- name: 🇱🇻 拉脱维亚 (Latvia) 02
   server: 46.28.64.160
   port: 443
   udp: true
@@ -24,6 +17,13 @@ proxies:
     short-id: 532e18d89700dc9b
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 02
+  server: 188.130.154.46.nip.io
+  port: 7341
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
 proxy-groups:
 - name: PROXIES
   type: select
