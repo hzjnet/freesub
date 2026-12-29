@@ -4,34 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 01 R73",
-      "server": "84.75.165.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇳🇴 挪威 (Norway) 01 R66",
+      "server": "82.40.51.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 02 R60",
-      "server": "82.40.51.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 03",
+      "tag": "🇳🇴 挪威 (Norway) 02",
       "server": "84.75.165.26",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -44,7 +26,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 04",
+      "tag": "🇳🇴 挪威 (Norway) 03",
       "server": "84.75.165.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -57,8 +39,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 05 R60",
-      "server": "82.40.51.15",
+      "tag": "🇳🇴 挪威 (Norway) 04 ⚠R",
+      "server": "84.75.165.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -73,22 +55,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 R73",
-        "🇳🇴 挪威 (Norway) 02 R60",
+        "🇳🇴 挪威 (Norway) 01 R66",
+        "🇳🇴 挪威 (Norway) 02",
         "🇳🇴 挪威 (Norway) 03",
-        "🇳🇴 挪威 (Norway) 04",
-        "🇳🇴 挪威 (Norway) 05 R60"
+        "🇳🇴 挪威 (Norway) 04 ⚠R"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 R73",
-        "🇳🇴 挪威 (Norway) 02 R60",
+        "🇳🇴 挪威 (Norway) 01 R66",
+        "🇳🇴 挪威 (Norway) 02",
         "🇳🇴 挪威 (Norway) 03",
-        "🇳🇴 挪威 (Norway) 04",
-        "🇳🇴 挪威 (Norway) 05 R60"
+        "🇳🇴 挪威 (Norway) 04 ⚠R"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

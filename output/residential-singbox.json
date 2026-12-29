@@ -4,32 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽)",
-      "server": "87.82.61.108",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 02 (家宽)",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 03 (家宽)",
-      "server": "157.173.16.220",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽)",
+      "server": "de2.lalibobi.online",
       "server_port": 443,
       "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
       "flow": "xtls-rprx-vision",
@@ -48,22 +25,72 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽)",
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 03 (家宽)",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 05 (家宽)",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (家宽)",
-        "🇯🇵 日本 (Japan) 02 (家宽)",
-        "🇩🇪 德国 (Germany) 03 (家宽)"
+        "🇩🇪 德国 (Germany) 01 (家宽)",
+        "🇬🇧 英国 (United Kingdom) 02 (家宽)",
+        "🇯🇵 日本 (Japan) 03 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+        "🇻🇳 越南 (Vietnam) 05 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (家宽)",
-        "🇯🇵 日本 (Japan) 02 (家宽)",
-        "🇩🇪 德国 (Germany) 03 (家宽)"
+        "🇩🇪 德国 (Germany) 01 (家宽)",
+        "🇬🇧 英国 (United Kingdom) 02 (家宽)",
+        "🇯🇵 日本 (Japan) 03 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+        "🇻🇳 越南 (Vietnam) 05 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

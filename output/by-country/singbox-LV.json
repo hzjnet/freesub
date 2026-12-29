@@ -25,12 +25,25 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02",
-      "server": "188.130.154.46.nip.io",
-      "server_port": 7341,
-      "method": "chacha20-ietf-poly1305",
-      "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_"
+      "server": "213.110.70.181",
+      "server_port": 443,
+      "uuid": "a43d2226-c682-4bd5-a23b-45af981ee9d4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ",
+          "short_id": "3f5079f57e81ab41"
+        }
+      }
     },
     {
       "type": "selector",
