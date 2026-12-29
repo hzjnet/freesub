@@ -5,33 +5,17 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 01 R50",
-      "server": "95.177.87.58",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 02",
-      "server": "31.77.117.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 03 R66",
-      "server": "31.77.117.9",
+      "tag": "🇦🇹 奥地利 (Austria) 01",
+      "server": "82.110.60.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 04",
-      "server": "82.110.60.33",
-      "server_port": 11371,
+      "tag": "🇦🇹 奥地利 (Austria) 02",
+      "server": "31.77.117.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -42,9 +26,43 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 05 R50",
+      "tag": "🇦🇹 奥地利 (Austria) 03",
+      "server": "82.110.60.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 04 R50",
       "server": "95.177.87.58",
       "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 05",
+      "server": "31.77.117.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 06",
+      "server": "82.110.60.33",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -58,22 +76,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 奥地利 (Austria) 01 R50",
+        "🇦🇹 奥地利 (Austria) 01",
         "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03 R66",
-        "🇦🇹 奥地利 (Austria) 04",
-        "🇦🇹 奥地利 (Austria) 05 R50"
+        "🇦🇹 奥地利 (Austria) 03",
+        "🇦🇹 奥地利 (Austria) 04 R50",
+        "🇦🇹 奥地利 (Austria) 05",
+        "🇦🇹 奥地利 (Austria) 06"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 奥地利 (Austria) 01 R50",
+        "🇦🇹 奥地利 (Austria) 01",
         "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03 R66",
-        "🇦🇹 奥地利 (Austria) 04",
-        "🇦🇹 奥地利 (Austria) 05 R50"
+        "🇦🇹 奥地利 (Austria) 03",
+        "🇦🇹 奥地利 (Austria) 04 R50",
+        "🇦🇹 奥地利 (Austria) 05",
+        "🇦🇹 奥地利 (Austria) 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

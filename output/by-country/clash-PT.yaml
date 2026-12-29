@@ -17,30 +17,30 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇵🇹 葡萄牙 (Portugal) 02 R47
-  server: 85.234.66.107
-  port: 443
+- name: 🇵🇹 葡萄牙 (Portugal) 02 R66
+  server: 185.222.203.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: app.mdmmedia.net
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇹 葡萄牙 (Portugal) 01
-  - 🇵🇹 葡萄牙 (Portugal) 02 R47
+  - 🇵🇹 葡萄牙 (Portugal) 02 R66
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇹 葡萄牙 (Portugal) 01
-  - 🇵🇹 葡萄牙 (Portugal) 02 R47
+  - 🇵🇹 葡萄牙 (Portugal) 02 R66
 rules:
 - MATCH,PROXIES
