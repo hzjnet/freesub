@@ -11,27 +11,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 02 (家宽)
-  server: de2.lalibobi.online
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽)
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 04 (家宽)
+- name: 🇯🇵 日本 (Japan) 02 (家宽)
   server: 126.25.69.241
   port: 2082
   udp: true
@@ -44,23 +24,73 @@ proxies:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
       Host: www.bing.com
+- name: 🇩🇪 德国 (Germany) 03 (家宽)
+  server: 157.173.18.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  server: 103.225.22.54
+  port: 56780
+  udp: true
+  type: vmess
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇻🇳 越南 (Vietnam) 05 (家宽)
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽)
+  server: 42.200.230.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇩🇪 德国 (Germany) 02 (家宽)
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
-  - 🇯🇵 日本 (Japan) 04 (家宽)
+  - 🇯🇵 日本 (Japan) 02 (家宽)
+  - 🇩🇪 德国 (Germany) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  - 🇻🇳 越南 (Vietnam) 05 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇩🇪 德国 (Germany) 02 (家宽)
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
-  - 🇯🇵 日本 (Japan) 04 (家宽)
+  - 🇯🇵 日本 (Japan) 02 (家宽)
+  - 🇩🇪 德国 (Germany) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  - 🇻🇳 越南 (Vietnam) 05 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽)
 rules:
 - MATCH,PROXIES

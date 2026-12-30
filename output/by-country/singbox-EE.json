@@ -5,23 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 01",
-      "server": "107.181.139.171",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01",
+      "server": "2.27.243.120",
       "server_port": 443,
-      "uuid": "78ea4c6f-83ea-4140-889f-5e37287c8325",
-      "flow": "xtls-rprx-vision",
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "bYWQEASj7rrUvsNWYzY_J50yc1RaafLYKKHHK8rhJy4",
-          "short_id": "11b0a75d9423e3c6"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
       }
     },
     {
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇳 印度 (India) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇳 印度 (India) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
