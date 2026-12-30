@@ -5,30 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 R50",
-      "server": "172.66.157.141",
-      "server_port": 2083,
-      "uuid": "d21d1bf2-206a-41c6-a40c-49bdd1f6f3be",
-      "tls": {
-        "enabled": true,
-        "server_name": "net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/c216a10ece89acba",
-        "headers": {
-          "Host": "net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -52,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 R50",
-        "🇷🇺 俄罗斯 (Russia) 02"
+        "🇷🇺 俄罗斯 (Russia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 R50",
-        "🇷🇺 俄罗斯 (Russia) 02"
+        "🇷🇺 俄罗斯 (Russia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
