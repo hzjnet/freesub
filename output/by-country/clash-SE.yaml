@@ -4,48 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01 R66
-  server: 45.159.13.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 02
-  server: 136.148.172.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: 64f59576-d568-4ef5-a041-83aad7f48f99
-  tls: true
-  reality-opts:
-    public-key: vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI
-    short-id: 2dbcb3b09d06e9fc
-  servername: a17658g.se5.h1clayd.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 85238ecc0656
-- name: 🇸🇪 瑞典 (Sweden) 03 R66
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 04
-  server: 185.229.221.61
-  port: 443
-  udp: true
-  type: vless
-  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
-  flow: xtls-rprx-vision
-  tls: true
-  servername: app.mediarice.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 05
-  server: sw3.abyssguard.online
+- name: 🇸🇪 瑞典 (Sweden) 01
+  server: 144.31.235.60
   port: 8443
   udp: true
   type: vless
@@ -55,7 +15,25 @@ proxies:
   servername: sw3.abyssguard.online
   skip-cert-verify: false
   client-fingerprint: qq
-- name: 🇸🇪 瑞典 (Sweden) 06 R66
+- name: 🇸🇪 瑞典 (Sweden) 02 R66
+  server: 45.159.13.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 03 R66
+  server: 45.159.13.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 R66
   server: 45.159.13.6
   port: 11371
   udp: true
@@ -66,7 +44,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07
+- name: 🇸🇪 瑞典 (Sweden) 05
   server: 13.61.204.146
   port: 443
   udp: true
@@ -80,19 +58,21 @@ proxies:
     path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
     headers:
       Host: aws92-a1f3.ir-learn.com
-- name: 🇸🇪 瑞典 (Sweden) 08 R66
-  server: 45.159.13.17
-  port: 1270
+- name: 🇸🇪 瑞典 (Sweden) 06
+  server: 82.41.162.192
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 09
-  server: aws20-a6b4.ir-learn.com
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 07
+  server: 13.63.224.148
   port: 443
   udp: true
   type: vless
@@ -109,28 +89,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01 R66
-  - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 01
+  - 🇸🇪 瑞典 (Sweden) 02 R66
   - 🇸🇪 瑞典 (Sweden) 03 R66
-  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 04 R66
   - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06 R66
+  - 🇸🇪 瑞典 (Sweden) 06
   - 🇸🇪 瑞典 (Sweden) 07
-  - 🇸🇪 瑞典 (Sweden) 08 R66
-  - 🇸🇪 瑞典 (Sweden) 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01 R66
-  - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 01
+  - 🇸🇪 瑞典 (Sweden) 02 R66
   - 🇸🇪 瑞典 (Sweden) 03 R66
-  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 04 R66
   - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06 R66
+  - 🇸🇪 瑞典 (Sweden) 06
   - 🇸🇪 瑞典 (Sweden) 07
-  - 🇸🇪 瑞典 (Sweden) 08 R66
-  - 🇸🇪 瑞典 (Sweden) 09
 rules:
 - MATCH,PROXIES

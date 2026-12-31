@@ -5,48 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 R66
-  server: 151.244.213.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 02 R66
-  server: 151.244.213.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 03 R66
-  server: 151.244.213.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 04 R66
-  server: 151.244.213.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 05 R66
-  server: 151.244.213.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 06 R66
   server: 151.244.213.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 02 R66
+  server: 151.244.213.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 03 R66
+  server: 151.244.213.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 04 R66
+  server: 151.244.213.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 05 R66
+  server: 151.244.213.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 06 R66
+  server: 151.244.213.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 07 R66
+  server: 151.244.213.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 08 R66
   server: 151.243.137.69
   port: 443
   udp: true
@@ -59,53 +70,7 @@ proxies:
     short-id: 6e2db02bd362b772
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇧🇷 巴西 (Brazil) 08 R66
-  server: 151.244.213.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 09 R66
-  server: 151.244.213.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 10 R66
-  server: 151.244.213.42
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 11 R45
-  server: 140.99.164.184
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0a769f28-2789-49bf-97ce-e7d6bb736577
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8
-    short-id: d99d912db48510d1
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇧🇷 巴西 (Brazil) 12 R66
   server: 151.244.213.6
   port: 11371
   udp: true
@@ -116,19 +81,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 13 R66
-  server: 151.244.213.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 14 R66
-  server: 151.244.213.26
+- name: 🇧🇷 巴西 (Brazil) 10 R66
+  server: 151.245.115.8
   port: 1270
   udp: true
   type: vmess
@@ -138,7 +92,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 15 R66
+- name: 🇧🇷 巴西 (Brazil) 11 R66
+  server: 151.244.213.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 12 R66
   server: 151.244.213.51
   port: 11371
   udp: true
@@ -149,8 +114,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 16 R66
-  server: 151.244.213.35
+- name: 🇧🇷 巴西 (Brazil) 13 R66
+  server: 151.244.213.44
   port: 1270
   udp: true
   type: vmess
@@ -160,9 +125,53 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 17 R66
-  server: 151.244.213.15
+- name: 🇧🇷 巴西 (Brazil) 14 R66
+  server: 151.244.213.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 15 R66
+  server: 151.244.213.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 16 R66
+  server: 151.244.213.60
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 17 R66
+  server: 151.244.213.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 18 R66
+  server: 151.244.213.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -186,13 +195,14 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 08 R66
   - 🇧🇷 巴西 (Brazil) 09 R66
   - 🇧🇷 巴西 (Brazil) 10 R66
-  - 🇧🇷 巴西 (Brazil) 11 R45
+  - 🇧🇷 巴西 (Brazil) 11 R66
   - 🇧🇷 巴西 (Brazil) 12 R66
   - 🇧🇷 巴西 (Brazil) 13 R66
   - 🇧🇷 巴西 (Brazil) 14 R66
   - 🇧🇷 巴西 (Brazil) 15 R66
   - 🇧🇷 巴西 (Brazil) 16 R66
   - 🇧🇷 巴西 (Brazil) 17 R66
+  - 🇧🇷 巴西 (Brazil) 18 R66
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -208,12 +218,13 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 08 R66
   - 🇧🇷 巴西 (Brazil) 09 R66
   - 🇧🇷 巴西 (Brazil) 10 R66
-  - 🇧🇷 巴西 (Brazil) 11 R45
+  - 🇧🇷 巴西 (Brazil) 11 R66
   - 🇧🇷 巴西 (Brazil) 12 R66
   - 🇧🇷 巴西 (Brazil) 13 R66
   - 🇧🇷 巴西 (Brazil) 14 R66
   - 🇧🇷 巴西 (Brazil) 15 R66
   - 🇧🇷 巴西 (Brazil) 16 R66
   - 🇧🇷 巴西 (Brazil) 17 R66
+  - 🇧🇷 巴西 (Brazil) 18 R66
 rules:
 - MATCH,PROXIES
