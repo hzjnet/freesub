@@ -4,13 +4,17 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 R66
-  server: 82.40.51.18
-  port: 19999
+- name: 🇳🇴 挪威 (Norway) 01 ⚠R
+  server: 84.75.165.6
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 02
   server: 84.75.165.25
   port: 52014
@@ -24,8 +28,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇴 挪威 (Norway) 03
-  server: 84.75.165.24
+- name: 🇳🇴 挪威 (Norway) 03 R66
+  server: 82.40.51.15
   port: 11371
   udp: true
   type: vmess
@@ -35,18 +39,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 04 ⚠R
-  server: 84.75.165.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 05
+- name: 🇳🇴 挪威 (Norway) 04
   server: 84.75.165.26
   port: 1270
   udp: true
@@ -62,20 +55,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 R66
+  - 🇳🇴 挪威 (Norway) 01 ⚠R
   - 🇳🇴 挪威 (Norway) 02
-  - 🇳🇴 挪威 (Norway) 03
-  - 🇳🇴 挪威 (Norway) 04 ⚠R
-  - 🇳🇴 挪威 (Norway) 05
+  - 🇳🇴 挪威 (Norway) 03 R66
+  - 🇳🇴 挪威 (Norway) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 R66
+  - 🇳🇴 挪威 (Norway) 01 ⚠R
   - 🇳🇴 挪威 (Norway) 02
-  - 🇳🇴 挪威 (Norway) 03
-  - 🇳🇴 挪威 (Norway) 04 ⚠R
-  - 🇳🇴 挪威 (Norway) 05
+  - 🇳🇴 挪威 (Norway) 03 R66
+  - 🇳🇴 挪威 (Norway) 04
 rules:
 - MATCH,PROXIES

@@ -4,24 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 (家宽)
-  server: 123.31.38.177
-  port: 19999
+- name: 🇮🇩 印尼 (Indonesia) 01
+  server: 172.235.244.154
+  port: 2443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇮🇩 印尼 (Indonesia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇮🇩 印尼 (Indonesia) 01
 rules:
 - MATCH,PROXIES

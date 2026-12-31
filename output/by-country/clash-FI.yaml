@@ -18,7 +18,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02
-  server: 144.31.150.19
+  server: fi-outgress.cdn.msemse.ru
   port: 443
   udp: true
   type: vless
@@ -29,24 +29,7 @@ proxies:
     public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iDtGSHvG2ia2paEC61rQrSjnKW9ac5-j
-- name: 🇫🇮 芬兰 (Finland) 04
-  server: s.vnexjet.ir
-  port: 9443
-  udp: true
-  type: vless
-  uuid: VnexVpn
-  tls: true
-  servername: s.vnexjet.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,8 +37,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
-  - 🇫🇮 芬兰 (Finland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,7 +44,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
-  - 🇫🇮 芬兰 (Finland) 04
 rules:
 - MATCH,PROXIES

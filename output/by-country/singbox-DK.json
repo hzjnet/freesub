@@ -5,17 +5,15 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-      "server": "103.225.22.54",
-      "server_port": 56780,
-      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "tag": "🇩🇰 丹麦 (Denmark) 01 R66",
+      "server": "31.77.118.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -23,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽)"
+        "🇩🇰 丹麦 (Denmark) 01 R66"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽)"
+        "🇩🇰 丹麦 (Denmark) 01 R66"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
