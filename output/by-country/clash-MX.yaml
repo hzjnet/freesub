@@ -12,13 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇽 墨西哥 (Mexico) 02 R50
-  server: 151.242.20.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 03 R50
   server: 151.242.20.7
   port: 52014
   udp: true
@@ -31,30 +24,43 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇲🇽 墨西哥 (Mexico) 03 R66
+  server: 151.242.20.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇲🇽 墨西哥 (Mexico) 04
-  server: 151.242.20.17
-  port: 1270
+  server: 151.242.20.16
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 05 R50
-  server: 151.242.20.6
-  port: 11371
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇲🇽 墨西哥 (Mexico) 05
+  server: platform103.golnamakcert.top
+  port: 80
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 06 R66
-  server: 151.242.20.24
+  type: vless
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  network: ws
+  ws-opts:
+    path: /platform103
+- name: 🇲🇽 墨西哥 (Mexico) 06
+  server: 151.242.20.15
   port: 11371
   udp: true
   type: vmess
@@ -82,20 +88,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 09
-  server: 151.242.20.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇲🇽 墨西哥 (Mexico) 10 R66
+- name: 🇲🇽 墨西哥 (Mexico) 09 R66
   server: 151.242.20.26
   port: 1270
   udp: true
@@ -106,8 +99,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 11
-  server: 151.242.20.15
+- name: 🇲🇽 墨西哥 (Mexico) 10 R50
+  server: 151.242.20.6
   port: 11371
   udp: true
   type: vmess
@@ -117,19 +110,24 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 12 R66
-  server: 151.242.20.25
-  port: 52014
+- name: 🇲🇽 墨西哥 (Mexico) 11 R66
+  server: 151.242.20.24
+  port: 11371
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 12 R50
+  server: 151.242.20.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -137,16 +135,16 @@ proxy-groups:
   - AUTO
   - 🇲🇽 墨西哥 (Mexico) 01
   - 🇲🇽 墨西哥 (Mexico) 02 R50
-  - 🇲🇽 墨西哥 (Mexico) 03 R50
+  - 🇲🇽 墨西哥 (Mexico) 03 R66
   - 🇲🇽 墨西哥 (Mexico) 04
-  - 🇲🇽 墨西哥 (Mexico) 05 R50
-  - 🇲🇽 墨西哥 (Mexico) 06 R66
+  - 🇲🇽 墨西哥 (Mexico) 05
+  - 🇲🇽 墨西哥 (Mexico) 06
   - 🇲🇽 墨西哥 (Mexico) 07 R50
   - 🇲🇽 墨西哥 (Mexico) 08 R66
-  - 🇲🇽 墨西哥 (Mexico) 09
-  - 🇲🇽 墨西哥 (Mexico) 10 R66
-  - 🇲🇽 墨西哥 (Mexico) 11
-  - 🇲🇽 墨西哥 (Mexico) 12 R66
+  - 🇲🇽 墨西哥 (Mexico) 09 R66
+  - 🇲🇽 墨西哥 (Mexico) 10 R50
+  - 🇲🇽 墨西哥 (Mexico) 11 R66
+  - 🇲🇽 墨西哥 (Mexico) 12 R50
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -154,15 +152,15 @@ proxy-groups:
   proxies:
   - 🇲🇽 墨西哥 (Mexico) 01
   - 🇲🇽 墨西哥 (Mexico) 02 R50
-  - 🇲🇽 墨西哥 (Mexico) 03 R50
+  - 🇲🇽 墨西哥 (Mexico) 03 R66
   - 🇲🇽 墨西哥 (Mexico) 04
-  - 🇲🇽 墨西哥 (Mexico) 05 R50
-  - 🇲🇽 墨西哥 (Mexico) 06 R66
+  - 🇲🇽 墨西哥 (Mexico) 05
+  - 🇲🇽 墨西哥 (Mexico) 06
   - 🇲🇽 墨西哥 (Mexico) 07 R50
   - 🇲🇽 墨西哥 (Mexico) 08 R66
-  - 🇲🇽 墨西哥 (Mexico) 09
-  - 🇲🇽 墨西哥 (Mexico) 10 R66
-  - 🇲🇽 墨西哥 (Mexico) 11
-  - 🇲🇽 墨西哥 (Mexico) 12 R66
+  - 🇲🇽 墨西哥 (Mexico) 09 R66
+  - 🇲🇽 墨西哥 (Mexico) 10 R50
+  - 🇲🇽 墨西哥 (Mexico) 11 R66
+  - 🇲🇽 墨西哥 (Mexico) 12 R50
 rules:
 - MATCH,PROXIES

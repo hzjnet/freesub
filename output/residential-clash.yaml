@@ -12,25 +12,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  server: 103.225.22.54
-  port: 56780
+  server: 209.9.201.184
+  port: 443
   udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽)
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
 rules:
 - MATCH,PROXIES

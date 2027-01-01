@@ -4,24 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 (家宽)
-  server: 123.31.38.177
-  port: 19999
+- name: 🇦🇲 亚美尼亚 (Armenia) 01
+  server: 13.143.171.36
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: trojan
+  password: hgjkkjk66-vpnjantit.com
+  sni: be1.vpnjantit.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇦🇲 亚美尼亚 (Armenia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇦🇲 亚美尼亚 (Armenia) 01
 rules:
 - MATCH,PROXIES

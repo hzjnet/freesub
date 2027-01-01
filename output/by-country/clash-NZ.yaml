@@ -4,15 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇿 新西兰 (New Zealand) 01 R66
-  server: 151.241.36.9
-  port: 19999
+- name: 🇳🇿 新西兰 (New Zealand) 01
+  server: 177.202.94.2
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.1.1.1
+  client-fingerprint: chrome
 - name: 🇳🇿 新西兰 (New Zealand) 02 R66
-  server: 151.241.36.18
+  server: 151.241.36.9
   port: 19999
   udp: true
   type: ss
@@ -34,7 +39,7 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇿 新西兰 (New Zealand) 01 R66
+  - 🇳🇿 新西兰 (New Zealand) 01
   - 🇳🇿 新西兰 (New Zealand) 02 R66
   - 🇳🇿 新西兰 (New Zealand) 03 R66
 - name: AUTO
@@ -42,7 +47,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇿 新西兰 (New Zealand) 01 R66
+  - 🇳🇿 新西兰 (New Zealand) 01
   - 🇳🇿 新西兰 (New Zealand) 02 R66
   - 🇳🇿 新西兰 (New Zealand) 03 R66
 rules:

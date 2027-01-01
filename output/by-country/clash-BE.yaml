@@ -4,106 +4,55 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇪 比利时 (Belgium) 01 R60
-  server: 82.152.192.242
+- name: 🇧🇪 比利时 (Belgium) 01
+  server: 82.152.192.234
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 02
-  server: 82.152.192.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 03
-  server: 82.152.192.53
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 04 R50
-  server: 82.152.192.154
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 05
-  server: 82.152.192.87
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 06
-  server: 82.152.192.60
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 07
-  server: 82.152.192.39
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 08
-  server: 82.152.192.103
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 09 R52
-  server: 82.152.192.218
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 10 ⚠R
-  server: 82.152.192.194
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 11
   server: 82.152.192.95
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 12
-  server: 82.152.192.50
-  port: 11371
+- name: 🇧🇪 比利时 (Belgium) 03 R52
+  server: 82.152.192.218
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 13
-  server: 82.152.192.6
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 04
+  server: 94.126.225.119
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 3e5a3850-35d1-4e6d-9028-33a65af4903b
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 14
+  reality-opts:
+    public-key: 0UU8Ko7mNFGspv-PWgpn5I4NUmKP81TJLJJDcUn_iCY
+    short-id: 0158b5b2be800c56
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇧🇪 比利时 (Belgium) 05
+  server: 82.152.192.111
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 06 R50
+  server: 82.152.192.154
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 07
   server: 82.152.192.7
   port: 52014
   udp: true
@@ -116,7 +65,47 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇧🇪 比利时 (Belgium) 15
+- name: 🇧🇪 比利时 (Belgium) 08
+  server: 82.152.192.103
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 09 R50
+  server: 82.152.192.201
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 10
+  server: 82.152.192.79
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 11
+  server: 82.152.192.110
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 12
   server: 82.152.192.52
   port: 1270
   udp: true
@@ -127,13 +116,42 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 16
+- name: 🇧🇪 比利时 (Belgium) 13
+  server: 82.152.192.87
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 14
   server: 82.152.192.32
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 15 ⚠R
+  server: 82.152.192.191
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 16 R52
+  server: 82.152.192.217
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 17 R43
   server: 82.152.192.207
   port: 11371
@@ -145,16 +163,16 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 18
-  server: 82.152.192.111
+- name: 🇧🇪 比利时 (Belgium) 18 R60
+  server: 82.152.192.242
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 19
-  server: 82.152.192.108
-  port: 11371
+  server: 82.152.192.118
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -163,25 +181,47 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 20 ⚠R
-  server: 82.152.192.191
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 21
-  server: 82.152.192.234
+- name: 🇧🇪 比利时 (Belgium) 20
+  server: 82.152.192.60
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 22
+- name: 🇧🇪 比利时 (Belgium) 21
+  server: 82.152.192.50
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 22 R50
+  server: 82.152.192.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 23
+  server: 82.152.192.21
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 24
   server: 82.152.192.94
   port: 1270
   udp: true
@@ -192,30 +232,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 23 R52
-  server: 82.152.192.217
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 24
-  server: 82.152.192.79
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 25
-  server: 82.152.192.77
+  server: 82.152.192.53
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 26
+  server: 82.152.192.231
   port: 11371
   udp: true
   type: vmess
@@ -225,30 +250,26 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 26
-  server: 82.152.192.66
-  port: 1270
+- name: 🇧🇪 比利时 (Belgium) 27
+  server: 82.152.192.39
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 27 R50
-  server: 82.152.192.201
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 28
-  server: 82.152.192.45
+  server: 82.152.192.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 29
+  server: 82.152.192.233
   port: 1270
   udp: true
   type: vmess
@@ -258,7 +279,43 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 29 R50
+- name: 🇧🇪 比利时 (Belgium) 30
+  server: 82.152.192.43
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 31 ⚠R
+  server: 82.152.192.194
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 32
+  server: 82.152.192.92
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 33
+  server: 82.152.192.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 34 R50
   server: 82.152.192.151
   port: 11371
   udp: true
@@ -269,8 +326,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 30
-  server: 82.152.192.110
+- name: 🇧🇪 比利时 (Belgium) 35
+  server: 82.152.192.66
   port: 1270
   udp: true
   type: vmess
@@ -285,70 +342,80 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇪 比利时 (Belgium) 01 R60
+  - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
-  - 🇧🇪 比利时 (Belgium) 03
-  - 🇧🇪 比利时 (Belgium) 04 R50
+  - 🇧🇪 比利时 (Belgium) 03 R52
+  - 🇧🇪 比利时 (Belgium) 04
   - 🇧🇪 比利时 (Belgium) 05
-  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 06 R50
   - 🇧🇪 比利时 (Belgium) 07
   - 🇧🇪 比利时 (Belgium) 08
-  - 🇧🇪 比利时 (Belgium) 09 R52
-  - 🇧🇪 比利时 (Belgium) 10 ⚠R
+  - 🇧🇪 比利时 (Belgium) 09 R50
+  - 🇧🇪 比利时 (Belgium) 10
   - 🇧🇪 比利时 (Belgium) 11
   - 🇧🇪 比利时 (Belgium) 12
   - 🇧🇪 比利时 (Belgium) 13
   - 🇧🇪 比利时 (Belgium) 14
-  - 🇧🇪 比利时 (Belgium) 15
-  - 🇧🇪 比利时 (Belgium) 16
+  - 🇧🇪 比利时 (Belgium) 15 ⚠R
+  - 🇧🇪 比利时 (Belgium) 16 R52
   - 🇧🇪 比利时 (Belgium) 17 R43
-  - 🇧🇪 比利时 (Belgium) 18
+  - 🇧🇪 比利时 (Belgium) 18 R60
   - 🇧🇪 比利时 (Belgium) 19
-  - 🇧🇪 比利时 (Belgium) 20 ⚠R
+  - 🇧🇪 比利时 (Belgium) 20
   - 🇧🇪 比利时 (Belgium) 21
-  - 🇧🇪 比利时 (Belgium) 22
-  - 🇧🇪 比利时 (Belgium) 23 R52
+  - 🇧🇪 比利时 (Belgium) 22 R50
+  - 🇧🇪 比利时 (Belgium) 23
   - 🇧🇪 比利时 (Belgium) 24
   - 🇧🇪 比利时 (Belgium) 25
   - 🇧🇪 比利时 (Belgium) 26
-  - 🇧🇪 比利时 (Belgium) 27 R50
+  - 🇧🇪 比利时 (Belgium) 27
   - 🇧🇪 比利时 (Belgium) 28
-  - 🇧🇪 比利时 (Belgium) 29 R50
+  - 🇧🇪 比利时 (Belgium) 29
   - 🇧🇪 比利时 (Belgium) 30
+  - 🇧🇪 比利时 (Belgium) 31 ⚠R
+  - 🇧🇪 比利时 (Belgium) 32
+  - 🇧🇪 比利时 (Belgium) 33
+  - 🇧🇪 比利时 (Belgium) 34 R50
+  - 🇧🇪 比利时 (Belgium) 35
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇪 比利时 (Belgium) 01 R60
+  - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
-  - 🇧🇪 比利时 (Belgium) 03
-  - 🇧🇪 比利时 (Belgium) 04 R50
+  - 🇧🇪 比利时 (Belgium) 03 R52
+  - 🇧🇪 比利时 (Belgium) 04
   - 🇧🇪 比利时 (Belgium) 05
-  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 06 R50
   - 🇧🇪 比利时 (Belgium) 07
   - 🇧🇪 比利时 (Belgium) 08
-  - 🇧🇪 比利时 (Belgium) 09 R52
-  - 🇧🇪 比利时 (Belgium) 10 ⚠R
+  - 🇧🇪 比利时 (Belgium) 09 R50
+  - 🇧🇪 比利时 (Belgium) 10
   - 🇧🇪 比利时 (Belgium) 11
   - 🇧🇪 比利时 (Belgium) 12
   - 🇧🇪 比利时 (Belgium) 13
   - 🇧🇪 比利时 (Belgium) 14
-  - 🇧🇪 比利时 (Belgium) 15
-  - 🇧🇪 比利时 (Belgium) 16
+  - 🇧🇪 比利时 (Belgium) 15 ⚠R
+  - 🇧🇪 比利时 (Belgium) 16 R52
   - 🇧🇪 比利时 (Belgium) 17 R43
-  - 🇧🇪 比利时 (Belgium) 18
+  - 🇧🇪 比利时 (Belgium) 18 R60
   - 🇧🇪 比利时 (Belgium) 19
-  - 🇧🇪 比利时 (Belgium) 20 ⚠R
+  - 🇧🇪 比利时 (Belgium) 20
   - 🇧🇪 比利时 (Belgium) 21
-  - 🇧🇪 比利时 (Belgium) 22
-  - 🇧🇪 比利时 (Belgium) 23 R52
+  - 🇧🇪 比利时 (Belgium) 22 R50
+  - 🇧🇪 比利时 (Belgium) 23
   - 🇧🇪 比利时 (Belgium) 24
   - 🇧🇪 比利时 (Belgium) 25
   - 🇧🇪 比利时 (Belgium) 26
-  - 🇧🇪 比利时 (Belgium) 27 R50
+  - 🇧🇪 比利时 (Belgium) 27
   - 🇧🇪 比利时 (Belgium) 28
-  - 🇧🇪 比利时 (Belgium) 29 R50
+  - 🇧🇪 比利时 (Belgium) 29
   - 🇧🇪 比利时 (Belgium) 30
+  - 🇧🇪 比利时 (Belgium) 31 ⚠R
+  - 🇧🇪 比利时 (Belgium) 32
+  - 🇧🇪 比利时 (Belgium) 33
+  - 🇧🇪 比利时 (Belgium) 34 R50
+  - 🇧🇪 比利时 (Belgium) 35
 rules:
 - MATCH,PROXIES
