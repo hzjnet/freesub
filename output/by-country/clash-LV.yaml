@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01
-  server: 31.58.46.233
-  port: 443
-  udp: true
-  type: trojan
-  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
-  sni: lv.bloody-vpn.fun
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: reserve
-- name: 🇱🇻 拉脱维亚 (Latvia) 02
   server: 195.123.213.218
   port: 443
   udp: true
@@ -28,6 +17,30 @@ proxies:
     short-id: 3893b2c91ed5b2e3
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 02
+  server: 31.58.46.233
+  port: 443
+  udp: true
+  type: trojan
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  sni: lv.bloody-vpn.fun
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
+- name: 🇱🇻 拉脱维亚 (Latvia) 03
+  server: 195.123.208.230
+  port: 443
+  udp: true
+  type: vless
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇱🇻 拉脱维亚 (Latvia) 01
   - 🇱🇻 拉脱维亚 (Latvia) 02
+  - 🇱🇻 拉脱维亚 (Latvia) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01
   - 🇱🇻 拉脱维亚 (Latvia) 02
+  - 🇱🇻 拉脱维亚 (Latvia) 03
 rules:
 - MATCH,PROXIES

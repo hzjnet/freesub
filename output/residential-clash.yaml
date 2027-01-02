@@ -4,14 +4,34 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽)
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
+  server: 103.225.22.54
+  port: 56780
+  udp: true
+  type: vmess
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽)
   server: 87.82.61.108
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽)
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
   server: 209.9.201.184
   port: 443
   udp: true
@@ -29,14 +49,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 rules:
 - MATCH,PROXIES

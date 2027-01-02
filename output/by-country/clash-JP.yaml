@@ -4,64 +4,43 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01
-  server: 8.216.15.30
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 02 R47
-  server: 149.88.103.207
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 03 R66
-  server: 163.8.44.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 04
-  server: 132.145.119.56
-  port: 21467
-  udp: true
-  type: vless
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 日本 (Japan) 05 R66
-  server: 163.8.44.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 06 R57
-  server: jp.sth-outline.giize.com
+- name: 🇯🇵 日本 (Japan) 01 R57
+  server: 104.105.137.70
   port: 1081
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: zfIzZ8ra2qDXGu9LthR1uA
-- name: 🇯🇵 日本 (Japan) 07
-  server: 161.33.59.19
+- name: 🇯🇵 日本 (Japan) 02
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 03
+  server: 8.216.18.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 04
+  server: 162.159.228.255
   port: 443
   udp: true
   type: vless
-  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
-  flow: xtls-rprx-vision
+  uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
   tls: true
-  reality-opts:
-    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
-    short-id: e295fe30ac8e9c41
-  servername: www.cloudflare.com
+  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 08
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+- name: 🇯🇵 日本 (Japan) 05
   server: 140.245.91.236
   port: 52923
   udp: true
@@ -70,6 +49,39 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇯🇵 日本 (Japan) 06
+  server: 23.175.24.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 07 R66
+  server: 163.8.44.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 08
+  server: 35.213.73.162
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
+    short-id: a93c74ba2bd41e5f
+  servername: www.microsoft.com
+  client-fingerprint: firefox
 - name: 🇯🇵 日本 (Japan) 09
   server: 103.137.215.121
   port: 443
@@ -82,66 +94,80 @@ proxies:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
     short-id: 9de0781494911ff3
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 10
-  server: 38.207.136.179
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 10 R66
+  server: 96.62.214.20
   port: 443
   udp: true
   type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
+    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+    short-id: 4c9c63a5f4c30175
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 11
+  server: 129.225.216.246
+  port: 2053
+  udp: true
+  type: vless
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 12
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 13 R66
+  server: 163.8.44.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 14
+  server: 129.203.128.199
+  port: 443
+  udp: true
+  type: vless
+  uuid: acafe29e-348d-479a-a9d5-9d711ea48f9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
+    short-id: 36e01cd1ef834218
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 11
-  server: 45.76.207.73
+- name: 🇯🇵 日本 (Japan) 15 R57
+  server: 104.105.139.38
   port: 443
   udp: true
-  type: vless
-  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
-  tls: true
-  reality-opts:
-    public-key: T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4
-    short-id: debe61d6
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 12 R66
-  server: 163.8.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: tuic
+  uuid: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
+  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
+  sni: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 13 R57
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: e7fed8d9-9f77-4057-a37c-c4e3c13f4d00
-  tls: true
-  reality-opts:
-    public-key: NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y
-    short-id: 3237556a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 14 R57
+  congestion-controller: bbr
+  udp-relay-mode: native
+  alpn:
+  - h3
+- name: 🇯🇵 日本 (Japan) 16 R57
   server: 139.162.116.131
   port: 443
   udp: true
@@ -158,19 +184,31 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 15
-  server: 82.41.50.104
-  port: 20057
+- name: 🇯🇵 日本 (Japan) 17
+  server: node2.565651.xyz
+  port: 22
   udp: true
   type: vless
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: 46e3b75cd192562a
-  servername: aws.amazon.com
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 16 R66
+- name: 🇯🇵 日本 (Japan) 18
+  server: 132.145.119.56
+  port: 21467
+  udp: true
+  type: vless
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 132.145.119.56
+- name: 🇯🇵 日本 (Japan) 19 R66
   server: 163.8.44.8
   port: 1270
   udp: true
@@ -181,7 +219,27 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 17
+- name: 🇯🇵 日本 (Japan) 20 R47
+  server: 149.88.103.207
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 21
+  server: 129.225.213.140
+  port: 2095
+  udp: true
+  type: vmess
+  uuid: e6812c30-39d1-486c-9f43-93a18141c120
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /e6812c30-39d1-486c-9f43-93a18141c120-vm
+    headers:
+      Host: www.bing.com
+- name: 🇯🇵 日本 (Japan) 22
   server: 129.225.236.29
   port: 26965
   udp: true
@@ -194,116 +252,159 @@ proxies:
     path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
       Host: www.bing.com
-- name: 🇯🇵 日本 (Japan) 18 R66
-  server: 96.62.214.20
+- name: 🇯🇵 日本 (Japan) 23
+  server: 38.207.136.179
   port: 443
   udp: true
   type: vless
-  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
-    short-id: 4c9c63a5f4c30175
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 19
-  server: 177.3.88.104
-  port: 46977
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 24
+  server: 203.137.165.164
+  port: 57554
   udp: true
   type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-  flow: xtls-rprx-vision
+  uuid: e5b2a063-a114-4bd0-802d-b2da1fe1d1da
   tls: true
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 20
-  server: 45.192.207.238
-  port: 443
-  udp: true
-  type: vless
-  uuid: c959f936-9291-408d-b3ae-7760044ab902
-  tls: true
-  reality-opts:
-    public-key: 5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA
-    short-id: dbd6ddd1a25499d4
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 21 R57
-  server: 104.105.139.38
-  port: 443
-  udp: true
-  type: tuic
-  uuid: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
-  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
-  sni: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
   skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇯🇵 日本 (Japan) 22
-  server: 64.176.58.253
-  port: 8444
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 25
+  server: 172.67.136.193
+  port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: VIJ+wuvgdM65pBsmgo4DzA==
+  type: vless
+  uuid: 9ec16323-954c-4b09-aec9-367e18844fa8
+  tls: true
+  servername: channel.t-me-sh4dow-vpn.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: channel.t-me-sh4dow-vpn.workers.dev
+- name: 🇯🇵 日本 (Japan) 26
+  server: 188.34.142.174
+  port: 444
+  udp: true
+  type: vless
+  uuid: da46ec1f-84ad-4470-866f-010b58357b19
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 27
+  server: 5.9.117.252
+  port: 4433
+  udp: true
+  type: vless
+  uuid: ef286b0e-21ed-4e2b-9110-e2ddc7627892
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 28
+  server: 89.22.224.146
+  port: 43788
+  udp: true
+  type: vless
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01
-  - 🇯🇵 日本 (Japan) 02 R47
-  - 🇯🇵 日本 (Japan) 03 R66
+  - 🇯🇵 日本 (Japan) 01 R57
+  - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
   - 🇯🇵 日本 (Japan) 04
-  - 🇯🇵 日本 (Japan) 05 R66
-  - 🇯🇵 日本 (Japan) 06 R57
-  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 07 R66
   - 🇯🇵 日本 (Japan) 08
   - 🇯🇵 日本 (Japan) 09
-  - 🇯🇵 日本 (Japan) 10
+  - 🇯🇵 日本 (Japan) 10 R66
   - 🇯🇵 日本 (Japan) 11
-  - 🇯🇵 日本 (Japan) 12 R66
-  - 🇯🇵 日本 (Japan) 13 R57
-  - 🇯🇵 日本 (Japan) 14 R57
-  - 🇯🇵 日本 (Japan) 15
-  - 🇯🇵 日本 (Japan) 16 R66
+  - 🇯🇵 日本 (Japan) 12
+  - 🇯🇵 日本 (Japan) 13 R66
+  - 🇯🇵 日本 (Japan) 14
+  - 🇯🇵 日本 (Japan) 15 R57
+  - 🇯🇵 日本 (Japan) 16 R57
   - 🇯🇵 日本 (Japan) 17
-  - 🇯🇵 日本 (Japan) 18 R66
-  - 🇯🇵 日本 (Japan) 19
-  - 🇯🇵 日本 (Japan) 20
-  - 🇯🇵 日本 (Japan) 21 R57
+  - 🇯🇵 日本 (Japan) 18
+  - 🇯🇵 日本 (Japan) 19 R66
+  - 🇯🇵 日本 (Japan) 20 R47
+  - 🇯🇵 日本 (Japan) 21
   - 🇯🇵 日本 (Japan) 22
+  - 🇯🇵 日本 (Japan) 23
+  - 🇯🇵 日本 (Japan) 24
+  - 🇯🇵 日本 (Japan) 25
+  - 🇯🇵 日本 (Japan) 26
+  - 🇯🇵 日本 (Japan) 27
+  - 🇯🇵 日本 (Japan) 28
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01
-  - 🇯🇵 日本 (Japan) 02 R47
-  - 🇯🇵 日本 (Japan) 03 R66
+  - 🇯🇵 日本 (Japan) 01 R57
+  - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
   - 🇯🇵 日本 (Japan) 04
-  - 🇯🇵 日本 (Japan) 05 R66
-  - 🇯🇵 日本 (Japan) 06 R57
-  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 07 R66
   - 🇯🇵 日本 (Japan) 08
   - 🇯🇵 日本 (Japan) 09
-  - 🇯🇵 日本 (Japan) 10
+  - 🇯🇵 日本 (Japan) 10 R66
   - 🇯🇵 日本 (Japan) 11
-  - 🇯🇵 日本 (Japan) 12 R66
-  - 🇯🇵 日本 (Japan) 13 R57
-  - 🇯🇵 日本 (Japan) 14 R57
-  - 🇯🇵 日本 (Japan) 15
-  - 🇯🇵 日本 (Japan) 16 R66
+  - 🇯🇵 日本 (Japan) 12
+  - 🇯🇵 日本 (Japan) 13 R66
+  - 🇯🇵 日本 (Japan) 14
+  - 🇯🇵 日本 (Japan) 15 R57
+  - 🇯🇵 日本 (Japan) 16 R57
   - 🇯🇵 日本 (Japan) 17
-  - 🇯🇵 日本 (Japan) 18 R66
-  - 🇯🇵 日本 (Japan) 19
-  - 🇯🇵 日本 (Japan) 20
-  - 🇯🇵 日本 (Japan) 21 R57
+  - 🇯🇵 日本 (Japan) 18
+  - 🇯🇵 日本 (Japan) 19 R66
+  - 🇯🇵 日本 (Japan) 20 R47
+  - 🇯🇵 日本 (Japan) 21
   - 🇯🇵 日本 (Japan) 22
+  - 🇯🇵 日本 (Japan) 23
+  - 🇯🇵 日本 (Japan) 24
+  - 🇯🇵 日本 (Japan) 25
+  - 🇯🇵 日本 (Japan) 26
+  - 🇯🇵 日本 (Japan) 27
+  - 🇯🇵 日本 (Japan) 28
 rules:
 - MATCH,PROXIES

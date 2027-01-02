@@ -4,38 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "2.29.15.198",
-      "server_port": 53135,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "B3rIJVpVzq3857H4AzFt10GVOx2O3GPx5iv8dIQfQ1s="
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02",
-      "server": "fi-hs-002.superfast-vpn.com",
+      "tag": "🇫🇮 芬兰 (Finland) 01",
+      "server": "65.109.219.49",
       "server_port": 443,
-      "uuid": "f3140068-90eb-429e-ad22-86844c02c149",
+      "uuid": "fc27b8cf-e2d4-4e72-a6bb-b87c73476257",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.googletagmanager.com",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U",
-          "short_id": "74105510"
+          "public_key": "5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4",
+          "short_id": "e0a9a29791b649a4"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03",
-      "server": "fi-outgress.cdn.msemse.ru",
+      "tag": "🇫🇮 芬兰 (Finland) 02",
+      "server": "144.31.150.26",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
@@ -59,8 +51,7 @@
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02",
-        "🇫🇮 芬兰 (Finland) 03"
+        "🇫🇮 芬兰 (Finland) 02"
       ]
     },
     {
@@ -68,8 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02",
-        "🇫🇮 芬兰 (Finland) 03"
+        "🇫🇮 芬兰 (Finland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

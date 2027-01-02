@@ -12,12 +12,28 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 ⚠R",
-      "server": "62.93.166.163",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 02",
+      "server": "136.148.172.228",
+      "server_port": 443,
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "tls": {
+        "enabled": true,
+        "server_name": "a17658g.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI",
+          "short_id": "2dbcb3b09d06e9fc"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "85238ecc0656"
+      }
     },
     {
       "type": "shadowsocks",
@@ -49,46 +65,9 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05",
-      "server": "136.148.172.228",
-      "server_port": 443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-      "tls": {
-        "enabled": true,
-        "server_name": "a17658g.se5.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI",
-          "short_id": "2dbcb3b09d06e9fc"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "85238ecc0656"
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 R56",
-      "server": "62.93.166.169",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 R66",
-      "server": "45.159.13.17",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 R66",
+      "server": "45.159.13.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -100,7 +79,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 08",
+      "tag": "🇸🇪 瑞典 (Sweden) 06",
       "server": "144.31.235.60",
       "server_port": 8443,
       "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
@@ -117,8 +96,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 09",
-      "server": "aws20-a6b4.ir-learn.com",
+      "tag": "🇸🇪 瑞典 (Sweden) 07",
+      "server": "13.63.224.148",
       "server_port": 443,
       "uuid": "39934ef3-de9f-479f-870e-17a5bb1d6080",
       "tls": {
@@ -139,19 +118,30 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 08",
+      "server": "62.182.192.247",
+      "server_port": 443,
+      "password": "8e45bf00-1479-42fc-93b4-2afea7940557",
+      "tls": {
+        "enabled": true,
+        "server_name": "se.sk33t.lol",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01 R66",
-        "🇸🇪 瑞典 (Sweden) 02 ⚠R",
+        "🇸🇪 瑞典 (Sweden) 02",
         "🇸🇪 瑞典 (Sweden) 03 R66",
         "🇸🇪 瑞典 (Sweden) 04",
-        "🇸🇪 瑞典 (Sweden) 05",
-        "🇸🇪 瑞典 (Sweden) 06 R56",
-        "🇸🇪 瑞典 (Sweden) 07 R66",
-        "🇸🇪 瑞典 (Sweden) 08",
-        "🇸🇪 瑞典 (Sweden) 09"
+        "🇸🇪 瑞典 (Sweden) 05 R66",
+        "🇸🇪 瑞典 (Sweden) 06",
+        "🇸🇪 瑞典 (Sweden) 07",
+        "🇸🇪 瑞典 (Sweden) 08"
       ]
     },
     {
@@ -159,14 +149,13 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01 R66",
-        "🇸🇪 瑞典 (Sweden) 02 ⚠R",
+        "🇸🇪 瑞典 (Sweden) 02",
         "🇸🇪 瑞典 (Sweden) 03 R66",
         "🇸🇪 瑞典 (Sweden) 04",
-        "🇸🇪 瑞典 (Sweden) 05",
-        "🇸🇪 瑞典 (Sweden) 06 R56",
-        "🇸🇪 瑞典 (Sweden) 07 R66",
-        "🇸🇪 瑞典 (Sweden) 08",
-        "🇸🇪 瑞典 (Sweden) 09"
+        "🇸🇪 瑞典 (Sweden) 05 R66",
+        "🇸🇪 瑞典 (Sweden) 06",
+        "🇸🇪 瑞典 (Sweden) 07",
+        "🇸🇪 瑞典 (Sweden) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

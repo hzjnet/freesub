@@ -4,8 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇦🇲 亚美尼亚 (Armenia) 01",
+      "server": "172.67.178.143",
+      "server_port": 443,
+      "uuid": "ccaa9413-2163-466e-a915-29c215b0be0a",
+      "tls": {
+        "enabled": true,
+        "server_name": "netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl/D1utewa490l8iCymueVABy77F5t?ed=2560",
+        "headers": {
+          "Host": "netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇦🇲 亚美尼亚 (Armenia) 02",
       "server": "13.143.171.36",
       "server_port": 8443,
       "password": "hgjkkjk66-vpnjantit.com",
@@ -20,14 +39,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 亚美尼亚 (Armenia) 01"
+        "🇦🇲 亚美尼亚 (Armenia) 01",
+        "🇦🇲 亚美尼亚 (Armenia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 亚美尼亚 (Armenia) 01"
+        "🇦🇲 亚美尼亚 (Armenia) 01",
+        "🇦🇲 亚美尼亚 (Armenia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
