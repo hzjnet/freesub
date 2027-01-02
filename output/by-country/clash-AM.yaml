@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇲 亚美尼亚 (Armenia) 01
-  server: 172.67.178.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
-  tls: true
-  servername: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vl/D1utewa490l8iCymueVABy77F5t?ed=2560
-    headers:
-      Host: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-- name: 🇦🇲 亚美尼亚 (Armenia) 02
   server: 13.143.171.36
   port: 8443
   udp: true
@@ -32,13 +18,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇲 亚美尼亚 (Armenia) 01
-  - 🇦🇲 亚美尼亚 (Armenia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇲 亚美尼亚 (Armenia) 01
-  - 🇦🇲 亚美尼亚 (Armenia) 02
 rules:
 - MATCH,PROXIES

@@ -19,18 +19,44 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 02",
+      "server": "bcfac2g.pl4.fernpath.top",
+      "server_port": 443,
+      "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+      "tls": {
+        "enabled": true,
+        "server_name": "bcfac2g.pl4.fernpath.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+          "short_id": "ed2826587d6cd9a7"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "a3bc68a87656"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

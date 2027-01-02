@@ -12,59 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 141.164.37.134
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 03
-  server: 141.164.37.134
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 04
-  server: 141.164.54.56
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 05
-  server: 158.247.225.206
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 06
-  server: 158.247.233.85
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 07
   server: 158.247.197.93
   port: 52014
   udp: true
@@ -77,7 +24,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 08
+- name: 🇰🇷 韩国 (South Korea) 03
+  server: 152.70.237.123
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bb102209-6292-9dd3-573c-c32970a3a585
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: colQlZcxxwvm0NUbvOfqw_Gi6Cw6xwjnvtdlyZwuQSc
+  servername: download.oracle.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 04
   server: 158.247.233.85
   port: 52014
   udp: true
@@ -90,8 +49,52 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 09
+- name: 🇰🇷 韩国 (South Korea) 05
+  server: 141.164.37.134
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 06
+  server: 141.164.37.134
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 07
   server: 141.164.54.56
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 08
+  server: 108.165.140.148
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e7765aef-85f4-4462-a599-a07bbe3919b5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
+    short-id: a0
+  servername: w0n2t.anitama.net
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 09
+  server: 158.247.225.206
   port: 1270
   udp: true
   type: vmess
@@ -102,6 +105,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 10
+  server: 141.164.54.56
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 11
   server: 141.164.37.134
   port: 1270
   udp: true
@@ -127,6 +141,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 08
   - 🇰🇷 韩国 (South Korea) 09
   - 🇰🇷 韩国 (South Korea) 10
+  - 🇰🇷 韩国 (South Korea) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -142,5 +157,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 08
   - 🇰🇷 韩国 (South Korea) 09
   - 🇰🇷 韩国 (South Korea) 10
+  - 🇰🇷 韩国 (South Korea) 11
 rules:
 - MATCH,PROXIES
